@@ -1,0 +1,19 @@
+{
+ "id": "ninja-nl-18",
+ "lang": "nl",
+ "tool": "InvoiceNinja",
+ "layout": "Bold",
+ "values": {
+  "SELLER": "Brand Loyalty Group",
+  "SELLER_VAT": "NL968370445B01",
+  "BUYER": "Willems & Huel",
+  "NUMBER": "0271",
+  "ISSUE_DATE": "2026-09-08",
+  "DUE_DATE": "2026-09-22",
+  "NET": "3677.40",
+  "VAT": "772.25",
+  "TOTAL": "4449.65",
+  "IBAN": "NL57AMGR9509343028",
+  "BUYER_VAT": "NL587253819B01"
+ }
+}

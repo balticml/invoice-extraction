@@ -1,0 +1,19 @@
+{
+ "id": "dolibarr-de-06",
+ "lang": "de",
+ "tool": "Dolibarr 20",
+ "layout": "sponge",
+ "values": {
+  "SELLER": "Grein Groth",
+  "SELLER_VAT": "DE159034451",
+  "BUYER": "Oderwald",
+  "BUYER_VAT": "DE701444585",
+  "NUMBER": "IN2610-0014",
+  "ISSUE_DATE": "2026-10-08",
+  "DUE_DATE": "2026-11-07",
+  "NET": "17497.45000000",
+  "VAT": "3324.52000000",
+  "TOTAL": "20821.97000000",
+  "IBAN": "DE96369281687316901913"
+ }
+}

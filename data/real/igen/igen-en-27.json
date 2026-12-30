@@ -1,0 +1,23 @@
+{
+ "id": "igen-en-27",
+ "lang": "en",
+ "tool": "InvoiceGenerator",
+ "layout": "simple",
+ "values": {
+  "SELLER": "Murray, Davies and Davison",
+  "SELLER_VAT": "GB631840651",
+  "BUYER": "Woods, Smith and Murphy",
+  "NUMBER": "2026-51769",
+  "ISSUE_DATE": "2026-03-10",
+  "DUE_DATE": "2026-03-24",
+  "NET": "3740.14",
+  "VAT": "748.03",
+  "TOTAL": "4488.17",
+  "IBAN": "GB45DMIS32916223840270",
+  "BUYER_VAT": "GB743943120"
+ },
+ "printed": {
+  "ISSUE_DATE": "Mar 10, 2026",
+  "DUE_DATE": "Mar 24, 2026"
+ }
+}

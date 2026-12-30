@@ -1,0 +1,18 @@
+{
+ "id": "ninja-sl-28",
+ "lang": "sl",
+ "tool": "InvoiceNinja",
+ "layout": "Modern",
+ "values": {
+  "SELLER": "Železnik d.o.o.",
+  "SELLER_VAT": "SI57769614",
+  "BUYER": "Jerič d.o.o.",
+  "NUMBER": "0281",
+  "ISSUE_DATE": "2026-07-11",
+  "DUE_DATE": "2026-08-10",
+  "NET": "2078.66",
+  "VAT": "457.30",
+  "TOTAL": "2535.96",
+  "IBAN": "SI46497765796135118"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "id": "igen-cs-01",
+ "lang": "cs",
+ "tool": "InvoiceGenerator",
+ "layout": "simple",
+ "values": {
+  "SELLER": "Čech Macháčková s.r.o.",
+  "SELLER_VAT": "CZ22441891",
+  "BUYER": "Kubíček o.s.",
+  "NUMBER": "FV-89890",
+  "ISSUE_DATE": "2026-10-22",
+  "DUE_DATE": "2026-11-21",
+  "NET": "3638.91",
+  "VAT": "764.17",
+  "TOTAL": "4403.08",
+  "IBAN": "CZ1202011205187475610136",
+  "BUYER_VAT": "CZ21294186"
+ },
+ "printed": {
+  "ISSUE_DATE": "22. 10. 2026",
+  "DUE_DATE": "21. 11. 2026"
+ }
+}

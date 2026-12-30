@@ -1,0 +1,19 @@
+{
+ "id": "ninja-ro-09",
+ "lang": "ro",
+ "tool": "InvoiceNinja",
+ "layout": "Clean",
+ "values": {
+  "SELLER": "Niță Diaconescu OC3",
+  "SELLER_VAT": "RO155104632",
+  "BUYER": "Oprea SRL",
+  "NUMBER": "0262",
+  "ISSUE_DATE": "2026-09-26",
+  "DUE_DATE": "2026-10-10",
+  "NET": "1131.10",
+  "VAT": "237.53",
+  "TOTAL": "1368.63",
+  "IBAN": "RO22TDYF3737280246065349",
+  "BUYER_VAT": "RO10980386"
+ }
+}

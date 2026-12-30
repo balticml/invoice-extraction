@@ -1,0 +1,19 @@
+{
+ "id": "dolibarr-es-03",
+ "lang": "es",
+ "tool": "Dolibarr 20",
+ "layout": "crabe",
+ "values": {
+  "SELLER": "Inmobiliaria Corbacho y asociados S.A.",
+  "SELLER_VAT": "ESF49026730",
+  "BUYER": "Distribuciones Corral & Asociados S.Coop.",
+  "BUYER_VAT": "ESJ92631662",
+  "NUMBER": "IN2608-0004",
+  "ISSUE_DATE": "2026-08-23",
+  "DUE_DATE": "2026-09-22",
+  "NET": "27958.48000000",
+  "VAT": "5871.29000000",
+  "TOTAL": "33829.77000000",
+  "IBAN": "ES5543201718513374207802"
+ }
+}

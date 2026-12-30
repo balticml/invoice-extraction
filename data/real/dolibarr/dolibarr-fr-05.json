@@ -1,0 +1,19 @@
+{
+ "id": "dolibarr-fr-05",
+ "lang": "fr",
+ "tool": "Dolibarr 20",
+ "layout": "crabe",
+ "values": {
+  "SELLER": "Jacquot Hamel S.A.",
+  "SELLER_VAT": "FR00223100772",
+  "BUYER": "Perret Pelletier SA",
+  "BUYER_VAT": "FR17746974821",
+  "NUMBER": "FA2603-0007",
+  "ISSUE_DATE": "2026-03-10",
+  "DUE_DATE": "2026-04-09",
+  "NET": "6644.25000000",
+  "VAT": "1328.85000000",
+  "TOTAL": "7973.10000000",
+  "IBAN": "FR2683783266166304940326991"
+ }
+}

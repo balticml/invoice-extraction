@@ -1,0 +1,19 @@
+{
+ "id": "ninja-pl-58",
+ "lang": "pl",
+ "tool": "InvoiceNinja",
+ "layout": "Tech",
+ "values": {
+  "SELLER": "Pyszka-Tołoczko s.c.",
+  "SELLER_VAT": "PL7158021449",
+  "BUYER": "Grupa Wiciak-Grądziel Sp.j.",
+  "NUMBER": "0245",
+  "ISSUE_DATE": "2026-01-23",
+  "DUE_DATE": "2026-02-22",
+  "NET": "2584.70",
+  "VAT": "594.48",
+  "TOTAL": "3179.18",
+  "IBAN": "PL36579779056033793719592845",
+  "BUYER_VAT": "PL7028739579"
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "id": "ninja-de-01",
+ "lang": "de",
+ "tool": "InvoiceNinja",
+ "layout": "Tech",
+ "values": {
+  "SELLER": "Matthäi Bohlander KG",
+  "SELLER_VAT": "DE125232608",
+  "BUYER": "Kroker KG",
+  "NUMBER": "0188",
+  "ISSUE_DATE": "2026-06-01",
+  "DUE_DATE": "2026-07-01",
+  "NET": "90.62",
+  "VAT": "17.22",
+  "TOTAL": "107.84",
+  "IBAN": "DE35537045459675314289"
+ }
+}

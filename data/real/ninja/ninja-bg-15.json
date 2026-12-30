@@ -1,0 +1,18 @@
+{
+ "id": "ninja-bg-15",
+ "lang": "bg",
+ "tool": "InvoiceNinja",
+ "layout": "Elegant",
+ "values": {
+  "SELLER": "Докова ЕООД",
+  "SELLER_VAT": "BG181237677",
+  "BUYER": "Самоходов АДСИЦ",
+  "NUMBER": "0268",
+  "ISSUE_DATE": "2026-03-27",
+  "DUE_DATE": "2026-04-10",
+  "NET": "5840.31",
+  "VAT": "1168.06",
+  "TOTAL": "7008.37",
+  "IBAN": "BG02WFZZ59159319278706"
+ }
+}

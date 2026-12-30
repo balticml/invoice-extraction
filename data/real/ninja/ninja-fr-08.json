@@ -1,0 +1,18 @@
+{
+ "id": "ninja-fr-08",
+ "lang": "fr",
+ "tool": "InvoiceNinja",
+ "layout": "Clean",
+ "values": {
+  "SELLER": "Gaudin",
+  "SELLER_VAT": "FR73885941922",
+  "BUYER": "Maillard Vallet SA",
+  "NUMBER": "0195",
+  "ISSUE_DATE": "2026-03-10",
+  "DUE_DATE": "2026-03-24",
+  "NET": "154.50",
+  "VAT": "30.90",
+  "TOTAL": "185.40",
+  "IBAN": "FR0882956737507532742317975"
+ }
+}

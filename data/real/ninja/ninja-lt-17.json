@@ -1,0 +1,18 @@
+{
+ "id": "ninja-lt-17",
+ "lang": "lt",
+ "tool": "InvoiceNinja",
+ "layout": "Bold",
+ "values": {
+  "SELLER": "Gaičiūnas-Akelis",
+  "SELLER_VAT": "LT345462475218",
+  "BUYER": "Kairys Inc",
+  "NUMBER": "0204",
+  "ISSUE_DATE": "2026-01-25",
+  "DUE_DATE": "2026-02-24",
+  "NET": "1667.37",
+  "VAT": "350.15",
+  "TOTAL": "2017.52",
+  "IBAN": "LT124484804431923597"
+ }
+}

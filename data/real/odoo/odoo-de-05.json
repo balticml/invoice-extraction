@@ -1,0 +1,19 @@
+{
+ "id": "odoo-de-05",
+ "lang": "de",
+ "tool": "Odoo 17",
+ "layout": "boxed",
+ "values": {
+  "SELLER": "Mangold",
+  "SELLER_VAT": "DE375168696",
+  "BUYER": "Ruppersberger",
+  "BUYER_VAT": "DE527142732",
+  "NUMBER": "INV/2026/00006",
+  "ISSUE_DATE": "2026-02-08",
+  "DUE_DATE": "2026-02-23",
+  "NET": "4440.8",
+  "VAT": "843.75",
+  "TOTAL": "5284.55",
+  "IBAN": "DE72512503161003019909"
+ }
+}

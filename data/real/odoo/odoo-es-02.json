@@ -1,0 +1,19 @@
+{
+ "id": "odoo-es-02",
+ "lang": "es",
+ "tool": "Odoo 17",
+ "layout": "bold",
+ "values": {
+  "SELLER": "Hnos Bauzà S.L.",
+  "SELLER_VAT": "ESA16836153",
+  "BUYER": "Talleres Perelló y asociados S.A.",
+  "BUYER_VAT": "ESJ94505754",
+  "NUMBER": "INV/2026/00003",
+  "ISSUE_DATE": "2026-03-15",
+  "DUE_DATE": "2026-04-14",
+  "NET": "6143.7",
+  "VAT": "1290.18",
+  "TOTAL": "7433.88",
+  "IBAN": "ES4944879913896931655152"
+ }
+}

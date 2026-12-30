@@ -1,0 +1,19 @@
+{
+ "id": "invoiceshelf-nl-40",
+ "lang": "nl",
+ "tool": "InvoiceShelf",
+ "layout": "invoice3",
+ "values": {
+  "SELLER": "Rousselet & Gerrits",
+  "SELLER_VAT": "NL340422478B01",
+  "BUYER": "van Hoevel en van Zwindrecht Groep",
+  "NUMBER": "INV-4933-041",
+  "ISSUE_DATE": "2026-07-30",
+  "DUE_DATE": "2026-08-13",
+  "NET": "591.14",
+  "VAT": "124.14",
+  "TOTAL": "715.28",
+  "IBAN": "NL11YHLJ9027770658",
+  "BUYER_VAT": "NL970962216B01"
+ }
+}

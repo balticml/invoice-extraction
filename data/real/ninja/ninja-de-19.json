@@ -1,0 +1,18 @@
+{
+ "id": "ninja-de-19",
+ "lang": "de",
+ "tool": "InvoiceNinja",
+ "layout": "Calm",
+ "values": {
+  "SELLER": "Kobelt",
+  "SELLER_VAT": "DE694742351",
+  "BUYER": "Eckbauer GmbH & Co. KGaA",
+  "NUMBER": "0206",
+  "ISSUE_DATE": "2026-04-04",
+  "DUE_DATE": "2026-04-18",
+  "NET": "692.85",
+  "VAT": "131.64",
+  "TOTAL": "824.49",
+  "IBAN": "DE40885832362737330168"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "id": "invoiceshelf-de-02",
+ "lang": "de",
+ "tool": "InvoiceShelf",
+ "layout": "invoice3",
+ "values": {
+  "SELLER": "Metz AG",
+  "SELLER_VAT": "DE571382302",
+  "BUYER": "Trubin Bärer e.V.",
+  "NUMBER": "INV-4878-003",
+  "ISSUE_DATE": "2026-02-06",
+  "DUE_DATE": "2026-02-20",
+  "NET": "10382.67",
+  "VAT": "1972.71",
+  "TOTAL": "12355.38",
+  "IBAN": "DE14927513617938765450",
+  "BUYER_VAT": "DE427313897"
+ }
+}

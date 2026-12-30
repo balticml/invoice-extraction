@@ -1,0 +1,19 @@
+{
+ "id": "invoiceshelf-hu-37",
+ "lang": "hu",
+ "tool": "InvoiceShelf",
+ "layout": "invoice3",
+ "values": {
+  "SELLER": "Fodor Nyrt.",
+  "SELLER_VAT": "HU15070391",
+  "BUYER": "Fazekas és Szabó Kht.",
+  "NUMBER": "INV-4933-038",
+  "ISSUE_DATE": "2026-05-13",
+  "DUE_DATE": "2026-06-12",
+  "NET": "143.50",
+  "VAT": "38.75",
+  "TOTAL": "182.25",
+  "IBAN": "HU87923077713864330654932089",
+  "BUYER_VAT": "HU16820168"
+ }
+}

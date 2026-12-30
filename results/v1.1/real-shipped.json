@@ -1,0 +1,286 @@
+{
+ "threshold": 0.65,
+ "set": "data/real/text.jsonl",
+ "counts": {
+  "dolibarr/SELLER": {
+   "right": 21,
+   "wrong": 0,
+   "unsure": 0
+  },
+  "dolibarr/ALL": {
+   "right": 218,
+   "wrong": 0,
+   "unsure": 13
+  },
+  "dolibarr/SELLER_VAT": {
+   "right": 21,
+   "wrong": 0,
+   "unsure": 0
+  },
+  "dolibarr/BUYER": {
+   "right": 21,
+   "wrong": 0,
+   "unsure": 0
+  },
+  "dolibarr/BUYER_VAT": {
+   "right": 21,
+   "wrong": 0,
+   "unsure": 0
+  },
+  "dolibarr/NUMBER": {
+   "right": 21,
+   "wrong": 0,
+   "unsure": 0
+  },
+  "dolibarr/ISSUE_DATE": {
+   "right": 21,
+   "wrong": 0,
+   "unsure": 0
+  },
+  "dolibarr/DUE_DATE": {
+   "right": 21,
+   "wrong": 0,
+   "unsure": 0
+  },
+  "dolibarr/NET": {
+   "right": 16,
+   "wrong": 0,
+   "unsure": 5
+  },
+  "dolibarr/VAT": {
+   "right": 17,
+   "wrong": 0,
+   "unsure": 4
+  },
+  "dolibarr/TOTAL": {
+   "right": 17,
+   "wrong": 0,
+   "unsure": 4
+  },
+  "dolibarr/IBAN": {
+   "right": 21,
+   "wrong": 0,
+   "unsure": 0
+  },
+  "fakturownia/SELLER": {
+   "right": 19,
+   "wrong": 1,
+   "unsure": 0
+  },
+  "fakturownia/ALL": {
+   "right": 194,
+   "wrong": 10,
+   "unsure": 16
+  },
+  "fakturownia/SELLER_VAT": {
+   "right": 20,
+   "wrong": 0,
+   "unsure": 0
+  },
+  "fakturownia/BUYER": {
+   "right": 15,
+   "wrong": 2,
+   "unsure": 3
+  },
+  "fakturownia/BUYER_VAT": {
+   "right": 15,
+   "wrong": 0,
+   "unsure": 5
+  },
+  "fakturownia/NUMBER": {
+   "right": 20,
+   "wrong": 0,
+   "unsure": 0
+  },
+  "fakturownia/ISSUE_DATE": {
+   "right": 20,
+   "wrong": 0,
+   "unsure": 0
+  },
+  "fakturownia/DUE_DATE": {
+   "right": 13,
+   "wrong": 7,
+   "unsure": 0
+  },
+  "fakturownia/NET": {
+   "right": 16,
+   "wrong": 0,
+   "unsure": 4
+  },
+  "fakturownia/VAT": {
+   "right": 19,
+   "wrong": 0,
+   "unsure": 1
+  },
+  "fakturownia/TOTAL": {
+   "right": 17,
+   "wrong": 0,
+   "unsure": 3
+  },
+  "fakturownia/IBAN": {
+   "right": 20,
+   "wrong": 0,
+   "unsure": 0
+  },
+  "ferd/SELLER": {
+   "right": 20,
+   "wrong": 3,
+   "unsure": 0
+  },
+  "ferd/ALL": {
+   "right": 63,
+   "wrong": 70,
+   "unsure": 66
+  },
+  "ferd/SELLER_VAT": {
+   "right": 17,
+   "wrong": 2,
+   "unsure": 3
+  },
+  "ferd/BUYER": {
+   "right": 6,
+   "wrong": 12,
+   "unsure": 3
+  },
+  "ferd/NUMBER": {
+   "right": 1,
+   "wrong": 8,
+   "unsure": 14
+  },
+  "ferd/ISSUE_DATE": {
+   "right": 0,
+   "wrong": 22,
+   "unsure": 1
+  },
+  "ferd/DUE_DATE": {
+   "right": 0,
+   "wrong": 7,
+   "unsure": 2
+  },
+  "ferd/NET": {
+   "right": 1,
+   "wrong": 5,
+   "unsure": 17
+  },
+  "ferd/VAT": {
+   "right": 2,
+   "wrong": 4,
+   "unsure": 16
+  },
+  "ferd/TOTAL": {
+   "right": 7,
+   "wrong": 7,
+   "unsure": 9
+  },
+  "ferd/IBAN": {
+   "right": 8,
+   "wrong": 0,
+   "unsure": 0
+  },
+  "ferd/BUYER_VAT": {
+   "right": 1,
+   "wrong": 0,
+   "unsure": 1
+  },
+  "mustang/SELLER": {
+   "right": 2,
+   "wrong": 1,
+   "unsure": 0
+  },
+  "mustang/ALL": {
+   "right": 4,
+   "wrong": 10,
+   "unsure": 6
+  },
+  "mustang/SELLER_VAT": {
+   "right": 0,
+   "wrong": 0,
+   "unsure": 2
+  },
+  "mustang/BUYER": {
+   "right": 0,
+   "wrong": 3,
+   "unsure": 0
+  },
+  "mustang/NUMBER": {
+   "right": 1,
+   "wrong": 0,
+   "unsure": 2
+  },
+  "mustang/ISSUE_DATE": {
+   "right": 1,
+   "wrong": 2,
+   "unsure": 0
+  },
+  "mustang/NET": {
+   "right": 0,
+   "wrong": 2,
+   "unsure": 0
+  },
+  "mustang/VAT": {
+   "right": 0,
+   "wrong": 0,
+   "unsure": 2
+  },
+  "mustang/TOTAL": {
+   "right": 0,
+   "wrong": 2,
+   "unsure": 0
+  },
+  "odoo/SELLER": {
+   "right": 18,
+   "wrong": 0,
+   "unsure": 0
+  },
+  "odoo/ALL": {
+   "right": 161,
+   "wrong": 0,
+   "unsure": 19
+  },
+  "odoo/BUYER": {
+   "right": 18,
+   "wrong": 0,
+   "unsure": 0
+  },
+  "odoo/BUYER_VAT": {
+   "right": 0,
+   "wrong": 0,
+   "unsure": 18
+  },
+  "odoo/NUMBER": {
+   "right": 18,
+   "wrong": 0,
+   "unsure": 0
+  },
+  "odoo/ISSUE_DATE": {
+   "right": 18,
+   "wrong": 0,
+   "unsure": 0
+  },
+  "odoo/DUE_DATE": {
+   "right": 18,
+   "wrong": 0,
+   "unsure": 0
+  },
+  "odoo/NET": {
+   "right": 17,
+   "wrong": 0,
+   "unsure": 1
+  },
+  "odoo/VAT": {
+   "right": 18,
+   "wrong": 0,
+   "unsure": 0
+  },
+  "odoo/TOTAL": {
+   "right": 18,
+   "wrong": 0,
+   "unsure": 0
+  },
+  "odoo/IBAN": {
+   "right": 18,
+   "wrong": 0,
+   "unsure": 0
+  }
+ }
+}

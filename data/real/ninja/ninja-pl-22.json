@@ -1,0 +1,18 @@
+{
+ "id": "ninja-pl-22",
+ "lang": "pl",
+ "tool": "InvoiceNinja",
+ "layout": "Hipster",
+ "values": {
+  "SELLER": "PPUH Skotarczak-Szoka s.c.",
+  "SELLER_VAT": "PL9138365170",
+  "BUYER": "Fundacja Sommerfeld",
+  "NUMBER": "0209",
+  "ISSUE_DATE": "2026-08-20",
+  "DUE_DATE": "2026-09-03",
+  "NET": "3102.10",
+  "VAT": "713.48",
+  "TOTAL": "3815.58",
+  "IBAN": "PL41050517978248311381057703"
+ }
+}

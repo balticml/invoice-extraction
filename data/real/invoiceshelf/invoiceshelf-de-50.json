@@ -1,0 +1,19 @@
+{
+ "id": "invoiceshelf-de-50",
+ "lang": "de",
+ "tool": "InvoiceShelf",
+ "layout": "invoice2",
+ "values": {
+  "SELLER": "Birnbaum",
+  "SELLER_VAT": "DE167061290",
+  "BUYER": "Mentzel Wernecke GbR",
+  "NUMBER": "INV-4933-051",
+  "ISSUE_DATE": "2026-06-29",
+  "DUE_DATE": "2026-07-13",
+  "NET": "9582.78",
+  "VAT": "1820.73",
+  "TOTAL": "11403.51",
+  "IBAN": "DE53487460351598573398",
+  "BUYER_VAT": "DE652105708"
+ }
+}

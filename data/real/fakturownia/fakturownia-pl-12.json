@@ -1,0 +1,19 @@
+{
+ "id": "fakturownia-pl-12",
+ "lang": "pl",
+ "tool": "Fakturownia",
+ "layout": "default",
+ "values": {
+  "SELLER": "Woronko Sp.j.",
+  "SELLER_VAT": "PL6647378280",
+  "BUYER": "Sajewicz-Michel i syn s.c.",
+  "BUYER_VAT": "PL2385908503",
+  "NUMBER": "2/03/2026",
+  "ISSUE_DATE": "2026-03-04",
+  "DUE_DATE": "2026-04-03",
+  "NET": "357.21",
+  "VAT": "82.16",
+  "TOTAL": "439.37",
+  "IBAN": "PL45871502110728567220731339"
+ }
+}

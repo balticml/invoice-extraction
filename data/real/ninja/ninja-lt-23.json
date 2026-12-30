@@ -1,0 +1,19 @@
+{
+ "id": "ninja-lt-23",
+ "lang": "lt",
+ "tool": "InvoiceNinja",
+ "layout": "Elegant",
+ "values": {
+  "SELLER": "Kiška-Narušis",
+  "SELLER_VAT": "LT062022523514",
+  "BUYER": "Narušis-Gintalas",
+  "NUMBER": "0210",
+  "ISSUE_DATE": "2026-05-04",
+  "DUE_DATE": "2026-06-03",
+  "NET": "2231.51",
+  "VAT": "468.62",
+  "TOTAL": "2700.13",
+  "IBAN": "LT025197600359774205",
+  "BUYER_VAT": "LT686264811"
+ }
+}

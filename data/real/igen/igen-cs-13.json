@@ -1,0 +1,23 @@
+{
+ "id": "igen-cs-13",
+ "lang": "cs",
+ "tool": "InvoiceGenerator",
+ "layout": "simple",
+ "values": {
+  "SELLER": "Mašek k.s.",
+  "SELLER_VAT": "CZ23721456",
+  "BUYER": "Vávra k.s.",
+  "NUMBER": "INV-25078",
+  "ISSUE_DATE": "2026-02-12",
+  "DUE_DATE": "2026-02-26",
+  "NET": "4350.40",
+  "VAT": "913.58",
+  "TOTAL": "5263.98",
+  "IBAN": "CZ5560270952798612878661",
+  "BUYER_VAT": "CZ24250244"
+ },
+ "printed": {
+  "ISSUE_DATE": "12. 2. 2026",
+  "DUE_DATE": "26. 2. 2026"
+ }
+}

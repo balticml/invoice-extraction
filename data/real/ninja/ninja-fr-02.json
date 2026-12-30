@@ -1,0 +1,18 @@
+{
+ "id": "ninja-fr-02",
+ "lang": "fr",
+ "tool": "InvoiceNinja",
+ "layout": "Playful",
+ "values": {
+  "SELLER": "Chevallier",
+  "SELLER_VAT": "FR20264431735",
+  "BUYER": "Pinto",
+  "NUMBER": "0189",
+  "ISSUE_DATE": "2026-08-29",
+  "DUE_DATE": "2026-09-12",
+  "NET": "980.06",
+  "VAT": "196.01",
+  "TOTAL": "1176.07",
+  "IBAN": "FR4335227079845979017297047"
+ }
+}

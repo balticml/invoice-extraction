@@ -1,0 +1,18 @@
+{
+ "id": "ninja-fi-46",
+ "lang": "fi",
+ "tool": "InvoiceNinja",
+ "layout": "Elegant",
+ "values": {
+  "SELLER": "Johansson",
+  "SELLER_VAT": "FI27031237",
+  "BUYER": "Korhonen",
+  "NUMBER": "0299",
+  "ISSUE_DATE": "2026-10-14",
+  "DUE_DATE": "2026-11-13",
+  "NET": "4697.10",
+  "VAT": "1197.76",
+  "TOTAL": "5894.86",
+  "IBAN": "FI7888741312294366"
+ }
+}

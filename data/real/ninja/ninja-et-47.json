@@ -1,0 +1,19 @@
+{
+ "id": "ninja-et-47",
+ "lang": "et",
+ "tool": "InvoiceNinja",
+ "layout": "Creative",
+ "values": {
+  "SELLER": "Gusev, Lumi and Aas",
+  "SELLER_VAT": "EE108658503",
+  "BUYER": "Karro Inc",
+  "NUMBER": "0300",
+  "ISSUE_DATE": "2026-06-20",
+  "DUE_DATE": "2026-07-04",
+  "NET": "10549.95",
+  "VAT": "2531.99",
+  "TOTAL": "13081.94",
+  "IBAN": "EE964266515172393416",
+  "BUYER_VAT": "EE107512666"
+ }
+}

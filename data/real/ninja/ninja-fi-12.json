@@ -1,0 +1,18 @@
+{
+ "id": "ninja-fi-12",
+ "lang": "fi",
+ "tool": "InvoiceNinja",
+ "layout": "Tech",
+ "values": {
+  "SELLER": "Lindholm Miettinen Oy",
+  "SELLER_VAT": "FI29672361",
+  "BUYER": "Holopainen Koskinen As Oy",
+  "NUMBER": "0265",
+  "ISSUE_DATE": "2026-01-09",
+  "DUE_DATE": "2026-02-08",
+  "NET": "9245.50",
+  "VAT": "2357.61",
+  "TOTAL": "11603.11",
+  "IBAN": "FI6484380774042515"
+ }
+}

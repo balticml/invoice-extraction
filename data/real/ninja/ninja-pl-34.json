@@ -1,0 +1,19 @@
+{
+ "id": "ninja-pl-34",
+ "lang": "pl",
+ "tool": "InvoiceNinja",
+ "layout": "Business",
+ "values": {
+  "SELLER": "Fundacja Piłka",
+  "SELLER_VAT": "PL9121421231",
+  "BUYER": "Gabinety Krzeszowiec-Fronczek Sp. z o.o.",
+  "NUMBER": "0221",
+  "ISSUE_DATE": "2026-03-19",
+  "DUE_DATE": "2026-04-18",
+  "NET": "18868.80",
+  "VAT": "4339.83",
+  "TOTAL": "23208.63",
+  "IBAN": "PL36858081597430934047857631",
+  "BUYER_VAT": "PL7163001538"
+ }
+}

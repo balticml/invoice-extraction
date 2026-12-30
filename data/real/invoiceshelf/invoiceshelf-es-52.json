@@ -1,0 +1,19 @@
+{
+ "id": "invoiceshelf-es-52",
+ "lang": "es",
+ "tool": "InvoiceShelf",
+ "layout": "invoice1",
+ "values": {
+  "SELLER": "Restauración Integrales S.L.L.",
+  "SELLER_VAT": "ESF32694846",
+  "BUYER": "Rodríguez y asociados S.L.",
+  "NUMBER": "INV-5052-053",
+  "ISSUE_DATE": "2026-04-04",
+  "DUE_DATE": "2026-05-04",
+  "NET": "429.50",
+  "VAT": "90.20",
+  "TOTAL": "519.70",
+  "IBAN": "ES1099019064315728011220",
+  "BUYER_VAT": "ESA30722524"
+ }
+}

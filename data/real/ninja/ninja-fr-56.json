@@ -1,0 +1,19 @@
+{
+ "id": "ninja-fr-56",
+ "lang": "fr",
+ "tool": "InvoiceNinja",
+ "layout": "Plain",
+ "values": {
+  "SELLER": "Nicolas",
+  "SELLER_VAT": "FR58152797099",
+  "BUYER": "Merle",
+  "NUMBER": "0243",
+  "ISSUE_DATE": "2026-02-13",
+  "DUE_DATE": "2026-02-27",
+  "NET": "11934.52",
+  "VAT": "2386.90",
+  "TOTAL": "14321.42",
+  "IBAN": "FR5115776023667223125348745",
+  "BUYER_VAT": "FR47241156788"
+ }
+}

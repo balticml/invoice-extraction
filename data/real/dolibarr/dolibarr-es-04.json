@@ -1,0 +1,19 @@
+{
+ "id": "dolibarr-es-04",
+ "lang": "es",
+ "tool": "Dolibarr 20",
+ "layout": "sponge",
+ "values": {
+  "SELLER": "Inmobiliaria Corbacho y asociados S.A.",
+  "SELLER_VAT": "ESF49026730",
+  "BUYER": "Romero y Doménech S.A.D",
+  "BUYER_VAT": "ESB13361485",
+  "NUMBER": "IN2605-0005",
+  "ISSUE_DATE": "2026-05-19",
+  "DUE_DATE": "2026-06-18",
+  "NET": "813.75000000",
+  "VAT": "170.89000000",
+  "TOTAL": "984.64000000",
+  "IBAN": "ES5543201718513374207802"
+ }
+}

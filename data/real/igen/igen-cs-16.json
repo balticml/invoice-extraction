@@ -1,0 +1,23 @@
+{
+ "id": "igen-cs-16",
+ "lang": "cs",
+ "tool": "InvoiceGenerator",
+ "layout": "simple",
+ "values": {
+  "SELLER": "Bílková a.s.",
+  "SELLER_VAT": "CZ23518197",
+  "BUYER": "Matoušek a.s.",
+  "NUMBER": "2026-15624",
+  "ISSUE_DATE": "2026-05-01",
+  "DUE_DATE": "2026-05-15",
+  "NET": "2024.73",
+  "VAT": "425.19",
+  "TOTAL": "2449.92",
+  "IBAN": "CZ4555422001641257436921",
+  "BUYER_VAT": "CZ29227267"
+ },
+ "printed": {
+  "ISSUE_DATE": "1. 5. 2026",
+  "DUE_DATE": "15. 5. 2026"
+ }
+}

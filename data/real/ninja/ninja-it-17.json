@@ -1,0 +1,19 @@
+{
+ "id": "ninja-it-17",
+ "lang": "it",
+ "tool": "InvoiceNinja",
+ "layout": "Modern",
+ "values": {
+  "SELLER": "Tanzini-Schiavone e figli",
+  "SELLER_VAT": "IT40142579057",
+  "BUYER": "Tarantino-Lupo s.r.l.",
+  "NUMBER": "0270",
+  "ISSUE_DATE": "2026-08-24",
+  "DUE_DATE": "2026-09-23",
+  "NET": "5162.18",
+  "VAT": "1135.68",
+  "TOTAL": "6297.86",
+  "IBAN": "IT87F7949306113109261795254",
+  "BUYER_VAT": "IT90735047723"
+ }
+}

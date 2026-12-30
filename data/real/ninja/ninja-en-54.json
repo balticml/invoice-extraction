@@ -1,0 +1,19 @@
+{
+ "id": "ninja-en-54",
+ "lang": "en",
+ "tool": "InvoiceNinja",
+ "layout": "Bold",
+ "values": {
+  "SELLER": "Daly, Ryan and Young",
+  "SELLER_VAT": "GB853070735",
+  "BUYER": "Dodd-Randall",
+  "NUMBER": "0241",
+  "ISSUE_DATE": "2026-05-16",
+  "DUE_DATE": "2026-06-15",
+  "NET": "2349.54",
+  "VAT": "469.91",
+  "TOTAL": "2819.45",
+  "IBAN": "GB27SCWU87253074504815",
+  "BUYER_VAT": "GB077241760"
+ }
+}

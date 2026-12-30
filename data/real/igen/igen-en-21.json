@@ -1,0 +1,22 @@
+{
+ "id": "igen-en-21",
+ "lang": "en",
+ "tool": "InvoiceGenerator",
+ "layout": "simple",
+ "values": {
+  "SELLER": "Davies, Robinson and Wilkinson",
+  "SELLER_VAT": "GB169352049",
+  "BUYER": "Ward Inc",
+  "NUMBER": "FV-63218",
+  "ISSUE_DATE": "2026-02-27",
+  "DUE_DATE": "2026-03-13",
+  "NET": "1000.09",
+  "VAT": "200.02",
+  "TOTAL": "1200.11",
+  "IBAN": "GB21TWSJ92044197645370"
+ },
+ "printed": {
+  "ISSUE_DATE": "Feb 27, 2026",
+  "DUE_DATE": "Mar 13, 2026"
+ }
+}

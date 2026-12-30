@@ -1,0 +1,22 @@
+{
+ "id": "igen-en-33",
+ "lang": "en",
+ "tool": "InvoiceGenerator",
+ "layout": "simple",
+ "values": {
+  "SELLER": "Roberts-Wood",
+  "SELLER_VAT": "GB049874228",
+  "BUYER": "Evans, Power and Marsh",
+  "NUMBER": "2026-93251",
+  "ISSUE_DATE": "2026-07-07",
+  "DUE_DATE": "2026-07-21",
+  "NET": "7064.13",
+  "VAT": "1412.83",
+  "TOTAL": "8476.96",
+  "IBAN": "GB14EZAE80895444344206"
+ },
+ "printed": {
+  "ISSUE_DATE": "Jul 7, 2026",
+  "DUE_DATE": "Jul 21, 2026"
+ }
+}

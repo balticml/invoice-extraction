@@ -1,0 +1,19 @@
+{
+ "id": "ninja-pl-16",
+ "lang": "pl",
+ "tool": "InvoiceNinja",
+ "layout": "Modern",
+ "values": {
+  "SELLER": "PPUH Zapora-Solarczyk Sp.j.",
+  "SELLER_VAT": "PL8829593401",
+  "BUYER": "Gabinety Trznadel s.c.",
+  "NUMBER": "0203",
+  "ISSUE_DATE": "2026-06-04",
+  "DUE_DATE": "2026-07-04",
+  "NET": "766.72",
+  "VAT": "176.35",
+  "TOTAL": "943.07",
+  "IBAN": "PL37437170785424861250370057",
+  "BUYER_VAT": "PL6279288895"
+ }
+}

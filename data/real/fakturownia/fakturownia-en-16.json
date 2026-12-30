@@ -1,0 +1,19 @@
+{
+ "id": "fakturownia-en-16",
+ "lang": "en",
+ "tool": "Fakturownia",
+ "layout": "default",
+ "values": {
+  "SELLER": "Fundacja Orszulik",
+  "SELLER_VAT": "PL0404406323",
+  "BUYER": "Day-Matthews",
+  "BUYER_VAT": "GB362976809",
+  "NUMBER": "3/01/2026",
+  "ISSUE_DATE": "2026-01-29",
+  "DUE_DATE": "2026-02-12",
+  "NET": "8845.37",
+  "VAT": "2034.45",
+  "TOTAL": "10879.82",
+  "IBAN": "PL53287035259679742894206204"
+ }
+}

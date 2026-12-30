@@ -1,0 +1,19 @@
+{
+ "id": "invoiceshelf-nl-64",
+ "lang": "nl",
+ "tool": "InvoiceShelf",
+ "layout": "invoice1",
+ "values": {
+  "SELLER": "Ericsson Telecommunicatie",
+  "SELLER_VAT": "NL280163162B01",
+  "BUYER": "Koninklijke van Landen",
+  "NUMBER": "INV-5052-065",
+  "ISSUE_DATE": "2026-09-15",
+  "DUE_DATE": "2026-10-15",
+  "NET": "11219.55",
+  "VAT": "2356.11",
+  "TOTAL": "13575.66",
+  "IBAN": "NL04CKVR5087904249",
+  "BUYER_VAT": "NL893742831B01"
+ }
+}

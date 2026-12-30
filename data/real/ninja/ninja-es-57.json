@@ -1,0 +1,19 @@
+{
+ "id": "ninja-es-57",
+ "lang": "es",
+ "tool": "InvoiceNinja",
+ "layout": "Calm",
+ "values": {
+  "SELLER": "Construcción Sáenz & Asociados S.A.",
+  "SELLER_VAT": "ESJ33534561",
+  "BUYER": "Familia Roselló S.Coop.",
+  "NUMBER": "0244",
+  "ISSUE_DATE": "2026-02-13",
+  "DUE_DATE": "2026-02-27",
+  "NET": "233.20",
+  "VAT": "48.97",
+  "TOTAL": "282.17",
+  "IBAN": "ES3240097983356706953372",
+  "BUYER_VAT": "ESA84873955"
+ }
+}

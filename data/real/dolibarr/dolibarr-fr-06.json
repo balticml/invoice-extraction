@@ -1,0 +1,19 @@
+{
+ "id": "dolibarr-fr-06",
+ "lang": "fr",
+ "tool": "Dolibarr 20",
+ "layout": "sponge",
+ "values": {
+  "SELLER": "Goncalves",
+  "SELLER_VAT": "FR54401467300",
+  "BUYER": "Brun Merle S.A.R.L.",
+  "BUYER_VAT": "FR92311785025",
+  "NUMBER": "FA2607-0008",
+  "ISSUE_DATE": "2026-07-04",
+  "DUE_DATE": "2026-08-03",
+  "NET": "4868.97000000",
+  "VAT": "973.79000000",
+  "TOTAL": "5842.76000000",
+  "IBAN": "FR7624589215275892900754009"
+ }
+}

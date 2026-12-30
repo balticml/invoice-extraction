@@ -1,0 +1,123 @@
+[project]
+name = "invoice-extraction"
+version = "1.2.5"
+description = "Invoice fields from a PDF in the browser: a fine-tuned mmBERT-small over pdf.js text, check digits for VAT numbers and IBANs, sums that must add up; benchmarked against rules alone and a local LLM."
+readme = "README.md"
+license = "Apache-2.0"
+requires-python = ">=3.11,<3.13"
+authors = [{ name = "Mikołaj Synak", email = "mikolaj.synak@balticml.eu" }]
+keywords = ["token-classification", "invoices", "document-ai", "mmbert", "onnx", "transformers.js"]
+classifiers = [
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Private :: Do Not Upload",
+]
+dependencies = [
+    "torch>=2.8",
+    "transformers>=4.57,<5",
+    "accelerate>=1.0",
+    "faker>=37",
+    "numpy>=1.26,<3",
+    "pyyaml>=6",
+    "onnx>=1.17",
+    "onnxruntime>=1.20",
+    "httpx>=0.27",
+]
+
+[project.urls]
+Repository = "https://github.com/balticml/invoice-extraction"
+Model = "https://huggingface.co/balticml/mmbert-small-invoice-extraction"
+Demo = "https://balticml.eu/demos/invoice-extraction/"
+
+[project.scripts]
+invoice-generate = "invoice_extraction.generate:main"
+invoice-llm-invoices = "invoice_extraction.llm_invoices:main"
+invoice-train = "invoice_extraction.train:main"
+invoice-eval = "invoice_extraction.evaluate:main"
+invoice-baseline = "invoice_extraction.baseline:main"
+invoice-export = "invoice_extraction.export:main"
+invoice-refill = "invoice_extraction.refill:main"
+invoice-report = "invoice_extraction.report:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/invoice_extraction"]
+
+[tool.uv]
+default-groups = ["dev"]
+
+[dependency-groups]
+dev = [
+    "pytest>=8",
+    "ruff>=0.8",
+    "pre-commit>=4",
+    "mypy>=2.4",
+    "types-pyyaml>=6",
+]
+
+# torch always comes from the CUDA 12.8 index (required for Blackwell / RTX 50xx).
+# CPU-only machines and CI:
+# `uv sync --no-install-package torch` then
+# `uv pip install torch --index-url https://download.pytorch.org/whl/cpu`.
+[tool.uv.sources]
+torch = { index = "pytorch-cu128" }
+
+[[tool.uv.index]]
+name = "pytorch-cu128"
+url = "https://download.pytorch.org/whl/cu128"
+explicit = true
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+src = ["src", "tests", "scripts/realset"]
+
+[tool.ruff.lint]
+select = [
+    "E", "W", "F", "I", "N", "UP", "B", "C4", "SIM", "RET", "PIE", "PT", "PTH", "ARG", "PL",
+    "D", "RUF",
+]
+ignore = [
+    "D1",       # docstrings where they say more than the name, not on every function
+    "D401",     # docstrings describe what a function returns, e.g. "The run directory ..."
+    "PLR2004",  # domain constants stay in place where they are named in the docstring
+    "PLC0415",  # slow or optional imports (torch, onnxruntime) where they are used
+    "RUF001", "RUF002", "RUF003",  # en dashes and multiplication signs in prose are intended
+]
+
+[tool.ruff.lint.per-file-ignores]
+# the wording of invoices in six languages, one table row per line
+"src/invoice_extraction/invoice.py" = ["E501"]
+"src/invoice_extraction/layouts.py" = ["E501", "C408"]
+"src/invoice_extraction/compose.py" = ["E501", "C408"]
+"src/invoice_extraction/llm_invoices.py" = ["E501"]
+# the tools' API payloads, one record per line
+"scripts/realset/*.py" = ["E501"]
+
+[tool.ruff.lint.pydocstyle]
+convention = "pep257"
+
+[tool.mypy]
+python_version = "3.11"
+files = ["src", "tests", "scripts"]
+strict = true
+warn_unreachable = true
+untyped_calls_exclude = ["transformers"]
+
+[[tool.mypy.overrides]]
+module = ["onnxruntime.*", "faker.*", "tokenizers.*"]
+ignore_missing_imports = true
+
+# scripts/realset/igen.py runs with `uv run --with InvoiceGenerator`
+[[tool.mypy.overrides]]
+module = ["InvoiceGenerator.*", "babel.*"]
+ignore_missing_imports = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = ["-q", "--strict-markers", "--strict-config"]
+xfail_strict = true

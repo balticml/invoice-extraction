@@ -1,0 +1,23 @@
+{
+ "id": "igen-en-24",
+ "lang": "en",
+ "tool": "InvoiceGenerator",
+ "layout": "simple",
+ "values": {
+  "SELLER": "Wallis PLC",
+  "SELLER_VAT": "GB488687072",
+  "BUYER": "Morgan, Townsend and Day",
+  "NUMBER": "FV-71107",
+  "ISSUE_DATE": "2026-08-23",
+  "DUE_DATE": "2026-09-22",
+  "NET": "289.93",
+  "VAT": "57.99",
+  "TOTAL": "347.92",
+  "IBAN": "GB22MHBR62243370335736",
+  "BUYER_VAT": "GB795335492"
+ },
+ "printed": {
+  "ISSUE_DATE": "Aug 23, 2026",
+  "DUE_DATE": "Sep 22, 2026"
+ }
+}

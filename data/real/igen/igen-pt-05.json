@@ -1,0 +1,23 @@
+{
+ "id": "igen-pt-05",
+ "lang": "pt",
+ "tool": "InvoiceGenerator",
+ "layout": "simple",
+ "values": {
+  "SELLER": "Castro",
+  "SELLER_VAT": "PT500012598",
+  "BUYER": "Loureiro S/A",
+  "NUMBER": "FV-14289",
+  "ISSUE_DATE": "2026-03-07",
+  "DUE_DATE": "2026-04-06",
+  "NET": "1177.48",
+  "VAT": "270.82",
+  "TOTAL": "1448.30",
+  "IBAN": "PT81384828366154793646644",
+  "BUYER_VAT": "PT542488531"
+ },
+ "printed": {
+  "ISSUE_DATE": "7 de mar. de 2026",
+  "DUE_DATE": "6 de abr. de 2026"
+ }
+}

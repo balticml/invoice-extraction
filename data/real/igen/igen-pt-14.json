@@ -1,0 +1,22 @@
+{
+ "id": "igen-pt-14",
+ "lang": "pt",
+ "tool": "InvoiceGenerator",
+ "layout": "simple",
+ "values": {
+  "SELLER": "Nunes",
+  "SELLER_VAT": "PT541479610",
+  "BUYER": "Pereira",
+  "NUMBER": "FV-48359",
+  "ISSUE_DATE": "2026-09-23",
+  "DUE_DATE": "2026-10-07",
+  "NET": "1864.86",
+  "VAT": "428.92",
+  "TOTAL": "2293.78",
+  "IBAN": "PT80374780549940579551522"
+ },
+ "printed": {
+  "ISSUE_DATE": "23 de set. de 2026",
+  "DUE_DATE": "7 de out. de 2026"
+ }
+}

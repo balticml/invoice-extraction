@@ -1,0 +1,19 @@
+{
+ "id": "dolibarr-fr-04",
+ "lang": "fr",
+ "tool": "Dolibarr 20",
+ "layout": "sponge",
+ "values": {
+  "SELLER": "Jacquot Hamel S.A.",
+  "SELLER_VAT": "FR00223100772",
+  "BUYER": "Durand",
+  "BUYER_VAT": "FR87383679160",
+  "NUMBER": "FA2602-0006",
+  "ISSUE_DATE": "2026-02-27",
+  "DUE_DATE": "2026-03-29",
+  "NET": "8666.95000000",
+  "VAT": "1733.39000000",
+  "TOTAL": "10400.34000000",
+  "IBAN": "FR2683783266166304940326991"
+ }
+}

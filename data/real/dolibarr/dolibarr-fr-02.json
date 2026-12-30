@@ -1,0 +1,19 @@
+{
+ "id": "dolibarr-fr-02",
+ "lang": "fr",
+ "tool": "Dolibarr 20",
+ "layout": "sponge",
+ "values": {
+  "SELLER": "Navarro Petitjean SARL",
+  "SELLER_VAT": "FR39977893287",
+  "BUYER": "Mercier S.A.S.",
+  "BUYER_VAT": "FR27176661934",
+  "NUMBER": "FA2606-0004",
+  "ISSUE_DATE": "2026-06-26",
+  "DUE_DATE": "2026-07-26",
+  "NET": "84.08000000",
+  "VAT": "16.82000000",
+  "TOTAL": "100.90000000",
+  "IBAN": "FR6392174218096792908100339"
+ }
+}

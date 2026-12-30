@@ -1,0 +1,24 @@
+__pycache__/
+*.pyc
+.venv/
+.ruff_cache/
+.pytest_cache/
+.mypy_cache/
+*.egg-info/
+node_modules/
+# generated data, runs and exports are made again by the commands; the LLM-written invoices are
+# committed (an LLM's output cannot be made again exactly), the test set with its hand check
+data/*
+!data/test/
+!data/llm-train/
+# the real-layout test set: tool exports committed; FeRD samples stay local (their licence), files
+# made from them too (scripts/realset/label.py makes them again)
+!data/real/
+data/real/ferd/
+data/real/*.jsonl
+runs/
+artifacts/
+.DS_Store
+Thumbs.db
+.vscode/
+realset-tools/

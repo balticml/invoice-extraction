@@ -1,0 +1,22 @@
+{
+ "id": "igen-cs-04",
+ "lang": "cs",
+ "tool": "InvoiceGenerator",
+ "layout": "simple",
+ "values": {
+  "SELLER": "Machová Kopecký s.r.o.",
+  "SELLER_VAT": "CZ29092086",
+  "BUYER": "Štěpánková Beran s.r.o.",
+  "NUMBER": "2026-2242",
+  "ISSUE_DATE": "2026-05-23",
+  "DUE_DATE": "2026-06-22",
+  "NET": "814.13",
+  "VAT": "170.97",
+  "TOTAL": "985.10",
+  "IBAN": "CZ4012447480750511041934"
+ },
+ "printed": {
+  "ISSUE_DATE": "23. 5. 2026",
+  "DUE_DATE": "22. 6. 2026"
+ }
+}

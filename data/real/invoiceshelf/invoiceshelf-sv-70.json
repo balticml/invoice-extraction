@@ -1,0 +1,19 @@
+{
+ "id": "invoiceshelf-sv-70",
+ "lang": "sv",
+ "tool": "InvoiceShelf",
+ "layout": "invoice1",
+ "values": {
+  "SELLER": "Johansson AB",
+  "SELLER_VAT": "SE585647390401",
+  "BUYER": "Olsson Petersson HB",
+  "NUMBER": "INV-5052-071",
+  "ISSUE_DATE": "2026-08-17",
+  "DUE_DATE": "2026-08-31",
+  "NET": "1013.75",
+  "VAT": "253.44",
+  "TOTAL": "1267.19",
+  "IBAN": "SE8599082124513931258321",
+  "BUYER_VAT": "SE590083693201"
+ }
+}

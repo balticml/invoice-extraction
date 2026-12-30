@@ -1,0 +1,19 @@
+{
+ "id": "ninja-lv-31",
+ "lang": "lv",
+ "tool": "InvoiceNinja",
+ "layout": "Plain",
+ "values": {
+  "SELLER": "Balode, Lapsa and Roze",
+  "SELLER_VAT": "LV44134608889",
+  "BUYER": "Liepa-Rozīte",
+  "NUMBER": "0284",
+  "ISSUE_DATE": "2026-05-07",
+  "DUE_DATE": "2026-05-21",
+  "NET": "5590.21",
+  "VAT": "1173.94",
+  "TOTAL": "6764.15",
+  "IBAN": "LV07UAPM6059984005598",
+  "BUYER_VAT": "LV42567819808"
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "id": "ninja-fr-44",
+ "lang": "fr",
+ "tool": "InvoiceNinja",
+ "layout": "Modern",
+ "values": {
+  "SELLER": "Mary",
+  "SELLER_VAT": "FR18588506374",
+  "BUYER": "Costa S.A.R.L.",
+  "NUMBER": "0231",
+  "ISSUE_DATE": "2026-02-06",
+  "DUE_DATE": "2026-03-08",
+  "NET": "536.94",
+  "VAT": "107.39",
+  "TOTAL": "644.33",
+  "IBAN": "FR5195606805543171034673851"
+ }
+}

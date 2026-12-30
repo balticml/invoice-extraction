@@ -1,0 +1,19 @@
+{
+ "id": "ninja-pl-46",
+ "lang": "pl",
+ "tool": "InvoiceNinja",
+ "layout": "Clean",
+ "values": {
+  "SELLER": "Grupa Kołaczek-Sygut S.A.",
+  "SELLER_VAT": "PL9230850959",
+  "BUYER": "Fundacja Leoniak-Małyszek Sp.j.",
+  "NUMBER": "0233",
+  "ISSUE_DATE": "2026-03-06",
+  "DUE_DATE": "2026-04-05",
+  "NET": "601.10",
+  "VAT": "138.25",
+  "TOTAL": "739.35",
+  "IBAN": "PL59386358573753795164912003",
+  "BUYER_VAT": "PL2874029020"
+ }
+}

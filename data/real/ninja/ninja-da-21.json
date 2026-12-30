@@ -1,0 +1,19 @@
+{
+ "id": "ninja-da-21",
+ "lang": "da",
+ "tool": "InvoiceNinja",
+ "layout": "Calm",
+ "values": {
+  "SELLER": "Clausen & Olesen A/S",
+  "SELLER_VAT": "DK28380321",
+  "BUYER": "Friis & Larsen ApS",
+  "NUMBER": "0274",
+  "ISSUE_DATE": "2026-06-03",
+  "DUE_DATE": "2026-06-17",
+  "NET": "2233.04",
+  "VAT": "558.26",
+  "TOTAL": "2791.30",
+  "IBAN": "DK3610707860463690",
+  "BUYER_VAT": "DK20802944"
+ }
+}

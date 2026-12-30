@@ -1,0 +1,19 @@
+{
+ "id": "ninja-da-04",
+ "lang": "da",
+ "tool": "InvoiceNinja",
+ "layout": "Elegant",
+ "values": {
+  "SELLER": "Rasmussen A/S",
+  "SELLER_VAT": "DK26425034",
+  "BUYER": "Mogensen ApS",
+  "NUMBER": "0257",
+  "ISSUE_DATE": "2026-09-19",
+  "DUE_DATE": "2026-10-03",
+  "NET": "5595.48",
+  "VAT": "1398.87",
+  "TOTAL": "6994.35",
+  "IBAN": "DK5463142095948915",
+  "BUYER_VAT": "DK24047857"
+ }
+}

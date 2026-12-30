@@ -1,0 +1,19 @@
+{
+ "id": "ninja-en-60",
+ "lang": "en",
+ "tool": "InvoiceNinja",
+ "layout": "Elegant",
+ "values": {
+  "SELLER": "Patel, Jones and Barton",
+  "SELLER_VAT": "GB556413540",
+  "BUYER": "Reid-Bradley",
+  "NUMBER": "0247",
+  "ISSUE_DATE": "2026-10-05",
+  "DUE_DATE": "2026-10-19",
+  "NET": "2094.36",
+  "VAT": "418.87",
+  "TOTAL": "2513.23",
+  "IBAN": "GB21UKZM92491946744599",
+  "BUYER_VAT": "GB189658100"
+ }
+}

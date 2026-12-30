@@ -1,0 +1,23 @@
+{
+ "id": "igen-en-18",
+ "lang": "en",
+ "tool": "InvoiceGenerator",
+ "layout": "simple",
+ "values": {
+  "SELLER": "Gallagher LLC",
+  "SELLER_VAT": "GB030997267",
+  "BUYER": "Jones, Smith and Walker",
+  "NUMBER": "INV-72657",
+  "ISSUE_DATE": "2026-07-26",
+  "DUE_DATE": "2026-08-25",
+  "NET": "20434.00",
+  "VAT": "4086.80",
+  "TOTAL": "24520.80",
+  "IBAN": "GB49YHRN38540007623266",
+  "BUYER_VAT": "GB201779180"
+ },
+ "printed": {
+  "ISSUE_DATE": "Jul 26, 2026",
+  "DUE_DATE": "Aug 25, 2026"
+ }
+}

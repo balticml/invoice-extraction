@@ -1,0 +1,22 @@
+{
+ "id": "igen-pt-23",
+ "lang": "pt",
+ "tool": "InvoiceGenerator",
+ "layout": "simple",
+ "values": {
+  "SELLER": "Baptista S/A",
+  "SELLER_VAT": "PT575857170",
+  "BUYER": "Alves",
+  "NUMBER": "FV-41935",
+  "ISSUE_DATE": "2026-07-04",
+  "DUE_DATE": "2026-08-03",
+  "NET": "6479.68",
+  "VAT": "1490.33",
+  "TOTAL": "7970.01",
+  "IBAN": "PT28927430897379958338742"
+ },
+ "printed": {
+  "ISSUE_DATE": "4 de jul. de 2026",
+  "DUE_DATE": "3 de ago. de 2026"
+ }
+}

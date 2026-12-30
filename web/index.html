@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Invoice widget: dev page</title>
+<style>
+  /* Stand-in for the website's style.css: its tokens and the page classes around the widget.
+     The widget's own rules are in invoice-widget.css, the file the website links too. */
+  :root{
+    --paper:#EEF2F3; --white:#FFFFFF; --ink:#111111; --text:#333333; --muted:#444444;
+    --sea:#1D5566; --deep:#0E2E38; --amber:#E3A22A; --hair:#2A5562; --mist:#C9D3D6;
+    /* sea-greys beside --mist (hairlines): --tint for highlighted text and quiet fills, --haze for
+       chart bars and the border of an undecided tag */
+    --tint:#DCE7EA; --haze:#B5C8CE;
+    /* fallbacks in order: macOS, Windows, Linux, generic */
+    --display:Jost,"IBM Plex Sans",Futura,"Century Gothic",system-ui,sans-serif;
+    --sans:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+    --mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,"DejaVu Sans Mono",monospace;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);line-height:1.5}
+  :focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+  main{max-width:1100px;margin:0 auto;padding:48px 16px}
+  h1{margin:0 0 24px;font:500 28px var(--display)}
+  p.hint{font-size:14px;color:var(--muted)}
+  code{font-family:var(--mono);overflow-wrap:anywhere}
+</style>
+<link rel="stylesheet" href="./invoice-widget.css">
+</head>
+<body>
+<main>
+  <h1>Read an invoice in a second</h1>
+  <div id="demo" class="iv"></div>
+  <p class="hint">
+    Serve the repo root (<code>python -m http.server 8000</code>) and open <code>/web/</code>: loads
+    <code>balticml/mmbert-small-invoice-extraction</code> from Hugging Face and the example PDFs from
+    <code>data/</code>. Local export: <code>/web/?export=&lt;name&gt;</code> loads <code>/artifacts/&lt;name&gt;/</code>.
+  </p>
+</main>
+<script type="module">
+  import { DEFAULTS } from "./config.js";
+  import { createInvoiceWidget } from "./invoice-widget.js";
+  const exportName = new URLSearchParams(location.search).get("export");
+  const model = exportName ? { localModelPath: "/artifacts/", modelId: exportName } : {};
+  // the website keeps the examples in one folder; here each is where the repo has it
+  const folder = (url) => (url.startsWith("test-") ? "test/pdf/" : `real/${url.split("-")[0]}/`);
+  const examples = DEFAULTS.examples.map((ex) => ({ ...ex, url: folder(ex.url) + ex.url }));
+  window.invoiceWidget = createInvoiceWidget(document.querySelector("#demo"), { ...model, examplesUrl: "/data/", examples });
+</script>
+</body>
+</html>

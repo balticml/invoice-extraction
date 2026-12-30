@@ -1,0 +1,18 @@
+{
+ "id": "ninja-en-48",
+ "lang": "en",
+ "tool": "InvoiceNinja",
+ "layout": "Tech",
+ "values": {
+  "SELLER": "Scott, Rowley and Page",
+  "SELLER_VAT": "GB036698243",
+  "BUYER": "Woods, Thompson and Taylor",
+  "NUMBER": "0235",
+  "ISSUE_DATE": "2026-04-03",
+  "DUE_DATE": "2026-05-03",
+  "NET": "1650.80",
+  "VAT": "330.16",
+  "TOTAL": "1980.96",
+  "IBAN": "GB48SPWJ79241403973901"
+ }
+}

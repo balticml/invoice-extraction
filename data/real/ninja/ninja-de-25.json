@@ -1,0 +1,18 @@
+{
+ "id": "ninja-de-25",
+ "lang": "de",
+ "tool": "InvoiceNinja",
+ "layout": "Modern",
+ "values": {
+  "SELLER": "Gunpf",
+  "SELLER_VAT": "DE593520273",
+  "BUYER": "Weimer",
+  "NUMBER": "0212",
+  "ISSUE_DATE": "2026-05-11",
+  "DUE_DATE": "2026-06-10",
+  "NET": "3774.94",
+  "VAT": "717.24",
+  "TOTAL": "4492.18",
+  "IBAN": "DE82350007570493211990"
+ }
+}

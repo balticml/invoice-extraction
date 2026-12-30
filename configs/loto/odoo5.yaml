@@ -1,0 +1,18 @@
+# configs/loto/no-odoo.yaml plus five Odoo invoices, ten times over (scripts/realset/splits.py,
+# adaptation.py).
+name: loto-odoo5
+model: jhu-clsp/mmBERT-small
+layers: 12
+max_length: 512
+overlap: 32
+epochs: 4
+learning_rate: 5.0e-5
+batch_size: 16
+eval_batch_size: 32
+warmup_ratio: 0.06
+weight_decay: 0.01
+dropout: 0.1
+bf16: true
+seed: 42
+train_splits: [train, llm-train, llm-train, llm-train, dolibarr-train, dolibarr-train, odoo5-train, odoo5-train, odoo5-train, odoo5-train, odoo5-train, odoo5-train, odoo5-train, odoo5-train, odoo5-train, odoo5-train]
+validation_split: llm-validation

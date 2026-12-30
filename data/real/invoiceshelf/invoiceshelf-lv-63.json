@@ -1,0 +1,19 @@
+{
+ "id": "invoiceshelf-lv-63",
+ "lang": "lv",
+ "tool": "InvoiceShelf",
+ "layout": "invoice3",
+ "values": {
+  "SELLER": "Puriņš, Zālītis and Lapsa",
+  "SELLER_VAT": "LV43243096782",
+  "BUYER": "Jaunzema, Cīrulis and Priedīte",
+  "NUMBER": "INV-5052-064",
+  "ISSUE_DATE": "2026-03-18",
+  "DUE_DATE": "2026-04-17",
+  "NET": "9626.83",
+  "VAT": "2021.63",
+  "TOTAL": "11648.46",
+  "IBAN": "LV51JOOR2701516431939",
+  "BUYER_VAT": "LV41655502112"
+ }
+}

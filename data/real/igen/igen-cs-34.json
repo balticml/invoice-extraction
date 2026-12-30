@@ -1,0 +1,23 @@
+{
+ "id": "igen-cs-34",
+ "lang": "cs",
+ "tool": "InvoiceGenerator",
+ "layout": "simple",
+ "values": {
+  "SELLER": "Matějková Janečková o.s.",
+  "SELLER_VAT": "CZ28340001",
+  "BUYER": "Šťastná a.s.",
+  "NUMBER": "2026-52191",
+  "ISSUE_DATE": "2026-05-29",
+  "DUE_DATE": "2026-06-12",
+  "NET": "5183.30",
+  "VAT": "1088.49",
+  "TOTAL": "6271.79",
+  "IBAN": "CZ2247364850451673611782",
+  "BUYER_VAT": "CZ22212507"
+ },
+ "printed": {
+  "ISSUE_DATE": "29. 5. 2026",
+  "DUE_DATE": "12. 6. 2026"
+ }
+}

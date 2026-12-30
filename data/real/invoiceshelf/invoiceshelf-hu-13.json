@@ -1,0 +1,19 @@
+{
+ "id": "invoiceshelf-hu-13",
+ "lang": "hu",
+ "tool": "InvoiceShelf",
+ "layout": "invoice2",
+ "values": {
+  "SELLER": "Kiss Horváth Zrt.",
+  "SELLER_VAT": "HU19260329",
+  "BUYER": "Lakatos és Fekete Zrt.",
+  "NUMBER": "INV-4933-014",
+  "ISSUE_DATE": "2026-06-27",
+  "DUE_DATE": "2026-07-27",
+  "NET": "1965.89",
+  "VAT": "530.79",
+  "TOTAL": "2496.68",
+  "IBAN": "HU24111815213453124121273834",
+  "BUYER_VAT": "HU14225907"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "id": "invoiceshelf-no-17",
+ "lang": "no",
+ "tool": "InvoiceShelf",
+ "layout": "invoice3",
+ "values": {
+  "SELLER": "Gulbrandsen ASA",
+  "SELLER_VAT": "NO980884716",
+  "BUYER": "Nguyen og Sønner",
+  "NUMBER": "INV-4933-018",
+  "ISSUE_DATE": "2026-02-25",
+  "DUE_DATE": "2026-03-11",
+  "NET": "200.53",
+  "VAT": "50.13",
+  "TOTAL": "250.66",
+  "IBAN": "NO5111409122535",
+  "BUYER_VAT": "NO987309229"
+ }
+}

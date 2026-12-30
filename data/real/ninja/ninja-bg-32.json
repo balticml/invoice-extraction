@@ -1,0 +1,19 @@
+{
+ "id": "ninja-bg-32",
+ "lang": "bg",
+ "tool": "InvoiceNinja",
+ "layout": "Calm",
+ "values": {
+  "SELLER": "Клатикрушев Рангелов SD",
+  "SELLER_VAT": "BG174459421",
+  "BUYER": "Младенов Тодорова КД",
+  "NUMBER": "0285",
+  "ISSUE_DATE": "2026-05-11",
+  "DUE_DATE": "2026-05-25",
+  "NET": "322.54",
+  "VAT": "64.51",
+  "TOTAL": "387.05",
+  "IBAN": "BG37XIFW57827560881292",
+  "BUYER_VAT": "BG145587069"
+ }
+}

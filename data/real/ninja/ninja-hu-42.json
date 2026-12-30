@@ -1,0 +1,19 @@
+{
+ "id": "ninja-hu-42",
+ "lang": "hu",
+ "tool": "InvoiceNinja",
+ "layout": "Calm",
+ "values": {
+  "SELLER": "Varga Kft.",
+  "SELLER_VAT": "HU11034823",
+  "BUYER": "Oláh Bt.",
+  "NUMBER": "0295",
+  "ISSUE_DATE": "2026-03-25",
+  "DUE_DATE": "2026-04-24",
+  "NET": "1766.00",
+  "VAT": "477.00",
+  "TOTAL": "2243.00",
+  "IBAN": "HU91878296082966783532587381",
+  "BUYER_VAT": "HU13896326"
+ }
+}

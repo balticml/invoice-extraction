@@ -1,0 +1,18 @@
+{
+ "id": "ninja-no-39",
+ "lang": "no",
+ "tool": "InvoiceNinja",
+ "layout": "Bold",
+ "values": {
+  "SELLER": "Strand, Moe og Bøe",
+  "SELLER_VAT": "NO945965509",
+  "BUYER": "Vik Gruppen",
+  "NUMBER": "0292",
+  "ISSUE_DATE": "2026-09-29",
+  "DUE_DATE": "2026-10-29",
+  "NET": "3595.88",
+  "VAT": "898.97",
+  "TOTAL": "4494.85",
+  "IBAN": "NO3656178503581"
+ }
+}

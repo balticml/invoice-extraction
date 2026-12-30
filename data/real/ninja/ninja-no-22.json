@@ -1,0 +1,19 @@
+{
+ "id": "ninja-no-22",
+ "lang": "no",
+ "tool": "InvoiceNinja",
+ "layout": "Tech",
+ "values": {
+  "SELLER": "Christensen-Myhre",
+  "SELLER_VAT": "NO955638492",
+  "BUYER": "Solheim, Paulsen og Lien",
+  "NUMBER": "0275",
+  "ISSUE_DATE": "2026-07-25",
+  "DUE_DATE": "2026-08-08",
+  "NET": "622.24",
+  "VAT": "155.56",
+  "TOTAL": "777.80",
+  "IBAN": "NO0365883750614",
+  "BUYER_VAT": "NO990534519"
+ }
+}

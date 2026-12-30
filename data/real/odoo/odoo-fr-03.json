@@ -1,0 +1,19 @@
+{
+ "id": "odoo-fr-03",
+ "lang": "fr",
+ "tool": "Odoo 17",
+ "layout": "striped",
+ "values": {
+  "SELLER": "Martel et Fils",
+  "SELLER_VAT": "FR60585260574",
+  "BUYER": "Pineau Grenier S.A.S.",
+  "BUYER_VAT": "FR19623390452",
+  "NUMBER": "INV/2026/00004",
+  "ISSUE_DATE": "2026-01-09",
+  "DUE_DATE": "2026-02-08",
+  "NET": "15738.17",
+  "VAT": "3147.63",
+  "TOTAL": "18885.8",
+  "IBAN": "FR2679380927525309318561008"
+ }
+}

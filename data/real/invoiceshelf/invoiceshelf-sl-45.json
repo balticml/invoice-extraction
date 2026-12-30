@@ -1,0 +1,19 @@
+{
+ "id": "invoiceshelf-sl-45",
+ "lang": "sl",
+ "tool": "InvoiceShelf",
+ "layout": "invoice2",
+ "values": {
+  "SELLER": "Cvetko d.o.o.",
+  "SELLER_VAT": "SI52418094",
+  "BUYER": "Karolina Kovačič s.p.",
+  "NUMBER": "INV-4933-046",
+  "ISSUE_DATE": "2026-02-16",
+  "DUE_DATE": "2026-03-18",
+  "NET": "1131.00",
+  "VAT": "248.82",
+  "TOTAL": "1379.82",
+  "IBAN": "SI11220922300715693",
+  "BUYER_VAT": "SI53639798"
+ }
+}

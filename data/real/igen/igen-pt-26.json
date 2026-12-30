@@ -1,0 +1,23 @@
+{
+ "id": "igen-pt-26",
+ "lang": "pt",
+ "tool": "InvoiceGenerator",
+ "layout": "simple",
+ "values": {
+  "SELLER": "Antunes Mota S/A",
+  "SELLER_VAT": "PT558487246",
+  "BUYER": "Abreu S/A",
+  "NUMBER": "INV-36673",
+  "ISSUE_DATE": "2026-09-21",
+  "DUE_DATE": "2026-10-05",
+  "NET": "8471.70",
+  "VAT": "1948.49",
+  "TOTAL": "10420.19",
+  "IBAN": "PT74087091801195661235738",
+  "BUYER_VAT": "PT536564027"
+ },
+ "printed": {
+  "ISSUE_DATE": "21 de set. de 2026",
+  "DUE_DATE": "5 de out. de 2026"
+ }
+}

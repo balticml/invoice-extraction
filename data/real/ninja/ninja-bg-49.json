@@ -1,0 +1,19 @@
+{
+ "id": "ninja-bg-49",
+ "lang": "bg",
+ "tool": "InvoiceNinja",
+ "layout": "Modern",
+ "values": {
+  "SELLER": "Иликьов KD",
+  "SELLER_VAT": "BG167178678",
+  "BUYER": "Колев OOD",
+  "NUMBER": "0302",
+  "ISSUE_DATE": "2026-07-04",
+  "DUE_DATE": "2026-08-03",
+  "NET": "1422.78",
+  "VAT": "284.56",
+  "TOTAL": "1707.34",
+  "IBAN": "BG33CMOB45655328331753",
+  "BUYER_VAT": "BG131936219"
+ }
+}

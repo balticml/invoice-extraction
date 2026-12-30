@@ -1,0 +1,19 @@
+{
+ "id": "ninja-pt-36",
+ "lang": "pt",
+ "tool": "InvoiceNinja",
+ "layout": "Creative",
+ "values": {
+  "SELLER": "Anjos",
+  "SELLER_VAT": "PT549268120",
+  "BUYER": "Pereira Lda.",
+  "NUMBER": "0289",
+  "ISSUE_DATE": "2026-06-09",
+  "DUE_DATE": "2026-07-09",
+  "NET": "2171.36",
+  "VAT": "499.42",
+  "TOTAL": "2670.78",
+  "IBAN": "PT67192227136809484447654",
+  "BUYER_VAT": "PT559352174"
+ }
+}

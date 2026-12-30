@@ -1,0 +1,19 @@
+{
+ "id": "fakturownia-de-17",
+ "lang": "de",
+ "tool": "Fakturownia",
+ "layout": "default",
+ "values": {
+  "SELLER": "Rutowicz Sp.k.",
+  "SELLER_VAT": "PL1270718989",
+  "BUYER": "Kraushaar Neuschäfer AG & Co. KGaA",
+  "BUYER_VAT": "DE520294835",
+  "NUMBER": "2/04/2026",
+  "ISSUE_DATE": "2026-04-16",
+  "DUE_DATE": "2026-04-30",
+  "NET": "7469.86",
+  "VAT": "1718.08",
+  "TOTAL": "9187.94",
+  "IBAN": "PL03225559431212652083629057"
+ }
+}

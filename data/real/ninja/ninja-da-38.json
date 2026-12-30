@@ -1,0 +1,19 @@
+{
+ "id": "ninja-da-38",
+ "lang": "da",
+ "tool": "InvoiceNinja",
+ "layout": "Modern",
+ "values": {
+  "SELLER": "Madsen ApS",
+  "SELLER_VAT": "DK23633159",
+  "BUYER": "Bruun & Bech A/S",
+  "NUMBER": "0291",
+  "ISSUE_DATE": "2026-02-05",
+  "DUE_DATE": "2026-03-07",
+  "NET": "6047.53",
+  "VAT": "1511.89",
+  "TOTAL": "7559.42",
+  "IBAN": "DK1391749061773527",
+  "BUYER_VAT": "DK26750539"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "id": "fakturownia-de-08",
+ "lang": "de",
+ "tool": "Fakturownia",
+ "layout": "default",
+ "values": {
+  "SELLER": "Rutowicz Sp.k.",
+  "SELLER_VAT": "PL1270718989",
+  "BUYER": "Freudenberger AG & Co. OHG",
+  "BUYER_VAT": "DE469033768",
+  "NUMBER": "2/01/2026",
+  "ISSUE_DATE": "2026-01-30",
+  "DUE_DATE": "2026-03-01",
+  "NET": "2506.5",
+  "VAT": "576.5",
+  "TOTAL": "3083.0",
+  "IBAN": "PL03225559431212652083629057"
+ }
+}

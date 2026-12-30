@@ -1,0 +1,23 @@
+{
+ "id": "igen-cs-19",
+ "lang": "cs",
+ "tool": "InvoiceGenerator",
+ "layout": "simple",
+ "values": {
+  "SELLER": "Žák Zeman a.s.",
+  "SELLER_VAT": "CZ28543874",
+  "BUYER": "Říha v.o.s.",
+  "NUMBER": "2026-40298",
+  "ISSUE_DATE": "2026-02-01",
+  "DUE_DATE": "2026-02-15",
+  "NET": "2379.06",
+  "VAT": "499.60",
+  "TOTAL": "2878.66",
+  "IBAN": "CZ2995638046851460260163",
+  "BUYER_VAT": "CZ22319999"
+ },
+ "printed": {
+  "ISSUE_DATE": "1. 2. 2026",
+  "DUE_DATE": "15. 2. 2026"
+ }
+}

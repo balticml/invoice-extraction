@@ -1,0 +1,19 @@
+{
+ "id": "ninja-cs-06",
+ "lang": "cs",
+ "tool": "InvoiceNinja",
+ "layout": "Business",
+ "values": {
+  "SELLER": "Hruška",
+  "SELLER_VAT": "CZ21869987",
+  "BUYER": "Sýkora a.s.",
+  "NUMBER": "0259",
+  "ISSUE_DATE": "2026-05-05",
+  "DUE_DATE": "2026-06-04",
+  "NET": "10524.82",
+  "VAT": "2210.22",
+  "TOTAL": "12735.04",
+  "IBAN": "CZ9464912003732167104352",
+  "BUYER_VAT": "CZ27537951"
+ }
+}

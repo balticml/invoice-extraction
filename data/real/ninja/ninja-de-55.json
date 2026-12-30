@@ -1,0 +1,19 @@
+{
+ "id": "ninja-de-55",
+ "lang": "de",
+ "tool": "InvoiceNinja",
+ "layout": "Clean",
+ "values": {
+  "SELLER": "Benthin Hahn GmbH & Co. KG",
+  "SELLER_VAT": "DE966051384",
+  "BUYER": "Keudel Hein KGaA",
+  "NUMBER": "0242",
+  "ISSUE_DATE": "2026-07-11",
+  "DUE_DATE": "2026-08-10",
+  "NET": "1860.15",
+  "VAT": "353.43",
+  "TOTAL": "2213.58",
+  "IBAN": "DE44763457691405165583",
+  "BUYER_VAT": "DE378034458"
+ }
+}

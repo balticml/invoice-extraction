@@ -1,0 +1,18 @@
+{
+ "id": "ninja-ro-43",
+ "lang": "ro",
+ "tool": "InvoiceNinja",
+ "layout": "Tech",
+ "values": {
+  "SELLER": "Voinea Ioniță OC1",
+  "SELLER_VAT": "RO1202317469",
+  "BUYER": "Ene Toma SRL",
+  "NUMBER": "0296",
+  "ISSUE_DATE": "2026-03-31",
+  "DUE_DATE": "2026-04-14",
+  "NET": "3576.80",
+  "VAT": "751.13",
+  "TOTAL": "4327.93",
+  "IBAN": "RO61VDIV5574483229238627"
+ }
+}

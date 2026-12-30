@@ -1,0 +1,18 @@
+{
+ "id": "invoiceshelf-uk-23",
+ "lang": "uk",
+ "tool": "InvoiceShelf",
+ "layout": "invoice3",
+ "values": {
+  "SELLER": "Бабак, Шелест and Орлик",
+  "SELLER_VAT": "293821688608",
+  "BUYER": "Данилюк PLC",
+  "NUMBER": "INV-4933-024",
+  "ISSUE_DATE": "2026-09-12",
+  "DUE_DATE": "2026-09-26",
+  "NET": "3655.65",
+  "VAT": "731.13",
+  "TOTAL": "4386.78",
+  "IBAN": "UA523188725863338741972548983"
+ }
+}

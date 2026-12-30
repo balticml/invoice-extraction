@@ -1,0 +1,19 @@
+{
+ "id": "invoiceshelf-sv-22",
+ "lang": "sv",
+ "tool": "InvoiceShelf",
+ "layout": "invoice2",
+ "values": {
+  "SELLER": "Persson & Olsson HB",
+  "SELLER_VAT": "SE535031279801",
+  "BUYER": "Brandt & Östberg AB",
+  "NUMBER": "INV-4933-023",
+  "ISSUE_DATE": "2026-05-17",
+  "DUE_DATE": "2026-06-16",
+  "NET": "240.08",
+  "VAT": "60.02",
+  "TOTAL": "300.10",
+  "IBAN": "SE1471733105324583773853",
+  "BUYER_VAT": "SE520572453601"
+ }
+}

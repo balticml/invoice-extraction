@@ -1,0 +1,19 @@
+{
+ "id": "ninja-de-31",
+ "lang": "de",
+ "tool": "InvoiceNinja",
+ "layout": "Hipster",
+ "values": {
+  "SELLER": "Liebelt",
+  "SELLER_VAT": "DE139416330",
+  "BUYER": "Textor Mangold AG & Co. KGaA",
+  "NUMBER": "0218",
+  "ISSUE_DATE": "2026-05-30",
+  "DUE_DATE": "2026-06-13",
+  "NET": "6207.13",
+  "VAT": "1179.36",
+  "TOTAL": "7386.49",
+  "IBAN": "DE57734553273143975824",
+  "BUYER_VAT": "DE659577673"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "id": "invoiceshelf-da-32",
+ "lang": "da",
+ "tool": "InvoiceShelf",
+ "layout": "invoice1",
+ "values": {
+  "SELLER": "Holst & Hansen ApS",
+  "SELLER_VAT": "DK25728564",
+  "BUYER": "Kristiansen A/S",
+  "NUMBER": "INV-4933-033",
+  "ISSUE_DATE": "2026-08-02",
+  "DUE_DATE": "2026-08-16",
+  "NET": "3285.18",
+  "VAT": "821.30",
+  "TOTAL": "4106.48",
+  "IBAN": "DK4884363839123710",
+  "BUYER_VAT": "DK23577976"
+ }
+}

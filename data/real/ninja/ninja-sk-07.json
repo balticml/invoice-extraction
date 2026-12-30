@@ -1,0 +1,19 @@
+{
+ "id": "ninja-sk-07",
+ "lang": "sk",
+ "tool": "InvoiceNinja",
+ "layout": "Modern",
+ "values": {
+  "SELLER": "Dočolomanská",
+  "SELLER_VAT": "SK2039011271",
+  "BUYER": "Borka v.o.s.",
+  "NUMBER": "0260",
+  "ISSUE_DATE": "2026-01-23",
+  "DUE_DATE": "2026-02-22",
+  "NET": "3275.02",
+  "VAT": "753.26",
+  "TOTAL": "4028.28",
+  "IBAN": "SK0715945245097072815915",
+  "BUYER_VAT": "SK2061976653"
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "id": "invoiceshelf-et-34",
+ "lang": "et",
+ "tool": "InvoiceShelf",
+ "layout": "invoice3",
+ "values": {
+  "SELLER": "Urb and Sons",
+  "SELLER_VAT": "EE103620659",
+  "BUYER": "Meier-Kass",
+  "NUMBER": "INV-4933-035",
+  "ISSUE_DATE": "2026-02-20",
+  "DUE_DATE": "2026-03-06",
+  "NET": "4867.43",
+  "VAT": "1168.18",
+  "TOTAL": "6035.61",
+  "IBAN": "EE118712246514466759"
+ }
+}

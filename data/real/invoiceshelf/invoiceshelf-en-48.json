@@ -1,0 +1,18 @@
+{
+ "id": "invoiceshelf-en-48",
+ "lang": "en",
+ "tool": "InvoiceShelf",
+ "layout": "invoice3",
+ "values": {
+  "SELLER": "Fletcher PLC",
+  "SELLER_VAT": "GB244129870",
+  "BUYER": "Field LLC",
+  "NUMBER": "INV-4933-049",
+  "ISSUE_DATE": "2026-10-26",
+  "DUE_DATE": "2026-11-25",
+  "NET": "734.74",
+  "VAT": "146.95",
+  "TOTAL": "881.69",
+  "IBAN": "GB27GGXE17363713329257"
+ }
+}

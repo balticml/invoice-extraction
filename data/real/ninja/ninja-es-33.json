@@ -1,0 +1,19 @@
+{
+ "id": "ninja-es-33",
+ "lang": "es",
+ "tool": "InvoiceNinja",
+ "layout": "Creative",
+ "values": {
+  "SELLER": "Talleres Solé S.Coop.",
+  "SELLER_VAT": "ESD44502620",
+  "BUYER": "Estévez y Prats S.L.",
+  "NUMBER": "0220",
+  "ISSUE_DATE": "2026-02-14",
+  "DUE_DATE": "2026-03-16",
+  "NET": "13512.13",
+  "VAT": "2837.55",
+  "TOTAL": "16349.68",
+  "IBAN": "ES9822753978776553688551",
+  "BUYER_VAT": "ESH98102538"
+ }
+}

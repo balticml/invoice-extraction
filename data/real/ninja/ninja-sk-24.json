@@ -1,0 +1,19 @@
+{
+ "id": "ninja-sk-24",
+ "lang": "sk",
+ "tool": "InvoiceNinja",
+ "layout": "Hipster",
+ "values": {
+  "SELLER": "Bednárik",
+  "SELLER_VAT": "SK2072569961",
+  "BUYER": "Mach",
+  "NUMBER": "0277",
+  "ISSUE_DATE": "2026-02-28",
+  "DUE_DATE": "2026-03-14",
+  "NET": "4101.80",
+  "VAT": "943.41",
+  "TOTAL": "5045.21",
+  "IBAN": "SK5349549025963190489994",
+  "BUYER_VAT": "SK2099328165"
+ }
+}

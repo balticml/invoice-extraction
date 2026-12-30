@@ -1,0 +1,23 @@
+{
+ "id": "igen-pt-02",
+ "lang": "pt",
+ "tool": "InvoiceGenerator",
+ "layout": "simple",
+ "values": {
+  "SELLER": "Domingues Cardoso S/A",
+  "SELLER_VAT": "PT574175253",
+  "BUYER": "Pires",
+  "NUMBER": "2026-51808",
+  "ISSUE_DATE": "2026-04-29",
+  "DUE_DATE": "2026-05-29",
+  "NET": "698.37",
+  "VAT": "160.63",
+  "TOTAL": "859.00",
+  "IBAN": "PT10376708270921171711048",
+  "BUYER_VAT": "PT525796657"
+ },
+ "printed": {
+  "ISSUE_DATE": "29 de abr. de 2026",
+  "DUE_DATE": "29 de mai. de 2026"
+ }
+}

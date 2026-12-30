@@ -1,0 +1,18 @@
+# configs/mmbert-small.yaml plus five of the ZUGFeRD samples (FeRD), ten times over; the run of
+# mmbert-small.yaml is the one without them (scripts/realset/adaptation.py).
+name: loto-ferd5
+model: jhu-clsp/mmBERT-small
+layers: 12
+max_length: 512
+overlap: 32
+epochs: 4
+learning_rate: 5.0e-5
+batch_size: 16
+eval_batch_size: 32
+warmup_ratio: 0.06
+weight_decay: 0.01
+dropout: 0.1
+bf16: true
+seed: 42
+train_splits: [train, llm-train, llm-train, llm-train, tools-train, tools-train, ferd5-train, ferd5-train, ferd5-train, ferd5-train, ferd5-train, ferd5-train, ferd5-train, ferd5-train, ferd5-train, ferd5-train]
+validation_split: llm-validation

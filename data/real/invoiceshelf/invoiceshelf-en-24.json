@@ -1,0 +1,19 @@
+{
+ "id": "invoiceshelf-en-24",
+ "lang": "en",
+ "tool": "InvoiceShelf",
+ "layout": "invoice2",
+ "values": {
+  "SELLER": "Wilson-Rogers",
+  "SELLER_VAT": "GB049690634",
+  "BUYER": "Gallagher, Douglas and Watts",
+  "NUMBER": "INV-4933-025",
+  "ISSUE_DATE": "2026-03-02",
+  "DUE_DATE": "2026-03-16",
+  "NET": "493.70",
+  "VAT": "98.74",
+  "TOTAL": "592.44",
+  "IBAN": "GB59MGES44644887898957",
+  "BUYER_VAT": "GB070138007"
+ }
+}

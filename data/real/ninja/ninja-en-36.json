@@ -1,0 +1,19 @@
+{
+ "id": "ninja-en-36",
+ "lang": "en",
+ "tool": "InvoiceNinja",
+ "layout": "Clean",
+ "values": {
+  "SELLER": "Watson LLC",
+  "SELLER_VAT": "GB302219020",
+  "BUYER": "Webb, Taylor and Ball",
+  "NUMBER": "0223",
+  "ISSUE_DATE": "2026-10-19",
+  "DUE_DATE": "2026-11-18",
+  "NET": "6729.15",
+  "VAT": "1345.83",
+  "TOTAL": "8074.98",
+  "IBAN": "GB29ZYMY38517079235515",
+  "BUYER_VAT": "GB682081533"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "id": "ninja-de-61",
+ "lang": "de",
+ "tool": "InvoiceNinja",
+ "layout": "Creative",
+ "values": {
+  "SELLER": "Mälzer",
+  "SELLER_VAT": "DE193049211",
+  "BUYER": "Kroker Ehlert GmbH & Co. KG",
+  "NUMBER": "0248",
+  "ISSUE_DATE": "2026-08-10",
+  "DUE_DATE": "2026-08-24",
+  "NET": "1385.88",
+  "VAT": "263.32",
+  "TOTAL": "1649.20",
+  "IBAN": "DE58455937070900697604",
+  "BUYER_VAT": "DE191340766"
+ }
+}

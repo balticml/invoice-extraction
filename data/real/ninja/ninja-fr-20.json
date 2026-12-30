@@ -1,0 +1,19 @@
+{
+ "id": "ninja-fr-20",
+ "lang": "fr",
+ "tool": "InvoiceNinja",
+ "layout": "Tech",
+ "values": {
+  "SELLER": "Jacquet S.A.",
+  "SELLER_VAT": "FR05598408453",
+  "BUYER": "Valette",
+  "NUMBER": "0207",
+  "ISSUE_DATE": "2026-01-05",
+  "DUE_DATE": "2026-01-19",
+  "NET": "11438.11",
+  "VAT": "2287.63",
+  "TOTAL": "13725.74",
+  "IBAN": "FR0557921825882067123691326",
+  "BUYER_VAT": "FR31168087976"
+ }
+}

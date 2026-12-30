@@ -1,0 +1,19 @@
+{
+ "id": "ninja-sv-03",
+ "lang": "sv",
+ "tool": "InvoiceNinja",
+ "layout": "Hipster",
+ "values": {
+  "SELLER": "Linde HB",
+  "SELLER_VAT": "SE597657921801",
+  "BUYER": "Arvidsson & Eklöf HB",
+  "NUMBER": "0256",
+  "ISSUE_DATE": "2026-09-13",
+  "DUE_DATE": "2026-10-13",
+  "NET": "1535.08",
+  "VAT": "383.78",
+  "TOTAL": "1918.86",
+  "IBAN": "SE5976545108120731296423",
+  "BUYER_VAT": "SE503553260401"
+ }
+}

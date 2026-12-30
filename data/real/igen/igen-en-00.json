@@ -1,0 +1,23 @@
+{
+ "id": "igen-en-00",
+ "lang": "en",
+ "tool": "InvoiceGenerator",
+ "layout": "simple",
+ "values": {
+  "SELLER": "Davies LLC",
+  "SELLER_VAT": "GB427517938",
+  "BUYER": "Perkins, Campbell and Wheeler",
+  "NUMBER": "INV-75487",
+  "ISSUE_DATE": "2026-04-04",
+  "DUE_DATE": "2026-05-04",
+  "NET": "63.05",
+  "VAT": "12.61",
+  "TOTAL": "75.66",
+  "IBAN": "GB39RYNM20116212872698",
+  "BUYER_VAT": "GB790869571"
+ },
+ "printed": {
+  "ISSUE_DATE": "Apr 4, 2026",
+  "DUE_DATE": "May 4, 2026"
+ }
+}

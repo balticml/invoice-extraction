@@ -1,0 +1,19 @@
+{
+ "id": "ninja-nl-01",
+ "lang": "nl",
+ "tool": "InvoiceNinja",
+ "layout": "Tech",
+ "values": {
+  "SELLER": "Action",
+  "SELLER_VAT": "NL182641533B01",
+  "BUYER": "Koninklijke van Daal",
+  "NUMBER": "0254",
+  "ISSUE_DATE": "2026-02-04",
+  "DUE_DATE": "2026-03-06",
+  "NET": "2046.87",
+  "VAT": "429.85",
+  "TOTAL": "2476.72",
+  "IBAN": "NL74ZFCK5294542124",
+  "BUYER_VAT": "NL781718764B01"
+ }
+}

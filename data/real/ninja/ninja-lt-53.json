@@ -1,0 +1,19 @@
+{
+ "id": "ninja-lt-53",
+ "lang": "lt",
+ "tool": "InvoiceNinja",
+ "layout": "Business",
+ "values": {
+  "SELLER": "Pocius, Žukauskas and Žukauskas",
+  "SELLER_VAT": "LT066461813",
+  "BUYER": "Akelis-Kazlauskas",
+  "NUMBER": "0240",
+  "ISSUE_DATE": "2026-02-17",
+  "DUE_DATE": "2026-03-19",
+  "NET": "3792.90",
+  "VAT": "796.51",
+  "TOTAL": "4589.41",
+  "IBAN": "LT394330713586529304",
+  "BUYER_VAT": "LT767177021610"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "id": "ninja-sl-11",
+ "lang": "sl",
+ "tool": "InvoiceNinja",
+ "layout": "Calm",
+ "values": {
+  "SELLER": "Viktor Miklavčič s.p.",
+  "SELLER_VAT": "SI52698015",
+  "BUYER": "Maruša Breznik s.p.",
+  "NUMBER": "0264",
+  "ISSUE_DATE": "2026-03-02",
+  "DUE_DATE": "2026-03-16",
+  "NET": "3435.42",
+  "VAT": "755.79",
+  "TOTAL": "4191.21",
+  "IBAN": "SI42985390917866106",
+  "BUYER_VAT": "SI59314623"
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "id": "igen-pt-35",
+ "lang": "pt",
+ "tool": "InvoiceGenerator",
+ "layout": "simple",
+ "values": {
+  "SELLER": "Guerreiro Lda.",
+  "SELLER_VAT": "PT597185867",
+  "BUYER": "Azevedo",
+  "NUMBER": "INV-53151",
+  "ISSUE_DATE": "2026-02-05",
+  "DUE_DATE": "2026-02-19",
+  "NET": "1562.02",
+  "VAT": "359.26",
+  "TOTAL": "1921.28",
+  "IBAN": "PT86213004299588869883275"
+ },
+ "printed": {
+  "ISSUE_DATE": "5 de fev. de 2026",
+  "DUE_DATE": "19 de fev. de 2026"
+ }
+}

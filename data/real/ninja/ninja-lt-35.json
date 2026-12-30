@@ -1,0 +1,18 @@
+{
+ "id": "ninja-lt-35",
+ "lang": "lt",
+ "tool": "InvoiceNinja",
+ "layout": "Modern",
+ "values": {
+  "SELLER": "Sakalauskas Inc",
+  "SELLER_VAT": "LT614052849815",
+  "BUYER": "Galdikas, Kiška and Urbonas",
+  "NUMBER": "0222",
+  "ISSUE_DATE": "2026-07-06",
+  "DUE_DATE": "2026-08-05",
+  "NET": "756.18",
+  "VAT": "158.80",
+  "TOTAL": "914.98",
+  "IBAN": "LT828748657035204422"
+ }
+}

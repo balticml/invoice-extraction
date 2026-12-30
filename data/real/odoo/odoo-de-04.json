@@ -1,0 +1,19 @@
+{
+ "id": "odoo-de-04",
+ "lang": "de",
+ "tool": "Odoo 17",
+ "layout": "standard",
+ "values": {
+  "SELLER": "Mangold",
+  "SELLER_VAT": "DE375168696",
+  "BUYER": "Hesse GmbH",
+  "BUYER_VAT": "DE624556080",
+  "NUMBER": "INV/2026/00005",
+  "ISSUE_DATE": "2026-10-07",
+  "DUE_DATE": "2026-10-22",
+  "NET": "977.9",
+  "VAT": "185.8",
+  "TOTAL": "1163.7",
+  "IBAN": "DE72512503161003019909"
+ }
+}

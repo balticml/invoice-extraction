@@ -1,0 +1,23 @@
+{
+ "id": "igen-cs-31",
+ "lang": "cs",
+ "tool": "InvoiceGenerator",
+ "layout": "simple",
+ "values": {
+  "SELLER": "Müllerová Dostál o.s.",
+  "SELLER_VAT": "CZ26818302",
+  "BUYER": "Bláhová a.s.",
+  "NUMBER": "FV-68780",
+  "ISSUE_DATE": "2026-02-03",
+  "DUE_DATE": "2026-03-05",
+  "NET": "1000.90",
+  "VAT": "210.19",
+  "TOTAL": "1211.09",
+  "IBAN": "CZ8043984956907575951969",
+  "BUYER_VAT": "CZ26811928"
+ },
+ "printed": {
+  "ISSUE_DATE": "3. 2. 2026",
+  "DUE_DATE": "5. 3. 2026"
+ }
+}

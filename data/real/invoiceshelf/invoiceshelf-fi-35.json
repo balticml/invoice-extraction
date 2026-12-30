@@ -1,0 +1,19 @@
+{
+ "id": "invoiceshelf-fi-35",
+ "lang": "fi",
+ "tool": "InvoiceShelf",
+ "layout": "invoice1",
+ "values": {
+  "SELLER": "Koivula Tmi",
+  "SELLER_VAT": "FI23271655",
+  "BUYER": "Järvinen Osk",
+  "NUMBER": "INV-4933-036",
+  "ISSUE_DATE": "2026-05-12",
+  "DUE_DATE": "2026-05-26",
+  "NET": "2539.46",
+  "VAT": "647.56",
+  "TOTAL": "3187.02",
+  "IBAN": "FI1527826454536751",
+  "BUYER_VAT": "FI22395402"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "id": "ninja-sl-45",
+ "lang": "sl",
+ "tool": "InvoiceNinja",
+ "layout": "Hipster",
+ "values": {
+  "SELLER": "Rupnik d.o.o.",
+  "SELLER_VAT": "SI54016530",
+  "BUYER": "Petra Pečnik s.p.",
+  "NUMBER": "0298",
+  "ISSUE_DATE": "2026-08-19",
+  "DUE_DATE": "2026-09-18",
+  "NET": "4637.26",
+  "VAT": "1020.20",
+  "TOTAL": "5657.46",
+  "IBAN": "SI12607663801298269",
+  "BUYER_VAT": "SI53276482"
+ }
+}

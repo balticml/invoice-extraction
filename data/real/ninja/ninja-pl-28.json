@@ -1,0 +1,18 @@
+{
+ "id": "ninja-pl-28",
+ "lang": "pl",
+ "tool": "InvoiceNinja",
+ "layout": "Plain",
+ "values": {
+  "SELLER": "Stowarzyszenie Plona i syn s.c.",
+  "SELLER_VAT": "PL5713201886",
+  "BUYER": "FPUH Wężyk-Tasarz Sp. z o.o. Sp.k.",
+  "NUMBER": "0215",
+  "ISSUE_DATE": "2026-04-05",
+  "DUE_DATE": "2026-05-05",
+  "NET": "3322.73",
+  "VAT": "764.23",
+  "TOTAL": "4086.96",
+  "IBAN": "PL75292616380547625465808044"
+ }
+}

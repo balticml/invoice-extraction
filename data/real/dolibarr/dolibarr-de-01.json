@@ -1,0 +1,19 @@
+{
+ "id": "dolibarr-de-01",
+ "lang": "de",
+ "tool": "Dolibarr 20",
+ "layout": "crabe",
+ "values": {
+  "SELLER": "Seifert GmbH",
+  "SELLER_VAT": "DE477256785",
+  "BUYER": "Krein AG & Co. KGaA",
+  "BUYER_VAT": "DE625953339",
+  "NUMBER": "IN2602-0009",
+  "ISSUE_DATE": "2026-02-23",
+  "DUE_DATE": "2026-03-25",
+  "NET": "1876.45000000",
+  "VAT": "356.53000000",
+  "TOTAL": "2232.98000000",
+  "IBAN": "DE71513690420032304553"
+ }
+}

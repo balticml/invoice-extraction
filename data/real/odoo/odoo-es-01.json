@@ -1,0 +1,19 @@
+{
+ "id": "odoo-es-01",
+ "lang": "es",
+ "tool": "Odoo 17",
+ "layout": "boxed",
+ "values": {
+  "SELLER": "Hnos Bauzà S.L.",
+  "SELLER_VAT": "ESA16836153",
+  "BUYER": "Molins & Asociados S.Coop.",
+  "BUYER_VAT": "ESD64382852",
+  "NUMBER": "INV/2026/00002",
+  "ISSUE_DATE": "2026-07-23",
+  "DUE_DATE": "2026-08-07",
+  "NET": "16871.56",
+  "VAT": "3543.03",
+  "TOTAL": "20414.59",
+  "IBAN": "ES4944879913896931655152"
+ }
+}

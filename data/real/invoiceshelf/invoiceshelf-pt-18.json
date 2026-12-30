@@ -1,0 +1,18 @@
+{
+ "id": "invoiceshelf-pt-18",
+ "lang": "pt",
+ "tool": "InvoiceShelf",
+ "layout": "invoice1",
+ "values": {
+  "SELLER": "Andrade",
+  "SELLER_VAT": "PT538847891",
+  "BUYER": "Castro",
+  "NUMBER": "INV-4933-019",
+  "ISSUE_DATE": "2026-10-25",
+  "DUE_DATE": "2026-11-08",
+  "NET": "1113.03",
+  "VAT": "256.00",
+  "TOTAL": "1369.03",
+  "IBAN": "PT28632225597783787257398"
+ }
+}

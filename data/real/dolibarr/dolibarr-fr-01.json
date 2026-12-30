@@ -1,0 +1,19 @@
+{
+ "id": "dolibarr-fr-01",
+ "lang": "fr",
+ "tool": "Dolibarr 20",
+ "layout": "crabe",
+ "values": {
+  "SELLER": "Navarro Petitjean SARL",
+  "SELLER_VAT": "FR39977893287",
+  "BUYER": "Voisin De Sousa S.A.S.",
+  "BUYER_VAT": "FR27940191614",
+  "NUMBER": "FA2607-0003",
+  "ISSUE_DATE": "2026-07-21",
+  "DUE_DATE": "2026-08-20",
+  "NET": "159.70000000",
+  "VAT": "31.94000000",
+  "TOTAL": "191.64000000",
+  "IBAN": "FR6392174218096792908100339"
+ }
+}

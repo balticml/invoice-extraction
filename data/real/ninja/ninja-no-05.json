@@ -1,0 +1,19 @@
+{
+ "id": "ninja-no-05",
+ "lang": "no",
+ "tool": "InvoiceNinja",
+ "layout": "Creative",
+ "values": {
+  "SELLER": "Bøe AS",
+  "SELLER_VAT": "NO978847242",
+  "BUYER": "Arnesen og Sønner",
+  "NUMBER": "0258",
+  "ISSUE_DATE": "2026-02-20",
+  "DUE_DATE": "2026-03-06",
+  "NET": "3403.85",
+  "VAT": "850.96",
+  "TOTAL": "4254.81",
+  "IBAN": "NO8802510050966",
+  "BUYER_VAT": "NO941050387"
+ }
+}

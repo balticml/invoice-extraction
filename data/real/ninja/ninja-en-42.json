@@ -1,0 +1,18 @@
+{
+ "id": "ninja-en-42",
+ "lang": "en",
+ "tool": "InvoiceNinja",
+ "layout": "Creative",
+ "values": {
+  "SELLER": "Thompson, Francis and Ali",
+  "SELLER_VAT": "GB178286519",
+  "BUYER": "Hill-Watkins",
+  "NUMBER": "0229",
+  "ISSUE_DATE": "2026-02-24",
+  "DUE_DATE": "2026-03-26",
+  "NET": "16106.04",
+  "VAT": "3221.21",
+  "TOTAL": "19327.25",
+  "IBAN": "GB06KLNF01641078013784"
+ }
+}

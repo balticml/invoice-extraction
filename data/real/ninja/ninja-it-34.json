@@ -1,0 +1,19 @@
+{
+ "id": "ninja-it-34",
+ "lang": "it",
+ "tool": "InvoiceNinja",
+ "layout": "Hipster",
+ "values": {
+  "SELLER": "Cipolla e figli",
+  "SELLER_VAT": "IT88475979964",
+  "BUYER": "Blasi-Piacentini SPA",
+  "NUMBER": "0287",
+  "ISSUE_DATE": "2026-06-19",
+  "DUE_DATE": "2026-07-03",
+  "NET": "13574.18",
+  "VAT": "2986.31",
+  "TOTAL": "16560.49",
+  "IBAN": "IT07E3848478749924333169171",
+  "BUYER_VAT": "IT03378569507"
+ }
+}

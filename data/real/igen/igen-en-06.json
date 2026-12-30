@@ -1,0 +1,23 @@
+{
+ "id": "igen-en-06",
+ "lang": "en",
+ "tool": "InvoiceGenerator",
+ "layout": "simple",
+ "values": {
+  "SELLER": "Brown-Akhtar",
+  "SELLER_VAT": "GB908875088",
+  "BUYER": "Daniels Ltd",
+  "NUMBER": "INV-11737",
+  "ISSUE_DATE": "2026-04-20",
+  "DUE_DATE": "2026-05-04",
+  "NET": "554.36",
+  "VAT": "110.87",
+  "TOTAL": "665.23",
+  "IBAN": "GB71YURB55490392096570",
+  "BUYER_VAT": "GB585362807"
+ },
+ "printed": {
+  "ISSUE_DATE": "Apr 20, 2026",
+  "DUE_DATE": "May 4, 2026"
+ }
+}

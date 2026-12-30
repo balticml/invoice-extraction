@@ -1,0 +1,19 @@
+{
+ "id": "ninja-es-51",
+ "lang": "es",
+ "tool": "InvoiceNinja",
+ "layout": "Elegant",
+ "values": {
+  "SELLER": "Hnos Cadenas S.Coop.",
+  "SELLER_VAT": "ESH54003538",
+  "BUYER": "Almeida y asociados S.A.",
+  "NUMBER": "0238",
+  "ISSUE_DATE": "2026-03-05",
+  "DUE_DATE": "2026-04-04",
+  "NET": "5392.32",
+  "VAT": "1132.38",
+  "TOTAL": "6524.70",
+  "IBAN": "ES7523576182781569734002",
+  "BUYER_VAT": "ESH96301220"
+ }
+}

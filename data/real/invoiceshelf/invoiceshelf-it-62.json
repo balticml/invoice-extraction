@@ -1,0 +1,19 @@
+{
+ "id": "invoiceshelf-it-62",
+ "lang": "it",
+ "tool": "InvoiceShelf",
+ "layout": "invoice2",
+ "values": {
+  "SELLER": "Padovano-Sgarbi e figli",
+  "SELLER_VAT": "IT58599258546",
+  "BUYER": "Malipiero-Casarin s.r.l.",
+  "NUMBER": "INV-5052-063",
+  "ISSUE_DATE": "2026-10-18",
+  "DUE_DATE": "2026-11-17",
+  "NET": "7641.07",
+  "VAT": "1681.04",
+  "TOTAL": "9322.11",
+  "IBAN": "IT13Y3980802274040581202149",
+  "BUYER_VAT": "IT81439791765"
+ }
+}

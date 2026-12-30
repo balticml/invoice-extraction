@@ -1,0 +1,18 @@
+{
+ "id": "invoiceshelf-fr-03",
+ "lang": "fr",
+ "tool": "InvoiceShelf",
+ "layout": "invoice1",
+ "values": {
+  "SELLER": "Evrard",
+  "SELLER_VAT": "FR80636442469",
+  "BUYER": "Becker",
+  "NUMBER": "INV-4878-004",
+  "ISSUE_DATE": "2026-09-21",
+  "DUE_DATE": "2026-10-21",
+  "NET": "1805.68",
+  "VAT": "361.14",
+  "TOTAL": "2166.82",
+  "IBAN": "FR9131879737274137796098036"
+ }
+}

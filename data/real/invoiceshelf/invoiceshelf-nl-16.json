@@ -1,0 +1,19 @@
+{
+ "id": "invoiceshelf-nl-16",
+ "lang": "nl",
+ "tool": "InvoiceShelf",
+ "layout": "invoice2",
+ "values": {
+  "SELLER": "Koninklijke van der Smeede",
+  "SELLER_VAT": "NL862821939B01",
+  "BUYER": "Stichting Dircken",
+  "NUMBER": "INV-4933-017",
+  "ISSUE_DATE": "2026-07-14",
+  "DUE_DATE": "2026-08-13",
+  "NET": "7837.10",
+  "VAT": "1645.79",
+  "TOTAL": "9482.89",
+  "IBAN": "NL51UNIX0336561863",
+  "BUYER_VAT": "NL279663614B01"
+ }
+}

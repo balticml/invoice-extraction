@@ -1,0 +1,19 @@
+{
+ "id": "ninja-lt-29",
+ "lang": "lt",
+ "tool": "InvoiceNinja",
+ "layout": "Calm",
+ "values": {
+  "SELLER": "Povilonis-Petrauskas",
+  "SELLER_VAT": "LT571569809112",
+  "BUYER": "Sakalauskas LLC",
+  "NUMBER": "0216",
+  "ISSUE_DATE": "2026-04-14",
+  "DUE_DATE": "2026-05-14",
+  "NET": "6386.91",
+  "VAT": "1341.24",
+  "TOTAL": "7728.15",
+  "IBAN": "LT319456723514671094",
+  "BUYER_VAT": "LT943834518"
+ }
+}

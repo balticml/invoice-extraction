@@ -1,0 +1,19 @@
+{
+ "id": "ninja-fr-14",
+ "lang": "fr",
+ "tool": "InvoiceNinja",
+ "layout": "Creative",
+ "values": {
+  "SELLER": "Masse",
+  "SELLER_VAT": "FR92459350446",
+  "BUYER": "Ribeiro Alves S.A.",
+  "NUMBER": "0201",
+  "ISSUE_DATE": "2026-10-16",
+  "DUE_DATE": "2026-11-15",
+  "NET": "2990.20",
+  "VAT": "598.04",
+  "TOTAL": "3588.24",
+  "IBAN": "FR1695482387108458594458699",
+  "BUYER_VAT": "FR88748535316"
+ }
+}

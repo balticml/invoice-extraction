@@ -1,0 +1,18 @@
+{
+ "id": "ninja-en-06",
+ "lang": "en",
+ "tool": "InvoiceNinja",
+ "layout": "Modern",
+ "values": {
+  "SELLER": "Stanley Ltd",
+  "SELLER_VAT": "GB636307053",
+  "BUYER": "Ali-Barnes",
+  "NUMBER": "0193",
+  "ISSUE_DATE": "2026-08-04",
+  "DUE_DATE": "2026-08-18",
+  "NET": "4317.75",
+  "VAT": "863.55",
+  "TOTAL": "5181.30",
+  "IBAN": "GB60HRIZ17029432673455"
+ }
+}

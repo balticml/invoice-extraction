@@ -1,0 +1,19 @@
+{
+ "id": "dolibarr-de-03",
+ "lang": "de",
+ "tool": "Dolibarr 20",
+ "layout": "crabe",
+ "values": {
+  "SELLER": "Söding AG",
+  "SELLER_VAT": "DE200898971",
+  "BUYER": "Drubin Tlustek GmbH & Co. KGaA",
+  "BUYER_VAT": "DE103267553",
+  "NUMBER": "IN2607-0011",
+  "ISSUE_DATE": "2026-07-31",
+  "DUE_DATE": "2026-08-30",
+  "NET": "777.02000000",
+  "VAT": "147.63000000",
+  "TOTAL": "924.65000000",
+  "IBAN": "DE47232132241902711567"
+ }
+}

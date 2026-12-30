@@ -1,0 +1,19 @@
+{
+ "id": "invoiceshelf-lt-05",
+ "lang": "lt",
+ "tool": "InvoiceShelf",
+ "layout": "invoice3",
+ "values": {
+  "SELLER": "Galdikas and Sons",
+  "SELLER_VAT": "LT724211016",
+  "BUYER": "Žukauskas and Sons",
+  "NUMBER": "INV-4878-006",
+  "ISSUE_DATE": "2026-01-28",
+  "DUE_DATE": "2026-02-11",
+  "NET": "683.23",
+  "VAT": "143.48",
+  "TOTAL": "826.71",
+  "IBAN": "LT890248452786749849",
+  "BUYER_VAT": "LT550306111"
+ }
+}

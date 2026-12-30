@@ -1,0 +1,18 @@
+{
+ "id": "ninja-es-15",
+ "lang": "es",
+ "tool": "InvoiceNinja",
+ "layout": "Business",
+ "values": {
+  "SELLER": "Grupo Sans S.Com.",
+  "SELLER_VAT": "ESF56060019",
+  "BUYER": "Hermanos Abril S.L.N.E",
+  "NUMBER": "0202",
+  "ISSUE_DATE": "2026-08-03",
+  "DUE_DATE": "2026-09-02",
+  "NET": "9945.57",
+  "VAT": "2088.57",
+  "TOTAL": "12034.14",
+  "IBAN": "ES4619039136169874821836"
+ }
+}

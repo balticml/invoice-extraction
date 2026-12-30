@@ -1,0 +1,23 @@
+{
+ "id": "igen-cs-22",
+ "lang": "cs",
+ "tool": "InvoiceGenerator",
+ "layout": "simple",
+ "values": {
+  "SELLER": "Kučerová s.r.o.",
+  "SELLER_VAT": "CZ21416940",
+  "BUYER": "Matoušek k.s.",
+  "NUMBER": "FV-81834",
+  "ISSUE_DATE": "2026-06-03",
+  "DUE_DATE": "2026-07-03",
+  "NET": "792.08",
+  "VAT": "166.34",
+  "TOTAL": "958.42",
+  "IBAN": "CZ8228840275092418960951",
+  "BUYER_VAT": "CZ28197879"
+ },
+ "printed": {
+  "ISSUE_DATE": "3. 6. 2026",
+  "DUE_DATE": "3. 7. 2026"
+ }
+}

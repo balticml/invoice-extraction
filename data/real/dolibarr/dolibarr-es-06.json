@@ -1,0 +1,19 @@
+{
+ "id": "dolibarr-es-06",
+ "lang": "es",
+ "tool": "Dolibarr 20",
+ "layout": "sponge",
+ "values": {
+  "SELLER": "Talleres Villanueva y asociados S.C.P",
+  "SELLER_VAT": "ESJ77913788",
+  "BUYER": "Báez & Asociados S.L.L.",
+  "BUYER_VAT": "ESJ08689171",
+  "NUMBER": "IN2603-0007",
+  "ISSUE_DATE": "2026-03-31",
+  "DUE_DATE": "2026-04-30",
+  "NET": "2260.77000000",
+  "VAT": "474.76000000",
+  "TOTAL": "2735.53000000",
+  "IBAN": "ES3448288844693428849736"
+ }
+}

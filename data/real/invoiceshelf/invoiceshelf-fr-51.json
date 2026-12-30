@@ -1,0 +1,19 @@
+{
+ "id": "invoiceshelf-fr-51",
+ "lang": "fr",
+ "tool": "InvoiceShelf",
+ "layout": "invoice3",
+ "values": {
+  "SELLER": "Lemaître et Fils",
+  "SELLER_VAT": "FR78217091551",
+  "BUYER": "Turpin",
+  "NUMBER": "INV-4933-052",
+  "ISSUE_DATE": "2026-03-14",
+  "DUE_DATE": "2026-03-28",
+  "NET": "195.26",
+  "VAT": "39.05",
+  "TOTAL": "234.31",
+  "IBAN": "FR4508799087792160321255052",
+  "BUYER_VAT": "FR72813370725"
+ }
+}

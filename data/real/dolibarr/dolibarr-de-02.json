@@ -1,0 +1,19 @@
+{
+ "id": "dolibarr-de-02",
+ "lang": "de",
+ "tool": "Dolibarr 20",
+ "layout": "sponge",
+ "values": {
+  "SELLER": "Seifert GmbH",
+  "SELLER_VAT": "DE477256785",
+  "BUYER": "Zobel OHG mbH",
+  "BUYER_VAT": "DE923601395",
+  "NUMBER": "IN2607-0010",
+  "ISSUE_DATE": "2026-07-07",
+  "DUE_DATE": "2026-08-06",
+  "NET": "12449.42000000",
+  "VAT": "2365.40000000",
+  "TOTAL": "14814.82000000",
+  "IBAN": "DE71513690420032304553"
+ }
+}

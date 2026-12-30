@@ -1,0 +1,23 @@
+{
+ "id": "igen-pt-08",
+ "lang": "pt",
+ "tool": "InvoiceGenerator",
+ "layout": "simple",
+ "values": {
+  "SELLER": "Sousa S/A",
+  "SELLER_VAT": "PT559360355",
+  "BUYER": "Mendes S.A.",
+  "NUMBER": "2026-69212",
+  "ISSUE_DATE": "2026-03-26",
+  "DUE_DATE": "2026-04-25",
+  "NET": "1572.46",
+  "VAT": "361.67",
+  "TOTAL": "1934.13",
+  "IBAN": "PT76377657518936420837836",
+  "BUYER_VAT": "PT530280132"
+ },
+ "printed": {
+  "ISSUE_DATE": "26 de mar. de 2026",
+  "DUE_DATE": "25 de abr. de 2026"
+ }
+}

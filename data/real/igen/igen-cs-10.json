@@ -1,0 +1,23 @@
+{
+ "id": "igen-cs-10",
+ "lang": "cs",
+ "tool": "InvoiceGenerator",
+ "layout": "simple",
+ "values": {
+  "SELLER": "Mašek",
+  "SELLER_VAT": "CZ21873101",
+  "BUYER": "Bílek",
+  "NUMBER": "INV-33187",
+  "ISSUE_DATE": "2026-06-12",
+  "DUE_DATE": "2026-07-12",
+  "NET": "10853.16",
+  "VAT": "2279.16",
+  "TOTAL": "13132.32",
+  "IBAN": "CZ2077738111634401211156",
+  "BUYER_VAT": "CZ29436737"
+ },
+ "printed": {
+  "ISSUE_DATE": "12. 6. 2026",
+  "DUE_DATE": "12. 7. 2026"
+ }
+}

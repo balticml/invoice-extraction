@@ -1,0 +1,18 @@
+{
+ "id": "invoiceshelf-sk-44",
+ "lang": "sk",
+ "tool": "InvoiceShelf",
+ "layout": "invoice1",
+ "values": {
+  "SELLER": "Kráľovičová v.o.s.",
+  "SELLER_VAT": "SK2039680511",
+  "BUYER": "Rakovan",
+  "NUMBER": "INV-4933-045",
+  "ISSUE_DATE": "2026-02-09",
+  "DUE_DATE": "2026-02-23",
+  "NET": "4772.02",
+  "VAT": "1097.56",
+  "TOTAL": "5869.58",
+  "IBAN": "SK2551750880504641564659"
+ }
+}

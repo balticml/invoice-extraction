@@ -1,0 +1,19 @@
+{
+ "id": "invoiceshelf-hr-12",
+ "lang": "hr",
+ "tool": "InvoiceShelf",
+ "layout": "invoice1",
+ "values": {
+  "SELLER": "Načinović",
+  "SELLER_VAT": "HR02149547951",
+  "BUYER": "Vuković",
+  "NUMBER": "INV-4878-013",
+  "ISSUE_DATE": "2026-06-26",
+  "DUE_DATE": "2026-07-26",
+  "NET": "11725.94",
+  "VAT": "2931.49",
+  "TOTAL": "14657.43",
+  "IBAN": "HR7521124778270151643",
+  "BUYER_VAT": "HR67827165550"
+ }
+}

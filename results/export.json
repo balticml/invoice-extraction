@@ -1,0 +1,142 @@
+{
+  "run": "20261110-074211-composed24",
+  "params": 44897687,
+  "vocab": [
+    256000,
+    56584
+  ],
+  "keep_first": 32768,
+  "quantized": {
+    "matmul": 50,
+    "gather": 1
+  },
+  "size_mb": {
+    "model.onnx": 181.9,
+    "model_quantized.onnx": 47.7
+  },
+  "parity": {
+    "n": 60,
+    "torch": {
+      "invoices": 60,
+      "invoices_right": 0.7666666666666667,
+      "fields_right": 0.9680851063829787,
+      "fields_wrong": 0.0182370820668693,
+      "invoices_clean": 0.8166666666666667,
+      "by_field": {
+        "SELLER": 0.9166666666666666,
+        "SELLER_VAT": 0.9491525423728814,
+        "BUYER": 0.95,
+        "BUYER_VAT": 0.9491525423728814,
+        "NUMBER": 1.0,
+        "ISSUE_DATE": 0.9833333333333333,
+        "DUE_DATE": 1.0,
+        "NET": 0.9333333333333333,
+        "VAT": 0.9833333333333333,
+        "TOTAL": 0.9833333333333333,
+        "IBAN": 1.0
+      }
+    },
+    "model.onnx": {
+      "same_spans": 60,
+      "score": {
+        "invoices": 60,
+        "invoices_right": 0.7666666666666667,
+        "fields_right": 0.9680851063829787,
+        "fields_wrong": 0.0182370820668693,
+        "invoices_clean": 0.8166666666666667,
+        "by_field": {
+          "SELLER": 0.9166666666666666,
+          "SELLER_VAT": 0.9491525423728814,
+          "BUYER": 0.95,
+          "BUYER_VAT": 0.9491525423728814,
+          "NUMBER": 1.0,
+          "ISSUE_DATE": 0.9833333333333333,
+          "DUE_DATE": 1.0,
+          "NET": 0.9333333333333333,
+          "VAT": 0.9833333333333333,
+          "TOTAL": 0.9833333333333333,
+          "IBAN": 1.0
+        }
+      }
+    },
+    "model_quantized.onnx": {
+      "same_spans": 55,
+      "score": {
+        "invoices": 60,
+        "invoices_right": 0.75,
+        "fields_right": 0.9680851063829787,
+        "fields_wrong": 0.019756838905775075,
+        "invoices_clean": 0.8,
+        "by_field": {
+          "SELLER": 0.9,
+          "SELLER_VAT": 0.9491525423728814,
+          "BUYER": 0.95,
+          "BUYER_VAT": 0.9661016949152542,
+          "NUMBER": 1.0,
+          "ISSUE_DATE": 0.9833333333333333,
+          "DUE_DATE": 1.0,
+          "NET": 0.9333333333333333,
+          "VAT": 0.9833333333333333,
+          "TOTAL": 0.9833333333333333,
+          "IBAN": 1.0
+        }
+      }
+    }
+  },
+  "tokenizer": {
+    "vocab": [
+      256000,
+      170112
+    ],
+    "merges": [
+      580604,
+      403272
+    ],
+    "kept_by_export": 166371,
+    "bytes": [
+      34363188,
+      9268112
+    ],
+    "score_pruned": {
+      "invoices": 60,
+      "invoices_right": 0.75,
+      "fields_right": 0.9680851063829787,
+      "fields_wrong": 0.0182370820668693,
+      "invoices_clean": 0.8,
+      "by_field": {
+        "SELLER": 0.9,
+        "SELLER_VAT": 0.9491525423728814,
+        "BUYER": 0.9666666666666667,
+        "BUYER_VAT": 0.9491525423728814,
+        "NUMBER": 1.0,
+        "ISSUE_DATE": 0.9833333333333333,
+        "DUE_DATE": 1.0,
+        "NET": 0.9333333333333333,
+        "VAT": 0.9833333333333333,
+        "TOTAL": 0.9833333333333333,
+        "IBAN": 1.0
+      }
+    },
+    "score_pruned_with_rules": {
+      "invoices": 60,
+      "invoices_right": 0.75,
+      "fields_right": 0.9741641337386018,
+      "fields_wrong": 0.0182370820668693,
+      "invoices_clean": 0.8,
+      "by_field": {
+        "SELLER": 0.9,
+        "SELLER_VAT": 1.0,
+        "BUYER": 0.9666666666666667,
+        "BUYER_VAT": 0.9661016949152542,
+        "NUMBER": 1.0,
+        "ISSUE_DATE": 0.9833333333333333,
+        "DUE_DATE": 1.0,
+        "NET": 0.9333333333333333,
+        "VAT": 0.9833333333333333,
+        "TOTAL": 0.9833333333333333,
+        "IBAN": 1.0
+      }
+    }
+  },
+  "latency_ms_cpu_4_threads": 50.5045
+}

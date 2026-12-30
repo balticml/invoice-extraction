@@ -1,0 +1,19 @@
+{
+ "id": "invoiceshelf-fr-27",
+ "lang": "fr",
+ "tool": "InvoiceShelf",
+ "layout": "invoice2",
+ "values": {
+  "SELLER": "Chauvin Clerc S.A.S.",
+  "SELLER_VAT": "FR21990417630",
+  "BUYER": "Lévy S.A.S.",
+  "NUMBER": "INV-4933-028",
+  "ISSUE_DATE": "2026-09-25",
+  "DUE_DATE": "2026-10-09",
+  "NET": "2119.21",
+  "VAT": "423.84",
+  "TOTAL": "2543.05",
+  "IBAN": "FR2191131629343763922100344",
+  "BUYER_VAT": "FR41437135877"
+ }
+}

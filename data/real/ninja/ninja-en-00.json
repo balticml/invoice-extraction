@@ -1,0 +1,19 @@
+{
+ "id": "ninja-en-00",
+ "lang": "en",
+ "tool": "InvoiceNinja",
+ "layout": "Calm",
+ "values": {
+  "SELLER": "Brennan Ltd",
+  "SELLER_VAT": "GB716202177",
+  "BUYER": "Collins, Gardner and Jones",
+  "NUMBER": "0187",
+  "ISSUE_DATE": "2026-05-07",
+  "DUE_DATE": "2026-05-21",
+  "NET": "2673.55",
+  "VAT": "534.71",
+  "TOTAL": "3208.26",
+  "IBAN": "GB27HRXO86391106533565",
+  "BUYER_VAT": "GB832200283"
+ }
+}

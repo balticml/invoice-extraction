@@ -1,0 +1,19 @@
+{
+ "id": "odoo-de-02",
+ "lang": "de",
+ "tool": "Odoo 17",
+ "layout": "bold",
+ "values": {
+  "SELLER": "Mangold",
+  "SELLER_VAT": "DE375168696",
+  "BUYER": "Stadelmann e.G.",
+  "BUYER_VAT": "DE613564996",
+  "NUMBER": "INV/2026/00003",
+  "ISSUE_DATE": "2026-10-08",
+  "DUE_DATE": "2026-11-07",
+  "NET": "11565.48",
+  "VAT": "2197.45",
+  "TOTAL": "13762.93",
+  "IBAN": "DE72512503161003019909"
+ }
+}

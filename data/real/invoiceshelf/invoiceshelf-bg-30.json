@@ -1,0 +1,19 @@
+{
+ "id": "invoiceshelf-bg-30",
+ "lang": "bg",
+ "tool": "InvoiceShelf",
+ "layout": "invoice2",
+ "values": {
+  "SELLER": "Градинарова КД",
+  "SELLER_VAT": "BG170942216",
+  "BUYER": "Пищовколева",
+  "NUMBER": "INV-4933-031",
+  "ISSUE_DATE": "2026-05-19",
+  "DUE_DATE": "2026-06-18",
+  "NET": "336.96",
+  "VAT": "67.39",
+  "TOTAL": "404.35",
+  "IBAN": "BG98DWLN60634337489232",
+  "BUYER_VAT": "BG109191337"
+ }
+}

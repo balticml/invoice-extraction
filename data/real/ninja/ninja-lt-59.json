@@ -1,0 +1,18 @@
+{
+ "id": "ninja-lt-59",
+ "lang": "lt",
+ "tool": "InvoiceNinja",
+ "layout": "Playful",
+ "values": {
+  "SELLER": "Kalvaitis, Gailius and Kavaliauskas",
+  "SELLER_VAT": "LT664418699211",
+  "BUYER": "Kazlauskas-Žukauskas",
+  "NUMBER": "0246",
+  "ISSUE_DATE": "2026-09-26",
+  "DUE_DATE": "2026-10-10",
+  "NET": "1131.10",
+  "VAT": "237.53",
+  "TOTAL": "1368.63",
+  "IBAN": "LT201237372802460653"
+ }
+}

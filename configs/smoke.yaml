@@ -1,0 +1,10 @@
+# Minutes on a GPU, on the first 400 generated invoices: does the pipeline run end to end. Not a
+# result.
+name: smoke
+model: jhu-clsp/mmBERT-small
+layers: 4
+max_length: 256
+overlap: 16
+epochs: 1
+limit: 400
+batch_size: 16

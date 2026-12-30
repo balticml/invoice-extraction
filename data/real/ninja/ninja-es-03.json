@@ -1,0 +1,19 @@
+{
+ "id": "ninja-es-03",
+ "lang": "es",
+ "tool": "InvoiceNinja",
+ "layout": "Hipster",
+ "values": {
+  "SELLER": "Zorrilla y Cañellas S.L.",
+  "SELLER_VAT": "ESB99093342",
+  "BUYER": "Transportes Crespo S.L.L.",
+  "NUMBER": "0190",
+  "ISSUE_DATE": "2026-07-14",
+  "DUE_DATE": "2026-08-13",
+  "NET": "9385.65",
+  "VAT": "1970.98",
+  "TOTAL": "11356.63",
+  "IBAN": "ES2139747525185346920163",
+  "BUYER_VAT": "ESJ78888638"
+ }
+}

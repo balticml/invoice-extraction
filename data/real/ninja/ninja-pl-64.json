@@ -1,0 +1,18 @@
+{
+ "id": "ninja-pl-64",
+ "lang": "pl",
+ "tool": "InvoiceNinja",
+ "layout": "Bold",
+ "values": {
+  "SELLER": "Mysior-Bisaga Sp.k.",
+  "SELLER_VAT": "PL4623985398",
+  "BUYER": "FPUH Goik Sp. z o.o. Sp.k.",
+  "NUMBER": "0251",
+  "ISSUE_DATE": "2026-04-09",
+  "DUE_DATE": "2026-04-23",
+  "NET": "3879.43",
+  "VAT": "892.27",
+  "TOTAL": "4771.70",
+  "IBAN": "PL14638156507499073941608154"
+ }
+}

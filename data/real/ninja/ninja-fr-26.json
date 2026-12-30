@@ -1,0 +1,19 @@
+{
+ "id": "ninja-fr-26",
+ "lang": "fr",
+ "tool": "InvoiceNinja",
+ "layout": "Bold",
+ "values": {
+  "SELLER": "Jacquot S.A.",
+  "SELLER_VAT": "FR58826776282",
+  "BUYER": "Duval S.A.",
+  "NUMBER": "0213",
+  "ISSUE_DATE": "2026-06-16",
+  "DUE_DATE": "2026-07-16",
+  "NET": "1503.90",
+  "VAT": "300.78",
+  "TOTAL": "1804.68",
+  "IBAN": "FR1098127414766542368985411",
+  "BUYER_VAT": "FR51365364190"
+ }
+}

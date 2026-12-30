@@ -1,0 +1,19 @@
+{
+ "id": "invoiceshelf-it-38",
+ "lang": "it",
+ "tool": "InvoiceShelf",
+ "layout": "invoice1",
+ "values": {
+  "SELLER": "Federico-Balla Group",
+  "SELLER_VAT": "IT56701951016",
+  "BUYER": "Fagiani e figli",
+  "NUMBER": "INV-4933-039",
+  "ISSUE_DATE": "2026-05-30",
+  "DUE_DATE": "2026-06-29",
+  "NET": "3744.75",
+  "VAT": "823.85",
+  "TOTAL": "4568.60",
+  "IBAN": "IT69D2178996653292616808008",
+  "BUYER_VAT": "IT71010160324"
+ }
+}

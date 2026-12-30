@@ -1,0 +1,19 @@
+{
+ "id": "dolibarr-fr-00",
+ "lang": "fr",
+ "tool": "Dolibarr 20",
+ "layout": "sponge",
+ "values": {
+  "SELLER": "Navarro Petitjean SARL",
+  "SELLER_VAT": "FR39977893287",
+  "BUYER": "Richard",
+  "BUYER_VAT": "FR53934701746",
+  "NUMBER": "FA2610-0002",
+  "ISSUE_DATE": "2026-10-14",
+  "DUE_DATE": "2026-11-13",
+  "NET": "1155.54000000",
+  "VAT": "231.11000000",
+  "TOTAL": "1386.65000000",
+  "IBAN": "FR6392174218096792908100339"
+ }
+}

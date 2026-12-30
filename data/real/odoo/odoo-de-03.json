@@ -1,0 +1,19 @@
+{
+ "id": "odoo-de-03",
+ "lang": "de",
+ "tool": "Odoo 17",
+ "layout": "striped",
+ "values": {
+  "SELLER": "Mangold",
+  "SELLER_VAT": "DE375168696",
+  "BUYER": "Fritsch KG",
+  "BUYER_VAT": "DE565455586",
+  "NUMBER": "INV/2026/00004",
+  "ISSUE_DATE": "2026-02-10",
+  "DUE_DATE": "2026-02-25",
+  "NET": "8159.14",
+  "VAT": "1550.23",
+  "TOTAL": "9709.37",
+  "IBAN": "DE72512503161003019909"
+ }
+}

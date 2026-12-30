@@ -1,0 +1,22 @@
+{
+ "id": "igen-pt-11",
+ "lang": "pt",
+ "tool": "InvoiceGenerator",
+ "layout": "simple",
+ "values": {
+  "SELLER": "Neto",
+  "SELLER_VAT": "PT522542026",
+  "BUYER": "Pires",
+  "NUMBER": "INV-47375",
+  "ISSUE_DATE": "2026-09-24",
+  "DUE_DATE": "2026-10-08",
+  "NET": "15843.10",
+  "VAT": "3643.91",
+  "TOTAL": "19487.01",
+  "IBAN": "PT57832296152169237965291"
+ },
+ "printed": {
+  "ISSUE_DATE": "24 de set. de 2026",
+  "DUE_DATE": "8 de out. de 2026"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "id": "ninja-pl-52",
+ "lang": "pl",
+ "tool": "InvoiceNinja",
+ "layout": "Creative",
+ "values": {
+  "SELLER": "Kwapis s.c.",
+  "SELLER_VAT": "PL7144243418",
+  "BUYER": "Grupa Miąsik-Szram i syn s.c.",
+  "NUMBER": "0239",
+  "ISSUE_DATE": "2026-04-07",
+  "DUE_DATE": "2026-04-21",
+  "NET": "5356.87",
+  "VAT": "1232.08",
+  "TOTAL": "6588.95",
+  "IBAN": "PL63665766820667949599926737",
+  "BUYER_VAT": "PL7386511957"
+ }
+}

@@ -1,0 +1,21 @@
+# The v1.1 recipe, the base of the others: the first 12 of mmBERT-small's 22 layers, BIO tags over words (see
+# tagging.py), windows of 512 tokens that share 32 words (an invoice's labels can sit far from
+# their values). Training: the generator's invoices and the LLM-written ones, the latter three
+# times over as they are fewer, and invoices exported from Dolibarr and Odoo twice (scripts/realset);
+# the epoch with the best word F1 on held-out LLM-written invoices.
+name: mmbert-small
+model: jhu-clsp/mmBERT-small
+layers: 12
+max_length: 512
+overlap: 32
+epochs: 4
+learning_rate: 5.0e-5
+batch_size: 16
+eval_batch_size: 32
+warmup_ratio: 0.06
+weight_decay: 0.01
+dropout: 0.1
+bf16: true
+seed: 42
+train_splits: [train, llm-train, llm-train, llm-train, tools-train, tools-train]
+validation_split: llm-validation

@@ -1,0 +1,18 @@
+{
+ "id": "invoiceshelf-sl-21",
+ "lang": "sl",
+ "tool": "InvoiceShelf",
+ "layout": "invoice1",
+ "values": {
+  "SELLER": "Filipič d.d.",
+  "SELLER_VAT": "SI54309678",
+  "BUYER": "Jakob Cvetko s.p.",
+  "NUMBER": "INV-4933-022",
+  "ISSUE_DATE": "2026-05-03",
+  "DUE_DATE": "2026-06-02",
+  "NET": "807.56",
+  "VAT": "177.66",
+  "TOTAL": "985.22",
+  "IBAN": "SI23211247782701516"
+ }
+}

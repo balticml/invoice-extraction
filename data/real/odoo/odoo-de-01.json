@@ -1,0 +1,19 @@
+{
+ "id": "odoo-de-01",
+ "lang": "de",
+ "tool": "Odoo 17",
+ "layout": "boxed",
+ "values": {
+  "SELLER": "Mangold",
+  "SELLER_VAT": "DE375168696",
+  "BUYER": "Nerger",
+  "BUYER_VAT": "DE503317650",
+  "NUMBER": "INV/2026/00002",
+  "ISSUE_DATE": "2026-06-16",
+  "DUE_DATE": "2026-07-01",
+  "NET": "14584.53",
+  "VAT": "2771.06",
+  "TOTAL": "17355.59",
+  "IBAN": "DE72512503161003019909"
+ }
+}

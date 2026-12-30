@@ -1,0 +1,19 @@
+{
+ "id": "ninja-es-45",
+ "lang": "es",
+ "tool": "InvoiceNinja",
+ "layout": "Bold",
+ "values": {
+  "SELLER": "Servicios Patiño S.Coop.",
+  "SELLER_VAT": "ESE09949029",
+  "BUYER": "Grupo Atienza S.Com.",
+  "NUMBER": "0232",
+  "ISSUE_DATE": "2026-06-17",
+  "DUE_DATE": "2026-07-17",
+  "NET": "4576.80",
+  "VAT": "961.13",
+  "TOTAL": "5537.93",
+  "IBAN": "ES8619848913899876859212",
+  "BUYER_VAT": "ESE19554721"
+ }
+}

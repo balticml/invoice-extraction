@@ -1,0 +1,18 @@
+{
+ "id": "ninja-lt-41",
+ "lang": "lt",
+ "tool": "InvoiceNinja",
+ "layout": "Hipster",
+ "values": {
+  "SELLER": "Pocius-Grinius",
+  "SELLER_VAT": "LT552598917",
+  "BUYER": "Gagys, Gintalas and Kalvėnas",
+  "NUMBER": "0228",
+  "ISSUE_DATE": "2026-08-21",
+  "DUE_DATE": "2026-09-20",
+  "NET": "3588.34",
+  "VAT": "753.55",
+  "TOTAL": "4341.89",
+  "IBAN": "LT072421852872382604"
+ }
+}

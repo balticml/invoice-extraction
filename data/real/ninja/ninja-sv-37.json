@@ -1,0 +1,18 @@
+{
+ "id": "ninja-sv-37",
+ "lang": "sv",
+ "tool": "InvoiceNinja",
+ "layout": "Business",
+ "values": {
+  "SELLER": "Persson AB",
+  "SELLER_VAT": "SE597161426701",
+  "BUYER": "Håkansson Högberg AB",
+  "NUMBER": "0290",
+  "ISSUE_DATE": "2026-04-26",
+  "DUE_DATE": "2026-05-26",
+  "NET": "3702.40",
+  "VAT": "925.60",
+  "TOTAL": "4628.00",
+  "IBAN": "SE5492689022145853211844"
+ }
+}

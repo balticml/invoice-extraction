@@ -1,0 +1,18 @@
+{
+ "id": "invoiceshelf-sk-68",
+ "lang": "sk",
+ "tool": "InvoiceShelf",
+ "layout": "invoice2",
+ "values": {
+  "SELLER": "Biceková a.s.",
+  "SELLER_VAT": "SK2002779273",
+  "BUYER": "Senková Marečeková v.o.s.",
+  "NUMBER": "INV-5052-069",
+  "ISSUE_DATE": "2026-03-08",
+  "DUE_DATE": "2026-03-22",
+  "NET": "386.76",
+  "VAT": "88.95",
+  "TOTAL": "475.71",
+  "IBAN": "SK4041745325978516524835"
+ }
+}

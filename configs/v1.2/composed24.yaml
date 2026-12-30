@@ -1,0 +1,20 @@
+# The recipe of the published model (v1.2): configs/mmbert-small.yaml plus invoices in composed
+# layouts (compose.py) in the first six languages and in all 24 (the six and the 18 of
+# locale_data/): every invoice its own layout. Fakturownia, the ZUGFeRD samples, Mustang and
+# Invoice Ninja stay out: they measure layouts it never saw.
+name: composed24
+model: jhu-clsp/mmBERT-small
+layers: 12
+max_length: 512
+overlap: 32
+epochs: 4
+learning_rate: 5.0e-5
+batch_size: 16
+eval_batch_size: 32
+warmup_ratio: 0.06
+weight_decay: 0.01
+dropout: 0.1
+bf16: true
+seed: 42
+train_splits: [train, composed, composed24, llm-train, llm-train, llm-train, tools-train, tools-train]
+validation_split: llm-validation

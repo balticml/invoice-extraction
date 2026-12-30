@@ -1,0 +1,19 @@
+{
+ "id": "dolibarr-de-00",
+ "lang": "de",
+ "tool": "Dolibarr 20",
+ "layout": "sponge",
+ "values": {
+  "SELLER": "Seifert GmbH",
+  "SELLER_VAT": "DE477256785",
+  "BUYER": "Ring Hiller Stiftung & Co. KG",
+  "BUYER_VAT": "DE994386069",
+  "NUMBER": "IN2608-0008",
+  "ISSUE_DATE": "2026-08-04",
+  "DUE_DATE": "2026-10-03",
+  "NET": "19620.77000000",
+  "VAT": "3727.95000000",
+  "TOTAL": "23348.72000000",
+  "IBAN": "DE71513690420032304553"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "id": "dolibarr-de-04",
+ "lang": "de",
+ "tool": "Dolibarr 20",
+ "layout": "sponge",
+ "values": {
+  "SELLER": "Söding AG",
+  "SELLER_VAT": "DE200898971",
+  "BUYER": "Albers GmbH",
+  "BUYER_VAT": "DE799389546",
+  "NUMBER": "IN2605-0012",
+  "ISSUE_DATE": "2026-05-28",
+  "DUE_DATE": "2026-06-27",
+  "NET": "14037.10000000",
+  "VAT": "2667.05000000",
+  "TOTAL": "16704.15000000",
+  "IBAN": "DE47232132241902711567"
+ }
+}

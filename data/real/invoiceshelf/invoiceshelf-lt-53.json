@@ -1,0 +1,19 @@
+{
+ "id": "invoiceshelf-lt-53",
+ "lang": "lt",
+ "tool": "InvoiceShelf",
+ "layout": "invoice2",
+ "values": {
+  "SELLER": "Ginzburgas-Petrauskas",
+  "SELLER_VAT": "LT046211607614",
+  "BUYER": "Gronskis, Kaupas and Kalvelis",
+  "NUMBER": "INV-5052-054",
+  "ISSUE_DATE": "2026-08-24",
+  "DUE_DATE": "2026-09-23",
+  "NET": "428.28",
+  "VAT": "89.94",
+  "TOTAL": "518.22",
+  "IBAN": "LT634800752210126198",
+  "BUYER_VAT": "LT121766811"
+ }
+}

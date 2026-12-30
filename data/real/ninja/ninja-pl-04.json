@@ -1,0 +1,19 @@
+{
+ "id": "ninja-pl-04",
+ "lang": "pl",
+ "tool": "InvoiceNinja",
+ "layout": "Elegant",
+ "values": {
+  "SELLER": "Grupa Majsterek",
+  "SELLER_VAT": "PL0079448368",
+  "BUYER": "Spółdzielnia Mueller Sp.k.",
+  "NUMBER": "0191",
+  "ISSUE_DATE": "2026-03-14",
+  "DUE_DATE": "2026-04-13",
+  "NET": "2796.04",
+  "VAT": "643.09",
+  "TOTAL": "3439.13",
+  "IBAN": "PL32777426017247004644439463",
+  "BUYER_VAT": "PL5545131397"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "id": "odoo-es-00",
+ "lang": "es",
+ "tool": "Odoo 17",
+ "layout": "standard",
+ "values": {
+  "SELLER": "Hnos Bauzà S.L.",
+  "SELLER_VAT": "ESA16836153",
+  "BUYER": "Comercial Ocaña y asociados S.Coop.",
+  "BUYER_VAT": "ESB44265203",
+  "NUMBER": "INV/2026/00001",
+  "ISSUE_DATE": "2026-08-20",
+  "DUE_DATE": "2026-09-04",
+  "NET": "5565.67",
+  "VAT": "1168.78",
+  "TOTAL": "6734.45",
+  "IBAN": "ES4944879913896931655152"
+ }
+}

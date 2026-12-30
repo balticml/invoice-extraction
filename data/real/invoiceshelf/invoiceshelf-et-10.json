@@ -1,0 +1,18 @@
+{
+ "id": "invoiceshelf-et-10",
+ "lang": "et",
+ "tool": "InvoiceShelf",
+ "layout": "invoice2",
+ "values": {
+  "SELLER": "Valk-Unt",
+  "SELLER_VAT": "EE105280466",
+  "BUYER": "Nõmme Inc",
+  "NUMBER": "INV-4878-011",
+  "ISSUE_DATE": "2026-03-05",
+  "DUE_DATE": "2026-03-19",
+  "NET": "2762.78",
+  "VAT": "663.07",
+  "TOTAL": "3425.85",
+  "IBAN": "EE123880084596671962"
+ }
+}

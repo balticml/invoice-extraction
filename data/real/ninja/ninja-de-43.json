@@ -1,0 +1,19 @@
+{
+ "id": "ninja-de-43",
+ "lang": "de",
+ "tool": "InvoiceNinja",
+ "layout": "Business",
+ "values": {
+  "SELLER": "Binner GbR",
+  "SELLER_VAT": "DE617265775",
+  "BUYER": "Eberth Mosemann AG",
+  "NUMBER": "0230",
+  "ISSUE_DATE": "2026-04-27",
+  "DUE_DATE": "2026-05-11",
+  "NET": "7979.03",
+  "VAT": "1516.02",
+  "TOTAL": "9495.05",
+  "IBAN": "DE35490525846055861981",
+  "BUYER_VAT": "DE398942697"
+ }
+}

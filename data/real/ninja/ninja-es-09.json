@@ -1,0 +1,19 @@
+{
+ "id": "ninja-es-09",
+ "lang": "es",
+ "tool": "InvoiceNinja",
+ "layout": "Plain",
+ "values": {
+  "SELLER": "Supermercados Ibérica S.L.N.E",
+  "SELLER_VAT": "ESA59231566",
+  "BUYER": "Industrias DJD S.Coop.",
+  "NUMBER": "0196",
+  "ISSUE_DATE": "2026-03-26",
+  "DUE_DATE": "2026-04-09",
+  "NET": "2675.70",
+  "VAT": "561.90",
+  "TOTAL": "3237.60",
+  "IBAN": "ES4728420518264153397586",
+  "BUYER_VAT": "ESE80461116"
+ }
+}

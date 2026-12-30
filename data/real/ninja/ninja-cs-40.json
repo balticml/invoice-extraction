@@ -1,0 +1,19 @@
+{
+ "id": "ninja-cs-40",
+ "lang": "cs",
+ "tool": "InvoiceNinja",
+ "layout": "Clean",
+ "values": {
+  "SELLER": "Tomanová Navrátilová a.s.",
+  "SELLER_VAT": "CZ23252600",
+  "BUYER": "Kučerová",
+  "NUMBER": "0293",
+  "ISSUE_DATE": "2026-08-09",
+  "DUE_DATE": "2026-08-23",
+  "NET": "7054.48",
+  "VAT": "1481.44",
+  "TOTAL": "8535.92",
+  "IBAN": "CZ0256042683978470904402",
+  "BUYER_VAT": "CZ24046019"
+ }
+}

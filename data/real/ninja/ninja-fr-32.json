@@ -1,0 +1,19 @@
+{
+ "id": "ninja-fr-32",
+ "lang": "fr",
+ "tool": "InvoiceNinja",
+ "layout": "Elegant",
+ "values": {
+  "SELLER": "Renault et Fils",
+  "SELLER_VAT": "FR15940920177",
+  "BUYER": "Pierre",
+  "NUMBER": "0219",
+  "ISSUE_DATE": "2026-07-16",
+  "DUE_DATE": "2026-07-30",
+  "NET": "3181.12",
+  "VAT": "636.23",
+  "TOTAL": "3817.35",
+  "IBAN": "FR5746382096148001940822174",
+  "BUYER_VAT": "FR66728642678"
+ }
+}

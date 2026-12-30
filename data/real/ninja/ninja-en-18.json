@@ -1,0 +1,19 @@
+{
+ "id": "ninja-en-18",
+ "lang": "en",
+ "tool": "InvoiceNinja",
+ "layout": "Plain",
+ "values": {
+  "SELLER": "Lynch-Atkinson",
+  "SELLER_VAT": "GB066277939",
+  "BUYER": "Thompson, Allen and Lee",
+  "NUMBER": "0205",
+  "ISSUE_DATE": "2026-09-19",
+  "DUE_DATE": "2026-10-03",
+  "NET": "2963.40",
+  "VAT": "592.68",
+  "TOTAL": "3556.08",
+  "IBAN": "GB36WYJT22939706864891",
+  "BUYER_VAT": "GB449752215"
+ }
+}

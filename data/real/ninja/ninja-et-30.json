@@ -1,0 +1,19 @@
+{
+ "id": "ninja-et-30",
+ "lang": "et",
+ "tool": "InvoiceNinja",
+ "layout": "Clean",
+ "values": {
+  "SELLER": "Mandel PLC",
+  "SELLER_VAT": "EE108808780",
+  "BUYER": "Kalda, Hein and Stepanov",
+  "NUMBER": "0283",
+  "ISSUE_DATE": "2026-10-16",
+  "DUE_DATE": "2026-11-15",
+  "NET": "4559.93",
+  "VAT": "1094.38",
+  "TOTAL": "5654.31",
+  "IBAN": "EE259111735347272644",
+  "BUYER_VAT": "EE107519407"
+ }
+}

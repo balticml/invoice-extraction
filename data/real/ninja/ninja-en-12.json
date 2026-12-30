@@ -1,0 +1,19 @@
+{
+ "id": "ninja-en-12",
+ "lang": "en",
+ "tool": "InvoiceNinja",
+ "layout": "Hipster",
+ "values": {
+  "SELLER": "Evans, Campbell and Richardson",
+  "SELLER_VAT": "GB370487342",
+  "BUYER": "Martin, Reeves and Jones",
+  "NUMBER": "0199",
+  "ISSUE_DATE": "2026-07-09",
+  "DUE_DATE": "2026-07-23",
+  "NET": "7569.62",
+  "VAT": "1513.92",
+  "TOTAL": "9083.54",
+  "IBAN": "GB72BBSG24178111125645",
+  "BUYER_VAT": "GB410968062"
+ }
+}

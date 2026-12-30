@@ -1,0 +1,23 @@
+{
+ "id": "igen-pt-32",
+ "lang": "pt",
+ "tool": "InvoiceGenerator",
+ "layout": "simple",
+ "values": {
+  "SELLER": "Cardoso",
+  "SELLER_VAT": "PT536385785",
+  "BUYER": "Figueiredo",
+  "NUMBER": "INV-67528",
+  "ISSUE_DATE": "2026-08-18",
+  "DUE_DATE": "2026-09-01",
+  "NET": "4511.06",
+  "VAT": "1037.54",
+  "TOTAL": "5548.60",
+  "IBAN": "PT33377956427724994930540",
+  "BUYER_VAT": "PT560505159"
+ },
+ "printed": {
+  "ISSUE_DATE": "18 de ago. de 2026",
+  "DUE_DATE": "1 de set. de 2026"
+ }
+}

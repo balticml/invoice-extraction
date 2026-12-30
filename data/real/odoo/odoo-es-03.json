@@ -1,0 +1,19 @@
+{
+ "id": "odoo-es-03",
+ "lang": "es",
+ "tool": "Odoo 17",
+ "layout": "striped",
+ "values": {
+  "SELLER": "Hnos Bauzà S.L.",
+  "SELLER_VAT": "ESA16836153",
+  "BUYER": "Banco Arce S.A.D",
+  "BUYER_VAT": "ESF22409666",
+  "NUMBER": "INV/2026/00004",
+  "ISSUE_DATE": "2026-06-27",
+  "DUE_DATE": "2026-07-12",
+  "NET": "10841.85",
+  "VAT": "2276.79",
+  "TOTAL": "13118.64",
+  "IBAN": "ES4944879913896931655152"
+ }
+}

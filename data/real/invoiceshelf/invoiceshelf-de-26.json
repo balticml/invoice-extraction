@@ -1,0 +1,19 @@
+{
+ "id": "invoiceshelf-de-26",
+ "lang": "de",
+ "tool": "InvoiceShelf",
+ "layout": "invoice1",
+ "values": {
+  "SELLER": "Weinhage GmbH",
+  "SELLER_VAT": "DE430729788",
+  "BUYER": "Sontag Stiftung & Co. KG",
+  "NUMBER": "INV-4933-027",
+  "ISSUE_DATE": "2026-05-05",
+  "DUE_DATE": "2026-06-04",
+  "NET": "10555.35",
+  "VAT": "2005.52",
+  "TOTAL": "12560.87",
+  "IBAN": "DE88617257064198342904",
+  "BUYER_VAT": "DE128024364"
+ }
+}

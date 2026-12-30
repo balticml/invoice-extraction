@@ -1,0 +1,19 @@
+{
+ "id": "invoiceshelf-sl-69",
+ "lang": "sl",
+ "tool": "InvoiceShelf",
+ "layout": "invoice3",
+ "values": {
+  "SELLER": "Branko Rozman s.p.",
+  "SELLER_VAT": "SI58712674",
+  "BUYER": "Hribar d.d.",
+  "NUMBER": "INV-5052-070",
+  "ISSUE_DATE": "2026-05-26",
+  "DUE_DATE": "2026-06-25",
+  "NET": "3400.90",
+  "VAT": "748.20",
+  "TOTAL": "4149.10",
+  "IBAN": "SI69557395537409394",
+  "BUYER_VAT": "SI56890428"
+ }
+}

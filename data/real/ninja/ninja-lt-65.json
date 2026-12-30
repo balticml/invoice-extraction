@@ -1,0 +1,19 @@
+{
+ "id": "ninja-lt-65",
+ "lang": "lt",
+ "tool": "InvoiceNinja",
+ "layout": "Clean",
+ "values": {
+  "SELLER": "Poška, Nausėda and Kavaliauskas",
+  "SELLER_VAT": "LT430915919",
+  "BUYER": "Urbonas, Narušis and Pocius",
+  "NUMBER": "0252",
+  "ISSUE_DATE": "2026-06-28",
+  "DUE_DATE": "2026-07-28",
+  "NET": "6038.50",
+  "VAT": "1268.09",
+  "TOTAL": "7306.59",
+  "IBAN": "LT277955884380774042",
+  "BUYER_VAT": "LT967236168014"
+ }
+}

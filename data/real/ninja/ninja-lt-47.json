@@ -1,0 +1,19 @@
+{
+ "id": "ninja-lt-47",
+ "lang": "lt",
+ "tool": "InvoiceNinja",
+ "layout": "Plain",
+ "values": {
+  "SELLER": "Butkus Group",
+  "SELLER_VAT": "LT227344814",
+  "BUYER": "Urbonas-Naujokas",
+  "NUMBER": "0234",
+  "ISSUE_DATE": "2026-06-16",
+  "DUE_DATE": "2026-06-30",
+  "NET": "3462.11",
+  "VAT": "727.04",
+  "TOTAL": "4189.15",
+  "IBAN": "LT809738381138861416",
+  "BUYER_VAT": "LT757948613112"
+ }
+}

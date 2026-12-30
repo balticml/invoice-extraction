@@ -1,0 +1,18 @@
+{
+ "id": "invoiceshelf-uk-47",
+ "lang": "uk",
+ "tool": "InvoiceShelf",
+ "layout": "invoice1",
+ "values": {
+  "SELLER": "Швачка-Оробець",
+  "SELLER_VAT": "619256125218",
+  "BUYER": "Наливайко, Мазур and Вакарчук",
+  "NUMBER": "INV-4933-048",
+  "ISSUE_DATE": "2026-08-08",
+  "DUE_DATE": "2026-08-22",
+  "NET": "4027.30",
+  "VAT": "805.46",
+  "TOTAL": "4832.76",
+  "IBAN": "UA642445775961126525584430068"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "id": "invoiceshelf-pl-25",
+ "lang": "pl",
+ "tool": "InvoiceShelf",
+ "layout": "invoice3",
+ "values": {
+  "SELLER": "Worach-Behrendt i syn s.c.",
+  "SELLER_VAT": "PL0101072975",
+  "BUYER": "Narożna-Jagiełka Sp.j.",
+  "NUMBER": "INV-4933-026",
+  "ISSUE_DATE": "2026-02-14",
+  "DUE_DATE": "2026-03-16",
+  "NET": "1458.89",
+  "VAT": "335.54",
+  "TOTAL": "1794.43",
+  "IBAN": "PL83043008175091256859405893",
+  "BUYER_VAT": "PL3200787986"
+ }
+}

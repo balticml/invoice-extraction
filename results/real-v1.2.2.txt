@@ -1,0 +1,10 @@
+igen-test {"fields": 383, "right": 333, "wrong": 4, "not_invoice": 0, "listed_on": 0, "names_right": 0, "names_wrong": 0, "vat_right": 0, "vat_wrong": 0}
+ninja-test {"fields": 678, "right": 446, "wrong": 2, "not_invoice": 0, "listed_on": 59, "names_right": 91, "names_wrong": 8, "vat_right": 79, "vat_wrong": 0}
+fakturownia-test {"fields": 220, "right": 190, "wrong": 0, "not_invoice": 0, "listed_on": 6, "names_right": 12, "names_wrong": 0, "vat_right": 12, "vat_wrong": 0}
+mustang-test {"fields": 20, "right": 12, "wrong": 0, "not_invoice": 0, "listed_on": 3, "names_right": 5, "names_wrong": 0, "vat_right": 0, "vat_wrong": 0}
+invoiceshelf-test {"fields": 746, "right": 609, "wrong": 1, "not_invoice": 0, "listed_on": 32, "names_right": 58, "names_wrong": 6, "vat_right": 39, "vat_wrong": 2}
+ninja-dev {"fields": 575, "right": 499, "wrong": 3, "not_invoice": 0, "listed_on": 19, "names_right": 29, "names_wrong": 5, "vat_right": 24, "vat_wrong": 0}
+ferd-all {"fields": 199, "right": 112, "wrong": 10, "not_invoice": 0, "listed_on": 23, "names_right": 30, "names_wrong": 11, "vat_right": 13, "vat_wrong": 3}
+dolibarr-test {"fields": 231, "right": 231, "wrong": 0, "not_invoice": 0, "listed_on": 0, "names_right": 0, "names_wrong": 0, "vat_right": 0, "vat_wrong": 0}
+odoo-test {"fields": 180, "right": 126, "wrong": 0, "not_invoice": 0, "listed_on": 18, "names_right": 36, "names_wrong": 0, "vat_right": 0, "vat_wrong": 0}
+text {"fields": 658, "right": 571, "wrong": 6, "not_invoice": 2, "listed_on": 14, "names_right": 26, "names_wrong": 0, "vat_right": 24, "vat_wrong": 1}

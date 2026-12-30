@@ -1,0 +1,18 @@
+{
+ "id": "ninja-de-49",
+ "lang": "de",
+ "tool": "InvoiceNinja",
+ "layout": "Playful",
+ "values": {
+  "SELLER": "Misicher Trapp AG",
+  "SELLER_VAT": "DE594492214",
+  "BUYER": "Reising Sorgatz KG",
+  "NUMBER": "0236",
+  "ISSUE_DATE": "2026-06-18",
+  "DUE_DATE": "2026-07-02",
+  "NET": "449.82",
+  "VAT": "85.47",
+  "TOTAL": "535.29",
+  "IBAN": "DE61372361976653159452"
+ }
+}

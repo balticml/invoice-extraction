@@ -1,0 +1,19 @@
+{
+ "id": "invoiceshelf-cs-31",
+ "lang": "cs",
+ "tool": "InvoiceShelf",
+ "layout": "invoice3",
+ "values": {
+  "SELLER": "Matoušek",
+  "SELLER_VAT": "CZ25422987",
+  "BUYER": "Bílek a.s.",
+  "NUMBER": "INV-4933-032",
+  "ISSUE_DATE": "2026-09-09",
+  "DUE_DATE": "2026-10-09",
+  "NET": "1319.87",
+  "VAT": "277.17",
+  "TOTAL": "1597.04",
+  "IBAN": "CZ0415118855036444091324",
+  "BUYER_VAT": "CZ20996772"
+ }
+}

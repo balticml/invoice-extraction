@@ -1,0 +1,19 @@
+{
+ "id": "invoiceshelf-et-58",
+ "lang": "et",
+ "tool": "InvoiceShelf",
+ "layout": "invoice1",
+ "values": {
+  "SELLER": "Voronin and Sons",
+  "SELLER_VAT": "EE105393515",
+  "BUYER": "Trofimov, Lill and Mäesalu",
+  "NUMBER": "INV-5052-059",
+  "ISSUE_DATE": "2026-08-03",
+  "DUE_DATE": "2026-09-02",
+  "NET": "10472.85",
+  "VAT": "2513.48",
+  "TOTAL": "12986.33",
+  "IBAN": "EE169818680141214333",
+  "BUYER_VAT": "EE105817680"
+ }
+}

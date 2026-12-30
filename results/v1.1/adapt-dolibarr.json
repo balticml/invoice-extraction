@@ -1,0 +1,19 @@
+{
+ "layout": "dolibarr",
+ "test": "data/real/dolibarr-test.jsonl",
+ "test_invoices": 21,
+ "runs": [
+  "runs/20261108-100412-loto-no-dolibarr",
+  "runs/20261108-100936-loto-dolibarr5"
+ ],
+ "without": {
+  "right": 151,
+  "wrong": 52,
+  "unsure": 28
+ },
+ "with5": {
+  "right": 222,
+  "wrong": 9,
+  "unsure": 0
+ }
+}

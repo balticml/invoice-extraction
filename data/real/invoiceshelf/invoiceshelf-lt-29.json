@@ -1,0 +1,19 @@
+{
+ "id": "invoiceshelf-lt-29",
+ "lang": "lt",
+ "tool": "InvoiceShelf",
+ "layout": "invoice1",
+ "values": {
+  "SELLER": "Nagys PLC",
+  "SELLER_VAT": "LT360615714",
+  "BUYER": "Žukauskas-Urbonas",
+  "NUMBER": "INV-4933-030",
+  "ISSUE_DATE": "2026-08-16",
+  "DUE_DATE": "2026-09-15",
+  "NET": "3464.46",
+  "VAT": "727.54",
+  "TOTAL": "4192.00",
+  "IBAN": "LT476971936129620020",
+  "BUYER_VAT": "LT912326315"
+ }
+}

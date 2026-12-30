@@ -1,0 +1,23 @@
+{
+ "id": "igen-cs-25",
+ "lang": "cs",
+ "tool": "InvoiceGenerator",
+ "layout": "simple",
+ "values": {
+  "SELLER": "Hrubá Kovář a.s.",
+  "SELLER_VAT": "CZ29184894",
+  "BUYER": "Bednářová v.o.s.",
+  "NUMBER": "2026-40775",
+  "ISSUE_DATE": "2026-03-18",
+  "DUE_DATE": "2026-04-01",
+  "NET": "1810.62",
+  "VAT": "380.23",
+  "TOTAL": "2190.85",
+  "IBAN": "CZ4257171743436594852541",
+  "BUYER_VAT": "CZ29451141"
+ },
+ "printed": {
+  "ISSUE_DATE": "18. 3. 2026",
+  "DUE_DATE": "1. 4. 2026"
+ }
+}

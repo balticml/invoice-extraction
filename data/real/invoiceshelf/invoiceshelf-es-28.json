@@ -1,0 +1,19 @@
+{
+ "id": "invoiceshelf-es-28",
+ "lang": "es",
+ "tool": "InvoiceShelf",
+ "layout": "invoice3",
+ "values": {
+  "SELLER": "Industrias del Levante S.A.",
+  "SELLER_VAT": "ESC79836837",
+  "BUYER": "Guerrero y asociados S.A.U",
+  "NUMBER": "INV-4933-029",
+  "ISSUE_DATE": "2026-02-14",
+  "DUE_DATE": "2026-02-28",
+  "NET": "4043.64",
+  "VAT": "849.16",
+  "TOTAL": "4892.80",
+  "IBAN": "ES4405057188304498038212",
+  "BUYER_VAT": "ESD58068024"
+ }
+}

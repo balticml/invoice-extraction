@@ -1,0 +1,19 @@
+{
+ "id": "invoiceshelf-pt-66",
+ "lang": "pt",
+ "tool": "InvoiceShelf",
+ "layout": "invoice3",
+ "values": {
+  "SELLER": "Miranda Vieira Lda.",
+  "SELLER_VAT": "PT579330729",
+  "BUYER": "Nascimento",
+  "NUMBER": "INV-5052-067",
+  "ISSUE_DATE": "2026-09-28",
+  "DUE_DATE": "2026-10-12",
+  "NET": "3656.37",
+  "VAT": "840.97",
+  "TOTAL": "4497.34",
+  "IBAN": "PT46836837358068024050571",
+  "BUYER_VAT": "PT501821279"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "id": "odoo-es-05",
+ "lang": "es",
+ "tool": "Odoo 17",
+ "layout": "boxed",
+ "values": {
+  "SELLER": "Hnos Bauzà S.L.",
+  "SELLER_VAT": "ESA16836153",
+  "BUYER": "Llano y Beltrán S.L.",
+  "BUYER_VAT": "ESE80915783",
+  "NUMBER": "INV/2026/00006",
+  "ISSUE_DATE": "2026-02-24",
+  "DUE_DATE": "2026-03-11",
+  "NET": "28834.57",
+  "VAT": "6055.26",
+  "TOTAL": "34889.83",
+  "IBAN": "ES4944879913896931655152"
+ }
+}

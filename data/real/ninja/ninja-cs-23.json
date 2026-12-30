@@ -1,0 +1,19 @@
+{
+ "id": "ninja-cs-23",
+ "lang": "cs",
+ "tool": "InvoiceNinja",
+ "layout": "Playful",
+ "values": {
+  "SELLER": "Strnad a.s.",
+  "SELLER_VAT": "CZ29178371",
+  "BUYER": "Vaněk s.r.o.",
+  "NUMBER": "0276",
+  "ISSUE_DATE": "2026-08-01",
+  "DUE_DATE": "2026-08-15",
+  "NET": "195.42",
+  "VAT": "41.04",
+  "TOTAL": "236.46",
+  "IBAN": "CZ1258019773459209620983",
+  "BUYER_VAT": "CZ27723526"
+ }
+}

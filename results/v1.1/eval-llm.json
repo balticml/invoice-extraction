@@ -1,0 +1,84 @@
+{
+  "rules": {
+    "invoices": 60,
+    "invoices_right": 0.0,
+    "fields_right": 0.5835866261398176,
+    "fields_wrong": 0.04559270516717325,
+    "invoices_clean": 0.6,
+    "by_field": {
+      "SELLER": 0.0,
+      "SELLER_VAT": 0.9491525423728814,
+      "BUYER": 0.0,
+      "BUYER_VAT": 0.9491525423728814,
+      "NUMBER": 0.0,
+      "ISSUE_DATE": 0.95,
+      "DUE_DATE": 0.9666666666666667,
+      "NET": 0.55,
+      "VAT": 0.5333333333333333,
+      "TOTAL": 0.5333333333333333,
+      "IBAN": 1.0
+    }
+  },
+  "model": {
+    "invoices": 60,
+    "invoices_right": 0.85,
+    "fields_right": 0.9802431610942249,
+    "fields_wrong": 0.010638297872340425,
+    "invoices_clean": 0.9166666666666666,
+    "by_field": {
+      "SELLER": 0.9666666666666667,
+      "SELLER_VAT": 0.9661016949152542,
+      "BUYER": 0.95,
+      "BUYER_VAT": 0.9661016949152542,
+      "NUMBER": 1.0,
+      "ISSUE_DATE": 1.0,
+      "DUE_DATE": 0.9666666666666667,
+      "NET": 0.9666666666666667,
+      "VAT": 1.0,
+      "TOTAL": 1.0,
+      "IBAN": 1.0
+    }
+  },
+  "model+rules": {
+    "invoices": 60,
+    "invoices_right": 0.8833333333333333,
+    "fields_right": 0.9848024316109423,
+    "fields_wrong": 0.010638297872340425,
+    "invoices_clean": 0.9166666666666666,
+    "by_field": {
+      "SELLER": 0.9666666666666667,
+      "SELLER_VAT": 1.0,
+      "BUYER": 0.95,
+      "BUYER_VAT": 0.9830508474576272,
+      "NUMBER": 1.0,
+      "ISSUE_DATE": 1.0,
+      "DUE_DATE": 0.9666666666666667,
+      "NET": 0.9666666666666667,
+      "VAT": 1.0,
+      "TOTAL": 1.0,
+      "IBAN": 1.0
+    }
+  },
+  "shown": {
+    "invoices": 60,
+    "invoices_right": 0.8333333333333334,
+    "fields_right": 0.9422492401215805,
+    "fields_wrong": 0.00303951367781155,
+    "invoices_clean": 0.9666666666666667,
+    "by_field": {
+      "SELLER": 0.9333333333333333,
+      "SELLER_VAT": 0.9661016949152542,
+      "BUYER": 0.9166666666666666,
+      "BUYER_VAT": 0.9491525423728814,
+      "NUMBER": 0.9666666666666667,
+      "ISSUE_DATE": 0.9666666666666667,
+      "DUE_DATE": 0.95,
+      "NET": 0.9166666666666666,
+      "VAT": 0.9166666666666666,
+      "TOTAL": 0.9166666666666666,
+      "IBAN": 0.9666666666666667
+    }
+  },
+  "taken_for_invoices": 0.9666666666666667,
+  "threshold": 0.65
+}

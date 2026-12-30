@@ -1,0 +1,18 @@
+{
+ "id": "ninja-et-13",
+ "lang": "et",
+ "tool": "InvoiceNinja",
+ "layout": "Playful",
+ "values": {
+  "SELLER": "Salumets Inc",
+  "SELLER_VAT": "EE104240517",
+  "BUYER": "Mikk PLC",
+  "NUMBER": "0266",
+  "ISSUE_DATE": "2026-06-27",
+  "DUE_DATE": "2026-07-11",
+  "NET": "892.86",
+  "VAT": "214.29",
+  "TOTAL": "1107.15",
+  "IBAN": "EE046841633938252686"
+ }
+}

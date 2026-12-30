@@ -1,0 +1,19 @@
+{
+ "id": "ninja-fr-38",
+ "lang": "fr",
+ "tool": "InvoiceNinja",
+ "layout": "Calm",
+ "values": {
+  "SELLER": "Bernier S.A.R.L.",
+  "SELLER_VAT": "FR53839614683",
+  "BUYER": "Delattre S.A.R.L.",
+  "NUMBER": "0225",
+  "ISSUE_DATE": "2026-06-11",
+  "DUE_DATE": "2026-07-11",
+  "NET": "2453.90",
+  "VAT": "490.78",
+  "TOTAL": "2944.68",
+  "IBAN": "FR0750659080289569255073658",
+  "BUYER_VAT": "FR86374185414"
+ }
+}

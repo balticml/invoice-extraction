@@ -1,0 +1,19 @@
+{
+ "id": "invoiceshelf-en-00",
+ "lang": "en",
+ "tool": "InvoiceShelf",
+ "layout": "invoice1",
+ "values": {
+  "SELLER": "Newman, Palmer and Dixon",
+  "SELLER_VAT": "GB532694827",
+  "BUYER": "Walker-Pearce",
+  "NUMBER": "INV-4878-001",
+  "ISSUE_DATE": "2026-10-23",
+  "DUE_DATE": "2026-11-06",
+  "NET": "1394.16",
+  "VAT": "278.83",
+  "TOTAL": "1672.99",
+  "IBAN": "GB98EEXK24990190643157",
+  "BUYER_VAT": "GB469030740"
+ }
+}

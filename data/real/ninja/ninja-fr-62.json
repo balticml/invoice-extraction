@@ -1,0 +1,19 @@
+{
+ "id": "ninja-fr-62",
+ "lang": "fr",
+ "tool": "InvoiceNinja",
+ "layout": "Business",
+ "values": {
+  "SELLER": "Girard SA",
+  "SELLER_VAT": "FR05666217855",
+  "BUYER": "Bruneau",
+  "NUMBER": "0249",
+  "ISSUE_DATE": "2026-03-23",
+  "DUE_DATE": "2026-04-22",
+  "NET": "1018.98",
+  "VAT": "203.79",
+  "TOTAL": "1222.77",
+  "IBAN": "FR0338345541683733836939479",
+  "BUYER_VAT": "FR75554068386"
+ }
+}

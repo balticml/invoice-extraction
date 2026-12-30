@@ -1,0 +1,19 @@
+{
+ "id": "ninja-hu-08",
+ "lang": "hu",
+ "tool": "InvoiceNinja",
+ "layout": "Bold",
+ "values": {
+  "SELLER": "Kozma Balog Kft.",
+  "SELLER_VAT": "HU12424289",
+  "BUYER": "Fekete és Szabó Kht.",
+  "NUMBER": "0261",
+  "ISSUE_DATE": "2026-05-16",
+  "DUE_DATE": "2026-05-30",
+  "NET": "2901.00",
+  "VAT": "783.00",
+  "TOTAL": "3684.00",
+  "IBAN": "HU14070772417918725307450481",
+  "BUYER_VAT": "HU14485307"
+ }
+}

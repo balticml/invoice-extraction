@@ -1,0 +1,19 @@
+{
+ "id": "invoiceshelf-hu-61",
+ "lang": "hu",
+ "tool": "InvoiceShelf",
+ "layout": "invoice1",
+ "values": {
+  "SELLER": "Horváth Gulyás Zrt.",
+  "SELLER_VAT": "HU12887480",
+  "BUYER": "Tóth Szabó Kht.",
+  "NUMBER": "INV-5052-062",
+  "ISSUE_DATE": "2026-10-27",
+  "DUE_DATE": "2026-11-10",
+  "NET": "205.67",
+  "VAT": "55.53",
+  "TOTAL": "261.20",
+  "IBAN": "HU35364540455384053805831395",
+  "BUYER_VAT": "HU19252669"
+ }
+}

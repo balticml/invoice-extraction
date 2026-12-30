@@ -1,0 +1,19 @@
+{
+ "id": "ninja-it-00",
+ "lang": "it",
+ "tool": "InvoiceNinja",
+ "layout": "Calm",
+ "values": {
+  "SELLER": "Gaiatto SPA",
+  "SELLER_VAT": "IT16202183220",
+  "BUYER": "Endrizzi s.r.l.",
+  "NUMBER": "0253",
+  "ISSUE_DATE": "2026-10-19",
+  "DUE_DATE": "2026-11-18",
+  "NET": "5326.74",
+  "VAT": "1171.88",
+  "TOTAL": "6498.62",
+  "IBAN": "IT09Z0638782107774770532175",
+  "BUYER_VAT": "IT18053762045"
+ }
+}

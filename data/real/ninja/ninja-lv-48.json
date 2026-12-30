@@ -1,0 +1,19 @@
+{
+ "id": "ninja-lv-48",
+ "lang": "lv",
+ "tool": "InvoiceNinja",
+ "layout": "Business",
+ "values": {
+  "SELLER": "Krieva Ltd",
+  "SELLER_VAT": "LV49529052599",
+  "BUYER": "Skujiņa, Pērkons and Paegle",
+  "NUMBER": "0301",
+  "ISSUE_DATE": "2026-08-15",
+  "DUE_DATE": "2026-08-29",
+  "NET": "4200.44",
+  "VAT": "882.10",
+  "TOTAL": "5082.54",
+  "IBAN": "LV67WSLQ9310281078819",
+  "BUYER_VAT": "LV49576019938"
+ }
+}

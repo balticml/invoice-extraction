@@ -1,0 +1,19 @@
+{
+ "id": "invoiceshelf-fi-11",
+ "lang": "fi",
+ "tool": "InvoiceShelf",
+ "layout": "invoice3",
+ "values": {
+  "SELLER": "Saarinen",
+  "SELLER_VAT": "FI24101033",
+  "BUYER": "Karlsson Oikarinen As Oy",
+  "NUMBER": "INV-4878-012",
+  "ISSUE_DATE": "2026-03-15",
+  "DUE_DATE": "2026-03-29",
+  "NET": "6928.90",
+  "VAT": "1766.87",
+  "TOTAL": "8695.77",
+  "IBAN": "FI7876506391066665",
+  "BUYER_VAT": "FI23938691"
+ }
+}

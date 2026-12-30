@@ -1,0 +1,19 @@
+{
+ "id": "invoiceshelf-ro-67",
+ "lang": "ro",
+ "tool": "InvoiceShelf",
+ "layout": "invoice1",
+ "values": {
+  "SELLER": "Dobre",
+  "SELLER_VAT": "RO13093150",
+  "BUYER": "Preda",
+  "NUMBER": "INV-5052-068",
+  "ISSUE_DATE": "2026-07-19",
+  "DUE_DATE": "2026-08-18",
+  "NET": "1082.42",
+  "VAT": "227.31",
+  "TOTAL": "1309.73",
+  "IBAN": "RO77QJQN6477614410357822",
+  "BUYER_VAT": "RO10596076"
+ }
+}

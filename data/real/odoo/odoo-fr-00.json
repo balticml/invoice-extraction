@@ -1,0 +1,19 @@
+{
+ "id": "odoo-fr-00",
+ "lang": "fr",
+ "tool": "Odoo 17",
+ "layout": "standard",
+ "values": {
+  "SELLER": "Martel et Fils",
+  "SELLER_VAT": "FR60585260574",
+  "BUYER": "Philippe",
+  "BUYER_VAT": "FR63416716285",
+  "NUMBER": "INV/2026/00001",
+  "ISSUE_DATE": "2026-01-31",
+  "DUE_DATE": "2026-03-02",
+  "NET": "15855.4",
+  "VAT": "3171.08",
+  "TOTAL": "19026.48",
+  "IBAN": "FR2679380927525309318561008"
+ }
+}

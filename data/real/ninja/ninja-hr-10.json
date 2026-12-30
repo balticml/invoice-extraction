@@ -1,0 +1,19 @@
+{
+ "id": "ninja-hr-10",
+ "lang": "hr",
+ "tool": "InvoiceNinja",
+ "layout": "Plain",
+ "values": {
+  "SELLER": "Maretić",
+  "SELLER_VAT": "HR83693947992",
+  "BUYER": "Paparić d.o.o.",
+  "NUMBER": "0263",
+  "ISSUE_DATE": "2026-07-30",
+  "DUE_DATE": "2026-08-13",
+  "NET": "4290.11",
+  "VAT": "1072.53",
+  "TOTAL": "5362.64",
+  "IBAN": "HR2366369382923746983",
+  "BUYER_VAT": "HR34363064629"
+ }
+}

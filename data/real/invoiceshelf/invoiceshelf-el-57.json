@@ -1,0 +1,19 @@
+{
+ "id": "invoiceshelf-el-57",
+ "lang": "el",
+ "tool": "InvoiceShelf",
+ "layout": "invoice3",
+ "values": {
+  "SELLER": "Βαλασίδης-Κομπολιάς Ο.Ε.",
+  "SELLER_VAT": "EL093216220",
+  "BUYER": "Χριστόπουλος-Βαϊτσόπουλος",
+  "NUMBER": "INV-5052-058",
+  "ISSUE_DATE": "2026-03-26",
+  "DUE_DATE": "2026-04-09",
+  "NET": "9693.20",
+  "VAT": "2326.37",
+  "TOTAL": "12019.57",
+  "IBAN": "GR8577534701067988653408409",
+  "BUYER_VAT": "EL044025471"
+ }
+}

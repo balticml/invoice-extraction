@@ -1,0 +1,18 @@
+{
+ "id": "invoiceshelf-fi-59",
+ "lang": "fi",
+ "tool": "InvoiceShelf",
+ "layout": "invoice2",
+ "values": {
+  "SELLER": "Koponen Silvennoinen ry",
+  "SELLER_VAT": "FI28863529",
+  "BUYER": "Jääskeläinen Haapala ry",
+  "NUMBER": "INV-5052-060",
+  "ISSUE_DATE": "2026-08-23",
+  "DUE_DATE": "2026-09-22",
+  "NET": "3406.14",
+  "VAT": "868.57",
+  "TOTAL": "4274.71",
+  "IBAN": "FI5397691379676049"
+ }
+}

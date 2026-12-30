@@ -1,0 +1,18 @@
+{
+ "id": "ninja-es-39",
+ "lang": "es",
+ "tool": "InvoiceNinja",
+ "layout": "Tech",
+ "values": {
+  "SELLER": "Hermenegildo Cueto Cañas S.L.",
+  "SELLER_VAT": "ESJ62585737",
+  "BUYER": "Construcción Inteligentes S.Coop.",
+  "NUMBER": "0226",
+  "ISSUE_DATE": "2026-04-01",
+  "DUE_DATE": "2026-05-01",
+  "NET": "3872.46",
+  "VAT": "813.22",
+  "TOTAL": "4685.68",
+  "IBAN": "ES5642713590564141050387"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "id": "igen-pt-20",
+ "lang": "pt",
+ "tool": "InvoiceGenerator",
+ "layout": "simple",
+ "values": {
+  "SELLER": "Henriques",
+  "SELLER_VAT": "PT590712675",
+  "BUYER": "Brito S/A",
+  "NUMBER": "FV-76572",
+  "ISSUE_DATE": "2026-10-04",
+  "DUE_DATE": "2026-10-18",
+  "NET": "3096.30",
+  "VAT": "712.15",
+  "TOTAL": "3808.45",
+  "IBAN": "PT23603643215370512219746",
+  "BUYER_VAT": "PT595574327"
+ },
+ "printed": {
+  "ISSUE_DATE": "4 de out. de 2026",
+  "DUE_DATE": "18 de out. de 2026"
+ }
+}

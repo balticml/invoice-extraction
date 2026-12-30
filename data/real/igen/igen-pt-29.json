@@ -1,0 +1,23 @@
+{
+ "id": "igen-pt-29",
+ "lang": "pt",
+ "tool": "InvoiceGenerator",
+ "layout": "simple",
+ "values": {
+  "SELLER": "Macedo S.A.",
+  "SELLER_VAT": "PT594407958",
+  "BUYER": "Ribeiro Antunes S/A",
+  "NUMBER": "2026-86926",
+  "ISSUE_DATE": "2026-01-30",
+  "DUE_DATE": "2026-02-13",
+  "NET": "2961.66",
+  "VAT": "681.18",
+  "TOTAL": "3642.84",
+  "IBAN": "PT05990050700141274142425",
+  "BUYER_VAT": "PT585290725"
+ },
+ "printed": {
+  "ISSUE_DATE": "30 de jan. de 2026",
+  "DUE_DATE": "13 de fev. de 2026"
+ }
+}

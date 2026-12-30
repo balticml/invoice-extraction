@@ -1,0 +1,19 @@
+{
+ "id": "ninja-en-24",
+ "lang": "en",
+ "tool": "InvoiceNinja",
+ "layout": "Business",
+ "values": {
+  "SELLER": "Yates Group",
+  "SELLER_VAT": "GB545108165",
+  "BUYER": "Saunders, Lees and Freeman",
+  "NUMBER": "0211",
+  "ISSUE_DATE": "2026-09-20",
+  "DUE_DATE": "2026-10-04",
+  "NET": "2802.36",
+  "VAT": "560.47",
+  "TOTAL": "3362.83",
+  "IBAN": "GB75NJEY32769355304706",
+  "BUYER_VAT": "GB207312993"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "id": "ninja-sv-20",
+ "lang": "sv",
+ "tool": "InvoiceNinja",
+ "layout": "Plain",
+ "values": {
+  "SELLER": "Pettersson AB",
+  "SELLER_VAT": "SE523874773601",
+  "BUYER": "Jakobsson HB",
+  "NUMBER": "0273",
+  "ISSUE_DATE": "2026-07-30",
+  "DUE_DATE": "2026-08-29",
+  "NET": "3148.09",
+  "VAT": "787.03",
+  "TOTAL": "3935.12",
+  "IBAN": "SE0807065659703645718763",
+  "BUYER_VAT": "SE561318793801"
+ }
+}

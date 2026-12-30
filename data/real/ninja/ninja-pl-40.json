@@ -1,0 +1,18 @@
+{
+ "id": "ninja-pl-40",
+ "lang": "pl",
+ "tool": "InvoiceNinja",
+ "layout": "Playful",
+ "values": {
+  "SELLER": "PPUH Paściak-Szwiec Sp.k.",
+  "SELLER_VAT": "PL1366805977",
+  "BUYER": "Nieszporek-Kościukiewicz S.A.",
+  "NUMBER": "0227",
+  "ISSUE_DATE": "2026-07-19",
+  "DUE_DATE": "2026-08-18",
+  "NET": "607.46",
+  "VAT": "139.72",
+  "TOTAL": "747.18",
+  "IBAN": "PL72482222315092152821578984"
+ }
+}

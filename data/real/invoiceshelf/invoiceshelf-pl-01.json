@@ -1,0 +1,18 @@
+{
+ "id": "invoiceshelf-pl-01",
+ "lang": "pl",
+ "tool": "InvoiceShelf",
+ "layout": "invoice2",
+ "values": {
+  "SELLER": "Pędzik Sp. z o.o. Sp.k.",
+  "SELLER_VAT": "PL0462116079",
+  "BUYER": "Stowarzyszenie Smętek S.A.",
+  "NUMBER": "INV-4878-002",
+  "ISSUE_DATE": "2026-06-16",
+  "DUE_DATE": "2026-07-16",
+  "NET": "5589.92",
+  "VAT": "1285.68",
+  "TOTAL": "6875.60",
+  "IBAN": "PL44848007522101261986913365"
+ }
+}

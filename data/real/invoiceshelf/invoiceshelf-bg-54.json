@@ -1,0 +1,19 @@
+{
+ "id": "invoiceshelf-bg-54",
+ "lang": "bg",
+ "tool": "InvoiceShelf",
+ "layout": "invoice3",
+ "values": {
+  "SELLER": "Възвъзов ADSITz",
+  "SELLER_VAT": "BG138765450",
+  "BUYER": "Бурханларски",
+  "NUMBER": "INV-5052-055",
+  "ISSUE_DATE": "2026-09-11",
+  "DUE_DATE": "2026-10-11",
+  "NET": "1382.30",
+  "VAT": "276.46",
+  "TOTAL": "1658.76",
+  "IBAN": "BG51IMTH14996467318797",
+  "BUYER_VAT": "BG189536442"
+ }
+}

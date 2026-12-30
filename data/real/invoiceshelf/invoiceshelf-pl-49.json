@@ -1,0 +1,19 @@
+{
+ "id": "invoiceshelf-pl-49",
+ "lang": "pl",
+ "tool": "InvoiceShelf",
+ "layout": "invoice1",
+ "values": {
+  "SELLER": "Drobik-Taranek Sp. z o.o. Sp.k.",
+  "SELLER_VAT": "PL5068486592",
+  "BUYER": "PPUH Wężyk-Kleinschmidt S.A.",
+  "NUMBER": "INV-4933-050",
+  "ISSUE_DATE": "2026-06-24",
+  "DUE_DATE": "2026-07-24",
+  "NET": "1106.06",
+  "VAT": "254.39",
+  "TOTAL": "1360.45",
+  "IBAN": "PL24915984607082718185781852",
+  "BUYER_VAT": "PL0819979862"
+ }
+}

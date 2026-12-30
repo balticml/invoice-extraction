@@ -1,0 +1,19 @@
+{
+ "id": "ninja-pt-19",
+ "lang": "pt",
+ "tool": "InvoiceNinja",
+ "layout": "Clean",
+ "values": {
+  "SELLER": "Neto",
+  "SELLER_VAT": "PT534582877",
+  "BUYER": "Melo Magalhães S.A.",
+  "NUMBER": "0272",
+  "ISSUE_DATE": "2026-09-12",
+  "DUE_DATE": "2026-10-12",
+  "NET": "3313.62",
+  "VAT": "762.14",
+  "TOTAL": "4075.76",
+  "IBAN": "PT39974135043208765537161",
+  "BUYER_VAT": "PT500452407"
+ }
+}

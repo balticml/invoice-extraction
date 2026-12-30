@@ -1,0 +1,18 @@
+{
+ "id": "invoiceshelf-lv-39",
+ "lang": "lv",
+ "tool": "InvoiceShelf",
+ "layout": "invoice2",
+ "values": {
+  "SELLER": "Līce Ltd",
+  "SELLER_VAT": "LV47402319018",
+  "BUYER": "Bite LLC",
+  "NUMBER": "INV-4933-040",
+  "ISSUE_DATE": "2026-07-09",
+  "DUE_DATE": "2026-07-23",
+  "NET": "344.16",
+  "VAT": "72.27",
+  "TOTAL": "416.43",
+  "IBAN": "LV28VSWS7344823534161"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "id": "invoiceshelf-ro-19",
+ "lang": "ro",
+ "tool": "InvoiceShelf",
+ "layout": "invoice2",
+ "values": {
+  "SELLER": "Florea SRL",
+  "SELLER_VAT": "RO104553840",
+  "BUYER": "Stănescu SA",
+  "NUMBER": "INV-4933-020",
+  "ISSUE_DATE": "2026-02-12",
+  "DUE_DATE": "2026-02-26",
+  "NET": "8339.93",
+  "VAT": "1751.39",
+  "TOTAL": "10091.32",
+  "IBAN": "RO08YLCG5286068371338685",
+  "BUYER_VAT": "RO1332636"
+ }
+}

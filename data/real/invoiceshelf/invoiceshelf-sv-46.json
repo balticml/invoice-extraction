@@ -1,0 +1,19 @@
+{
+ "id": "invoiceshelf-sv-46",
+ "lang": "sv",
+ "tool": "InvoiceShelf",
+ "layout": "invoice3",
+ "values": {
+  "SELLER": "Börjesson Olsson HB",
+  "SELLER_VAT": "SE529139561301",
+  "BUYER": "Ingvarsson HB",
+  "NUMBER": "INV-4933-047",
+  "ISSUE_DATE": "2026-01-18",
+  "DUE_DATE": "2026-02-17",
+  "NET": "4575.72",
+  "VAT": "1143.93",
+  "TOTAL": "5719.65",
+  "IBAN": "SE5558960963005466527291",
+  "BUYER_VAT": "SE542739256701"
+ }
+}

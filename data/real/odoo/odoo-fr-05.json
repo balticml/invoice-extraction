@@ -1,0 +1,19 @@
+{
+ "id": "odoo-fr-05",
+ "lang": "fr",
+ "tool": "Odoo 17",
+ "layout": "boxed",
+ "values": {
+  "SELLER": "Martel et Fils",
+  "SELLER_VAT": "FR60585260574",
+  "BUYER": "Masson Schneider et Fils",
+  "BUYER_VAT": "FR72467089940",
+  "NUMBER": "INV/2026/00006",
+  "ISSUE_DATE": "2026-08-13",
+  "DUE_DATE": "2026-08-28",
+  "NET": "22406.12",
+  "VAT": "4481.23",
+  "TOTAL": "26887.35",
+  "IBAN": "FR2679380927525309318561008"
+ }
+}

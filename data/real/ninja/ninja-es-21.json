@@ -1,0 +1,19 @@
+{
+ "id": "ninja-es-21",
+ "lang": "es",
+ "tool": "InvoiceNinja",
+ "layout": "Playful",
+ "values": {
+  "SELLER": "Grupo Alarcón S.L.N.E",
+  "SELLER_VAT": "ESD69287946",
+  "BUYER": "Comercial del Sur S.Coop.",
+  "NUMBER": "0208",
+  "ISSUE_DATE": "2026-08-02",
+  "DUE_DATE": "2026-08-16",
+  "NET": "6689.37",
+  "VAT": "1404.77",
+  "TOTAL": "8094.14",
+  "IBAN": "ES7861840294860056452554",
+  "BUYER_VAT": "ESA00785540"
+ }
+}

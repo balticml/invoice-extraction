@@ -1,0 +1,18 @@
+{
+ "id": "invoiceshelf-pt-42",
+ "lang": "pt",
+ "tool": "InvoiceShelf",
+ "layout": "invoice2",
+ "values": {
+  "SELLER": "Borges S/A",
+  "SELLER_VAT": "PT535774486",
+  "BUYER": "Cardoso Matos S.A.",
+  "NUMBER": "INV-4933-043",
+  "ISSUE_DATE": "2026-08-13",
+  "DUE_DATE": "2026-09-12",
+  "NET": "1075.12",
+  "VAT": "247.28",
+  "TOTAL": "1322.40",
+  "IBAN": "PT65264381709031025433586"
+ }
+}

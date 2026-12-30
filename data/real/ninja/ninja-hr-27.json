@@ -1,0 +1,19 @@
+{
+ "id": "ninja-hr-27",
+ "lang": "hr",
+ "tool": "InvoiceNinja",
+ "layout": "Business",
+ "values": {
+  "SELLER": "Mudri d.o.o.",
+  "SELLER_VAT": "HR02412681349",
+  "BUYER": "Pamić Leščić j.d.o.o.",
+  "NUMBER": "0280",
+  "ISSUE_DATE": "2026-08-10",
+  "DUE_DATE": "2026-09-09",
+  "NET": "1043.85",
+  "VAT": "260.96",
+  "TOTAL": "1304.81",
+  "IBAN": "HR5714943569172856441",
+  "BUYER_VAT": "HR94334098273"
+ }
+}

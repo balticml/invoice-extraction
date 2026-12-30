@@ -1,0 +1,19 @@
+{
+ "id": "ninja-es-27",
+ "lang": "es",
+ "tool": "InvoiceNinja",
+ "layout": "Clean",
+ "values": {
+  "SELLER": "Blanes y Alsina S.L.",
+  "SELLER_VAT": "ESB77090077",
+  "BUYER": "Restauración QMT S.L.",
+  "NUMBER": "0214",
+  "ISSUE_DATE": "2026-02-11",
+  "DUE_DATE": "2026-02-25",
+  "NET": "1314.75",
+  "VAT": "276.10",
+  "TOTAL": "1590.85",
+  "IBAN": "ES2087213850382770100152",
+  "BUYER_VAT": "ESG47819119"
+ }
+}

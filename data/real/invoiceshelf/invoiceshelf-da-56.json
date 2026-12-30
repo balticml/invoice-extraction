@@ -1,0 +1,19 @@
+{
+ "id": "invoiceshelf-da-56",
+ "lang": "da",
+ "tool": "InvoiceShelf",
+ "layout": "invoice2",
+ "values": {
+  "SELLER": "Kristiansen & Søn A/S",
+  "SELLER_VAT": "DK27111815",
+  "BUYER": "Svendsen & Søn A/S",
+  "NUMBER": "INV-5052-057",
+  "ISSUE_DATE": "2026-03-09",
+  "DUE_DATE": "2026-04-08",
+  "NET": "5752.60",
+  "VAT": "1438.15",
+  "TOTAL": "7190.75",
+  "IBAN": "DK6406860172089827",
+  "BUYER_VAT": "DK25531930"
+ }
+}

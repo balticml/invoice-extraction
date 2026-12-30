@@ -1,0 +1,19 @@
+{
+ "id": "dolibarr-es-00",
+ "lang": "es",
+ "tool": "Dolibarr 20",
+ "layout": "sponge",
+ "values": {
+  "SELLER": "Banca Privada Inteligentes S.L.N.E",
+  "SELLER_VAT": "ESA79096690",
+  "BUYER": "Carla Llamas Saura S.A.",
+  "BUYER_VAT": "ESH40542938",
+  "NUMBER": "IN2604-0001",
+  "ISSUE_DATE": "2026-04-01",
+  "DUE_DATE": "2026-05-01",
+  "NET": "5335.45000000",
+  "VAT": "1120.45000000",
+  "TOTAL": "6455.90000000",
+  "IBAN": "ES5491111465697778188049"
+ }
+}

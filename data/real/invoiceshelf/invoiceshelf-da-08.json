@@ -1,0 +1,18 @@
+{
+ "id": "invoiceshelf-da-08",
+ "lang": "da",
+ "tool": "InvoiceShelf",
+ "layout": "invoice3",
+ "values": {
+  "SELLER": "Johnsen & Clausen ApS",
+  "SELLER_VAT": "DK25817680",
+  "BUYER": "Jacobsen ApS",
+  "NUMBER": "INV-4878-009",
+  "ISSUE_DATE": "2026-06-26",
+  "DUE_DATE": "2026-07-10",
+  "NET": "3690.77",
+  "VAT": "922.69",
+  "TOTAL": "4613.46",
+  "IBAN": "DK7262821939416506"
+ }
+}

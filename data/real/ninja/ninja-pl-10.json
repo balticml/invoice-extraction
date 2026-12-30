@@ -1,0 +1,19 @@
+{
+ "id": "ninja-pl-10",
+ "lang": "pl",
+ "tool": "InvoiceNinja",
+ "layout": "Calm",
+ "values": {
+  "SELLER": "Grupa Kaźmierczyk-Jeżyna s.c.",
+  "SELLER_VAT": "PL4373572470",
+  "BUYER": "FPUH Rajczyk-Posmyk i syn s.c.",
+  "NUMBER": "0197",
+  "ISSUE_DATE": "2026-01-26",
+  "DUE_DATE": "2026-02-09",
+  "NET": "1647.13",
+  "VAT": "378.84",
+  "TOTAL": "2025.97",
+  "IBAN": "PL18669800785897618997788800",
+  "BUYER_VAT": "PL5345475637"
+ }
+}

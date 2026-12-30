@@ -1,0 +1,19 @@
+{
+ "id": "ninja-de-13",
+ "lang": "de",
+ "tool": "InvoiceNinja",
+ "layout": "Elegant",
+ "values": {
+  "SELLER": "Fröhlich Stiftung & Co. KG",
+  "SELLER_VAT": "DE195983938",
+  "BUYER": "Grein Groth AG",
+  "NUMBER": "0200",
+  "ISSUE_DATE": "2026-07-04",
+  "DUE_DATE": "2026-07-18",
+  "NET": "242.88",
+  "VAT": "46.15",
+  "TOTAL": "289.03",
+  "IBAN": "DE28869514758489685168",
+  "BUYER_VAT": "DE307299919"
+ }
+}

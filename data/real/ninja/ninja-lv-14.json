@@ -1,0 +1,19 @@
+{
+ "id": "ninja-lv-14",
+ "lang": "lv",
+ "tool": "InvoiceNinja",
+ "layout": "Hipster",
+ "values": {
+  "SELLER": "Kārkliņa-Apsīte",
+  "SELLER_VAT": "LV44739493252",
+  "BUYER": "Siliņa-Rozīte",
+  "NUMBER": "0267",
+  "ISSUE_DATE": "2026-02-16",
+  "DUE_DATE": "2026-03-02",
+  "NET": "7670.70",
+  "VAT": "1610.85",
+  "TOTAL": "9281.55",
+  "IBAN": "LV95COBX4638497925621",
+  "BUYER_VAT": "LV42005972057"
+ }
+}

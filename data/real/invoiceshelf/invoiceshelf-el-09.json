@@ -1,0 +1,19 @@
+{
+ "id": "invoiceshelf-el-09",
+ "lang": "el",
+ "tool": "InvoiceShelf",
+ "layout": "invoice1",
+ "values": {
+  "SELLER": "Χρήστου-Βλαχονικολέας και υιοί",
+  "SELLER_VAT": "EL046403365",
+  "BUYER": "Δημητρόπουλος Α.Β.Ε.Ε.",
+  "NUMBER": "INV-4878-010",
+  "ISSUE_DATE": "2026-09-10",
+  "DUE_DATE": "2026-10-10",
+  "NET": "4535.60",
+  "VAT": "1088.54",
+  "TOTAL": "5624.14",
+  "IBAN": "GR2138091512258482634774654",
+  "BUYER_VAT": "EL096741412"
+ }
+}

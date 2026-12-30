@@ -1,0 +1,19 @@
+{
+ "id": "ninja-lt-11",
+ "lang": "lt",
+ "tool": "InvoiceNinja",
+ "layout": "Tech",
+ "values": {
+  "SELLER": "Paulauskas-Vsiliauskas",
+  "SELLER_VAT": "LT732998418",
+  "BUYER": "Galdikas-Nagys",
+  "NUMBER": "0198",
+  "ISSUE_DATE": "2026-03-06",
+  "DUE_DATE": "2026-03-20",
+  "NET": "1564.23",
+  "VAT": "328.49",
+  "TOTAL": "1892.72",
+  "IBAN": "LT027817187642155294",
+  "BUYER_VAT": "LT441066011"
+ }
+}

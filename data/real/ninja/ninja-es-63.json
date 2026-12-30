@@ -1,0 +1,19 @@
+{
+ "id": "ninja-es-63",
+ "lang": "es",
+ "tool": "InvoiceNinja",
+ "layout": "Modern",
+ "values": {
+  "SELLER": "Carbó & Asociados S.Coop.",
+  "SELLER_VAT": "ESG29663693",
+  "BUYER": "Alimentación Pérez & Asociados S.Coop.",
+  "NUMBER": "0250",
+  "ISSUE_DATE": "2026-01-17",
+  "DUE_DATE": "2026-01-31",
+  "NET": "1617.60",
+  "VAT": "339.70",
+  "TOTAL": "1957.30",
+  "IBAN": "ES5783886946715475008826",
+  "BUYER_VAT": "ESJ29237469"
+ }
+}

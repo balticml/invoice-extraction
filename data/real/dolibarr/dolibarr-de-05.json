@@ -1,0 +1,19 @@
+{
+ "id": "dolibarr-de-05",
+ "lang": "de",
+ "tool": "Dolibarr 20",
+ "layout": "crabe",
+ "values": {
+  "SELLER": "Söding AG",
+  "SELLER_VAT": "DE200898971",
+  "BUYER": "Etzler e.V.",
+  "BUYER_VAT": "DE358562635",
+  "NUMBER": "IN2604-0013",
+  "ISSUE_DATE": "2026-04-09",
+  "DUE_DATE": "2026-05-09",
+  "NET": "1107.04000000",
+  "VAT": "210.34000000",
+  "TOTAL": "1317.38000000",
+  "IBAN": "DE47232132241902711567"
+ }
+}

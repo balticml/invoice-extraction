@@ -1,0 +1,19 @@
+{
+ "id": "invoiceshelf-ro-43",
+ "lang": "ro",
+ "tool": "InvoiceShelf",
+ "layout": "invoice3",
+ "values": {
+  "SELLER": "Mocanu PFA",
+  "SELLER_VAT": "RO1845879",
+  "BUYER": "Tudor Marin RA",
+  "NUMBER": "INV-4933-044",
+  "ISSUE_DATE": "2026-02-17",
+  "DUE_DATE": "2026-03-19",
+  "NET": "325.52",
+  "VAT": "68.36",
+  "TOTAL": "393.88",
+  "IBAN": "RO13LYZA6125153232717741",
+  "BUYER_VAT": "RO11615117"
+ }
+}

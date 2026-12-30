@@ -1,0 +1,19 @@
+{
+ "id": "invoiceshelf-hr-36",
+ "lang": "hr",
+ "tool": "InvoiceShelf",
+ "layout": "invoice2",
+ "values": {
+  "SELLER": "Žuvela Odobašić j.d.o.o.",
+  "SELLER_VAT": "HR20744410100",
+  "BUYER": "Poljak d.o.o.",
+  "NUMBER": "INV-4933-037",
+  "ISSUE_DATE": "2026-01-15",
+  "DUE_DATE": "2026-01-29",
+  "NET": "531.10",
+  "VAT": "132.78",
+  "TOTAL": "663.88",
+  "IBAN": "HR0887975837412225164",
+  "BUYER_VAT": "HR75534175258"
+ }
+}

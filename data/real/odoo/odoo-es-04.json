@@ -1,0 +1,19 @@
+{
+ "id": "odoo-es-04",
+ "lang": "es",
+ "tool": "Odoo 17",
+ "layout": "standard",
+ "values": {
+  "SELLER": "Hnos Bauzà S.L.",
+  "SELLER_VAT": "ESA16836153",
+  "BUYER": "Hermanos Piñeiro S.L.N.E",
+  "BUYER_VAT": "ESF42430840",
+  "NUMBER": "INV/2026/00005",
+  "ISSUE_DATE": "2026-04-02",
+  "DUE_DATE": "2026-05-02",
+  "NET": "3059.8",
+  "VAT": "642.56",
+  "TOTAL": "3702.36",
+  "IBAN": "ES4944879913896931655152"
+ }
+}

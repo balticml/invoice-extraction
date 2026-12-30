@@ -1,0 +1,19 @@
+{
+ "layout": "fakturownia",
+ "test": "data/real/fakturownia-held.jsonl",
+ "test_invoices": 15,
+ "runs": [
+  "runs/20261107-235220-mmbert-small",
+  "runs/20261109-222319-loto-fakturownia5"
+ ],
+ "without": {
+  "right": 148,
+  "wrong": 2,
+  "unsure": 15
+ },
+ "with5": {
+  "right": 157,
+  "wrong": 0,
+  "unsure": 8
+ }
+}

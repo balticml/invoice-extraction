@@ -1,0 +1,19 @@
+{
+ "id": "fakturownia-en-07",
+ "lang": "en",
+ "tool": "Fakturownia",
+ "layout": "default",
+ "values": {
+  "SELLER": "Fundacja Orszulik",
+  "SELLER_VAT": "PL0404406323",
+  "BUYER": "Willis, Johnson and Gregory",
+  "BUYER_VAT": "GB201351331",
+  "NUMBER": "3/10/2026",
+  "ISSUE_DATE": "2026-10-05",
+  "DUE_DATE": "2026-10-19",
+  "NET": "5530.62",
+  "VAT": "1272.04",
+  "TOTAL": "6802.66",
+  "IBAN": "PL53287035259679742894206204"
+ }
+}

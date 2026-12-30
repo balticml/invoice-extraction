@@ -1,0 +1,9 @@
+{
+  "private": true,
+  "type": "module",
+  "description": "Node tools for the data pipeline (rendering invoices to PDF) and the widget's tests; the widget itself loads pdf.js from jsDelivr.",
+  "devDependencies": {
+    "pdfjs-dist": "4.10.38",
+    "puppeteer-core": "23.11.1"
+  }
+}

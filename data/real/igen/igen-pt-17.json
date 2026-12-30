@@ -1,0 +1,22 @@
+{
+ "id": "igen-pt-17",
+ "lang": "pt",
+ "tool": "InvoiceGenerator",
+ "layout": "simple",
+ "values": {
+  "SELLER": "Vicente",
+  "SELLER_VAT": "PT559046502",
+  "BUYER": "Campos",
+  "NUMBER": "2026-66844",
+  "ISSUE_DATE": "2026-04-18",
+  "DUE_DATE": "2026-05-02",
+  "NET": "1228.26",
+  "VAT": "282.50",
+  "TOTAL": "1510.76",
+  "IBAN": "PT40319543230857265464684"
+ },
+ "printed": {
+  "ISSUE_DATE": "18 de abr. de 2026",
+  "DUE_DATE": "2 de mai. de 2026"
+ }
+}

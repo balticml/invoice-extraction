@@ -1,0 +1,22 @@
+{
+ "id": "igen-cs-07",
+ "lang": "cs",
+ "tool": "InvoiceGenerator",
+ "layout": "simple",
+ "values": {
+  "SELLER": "Tichá",
+  "SELLER_VAT": "CZ27000451",
+  "BUYER": "Blažková",
+  "NUMBER": "FV-91964",
+  "ISSUE_DATE": "2026-07-13",
+  "DUE_DATE": "2026-07-27",
+  "NET": "2698.55",
+  "VAT": "566.70",
+  "TOTAL": "3265.25",
+  "IBAN": "CZ0780077888766855560177"
+ },
+ "printed": {
+  "ISSUE_DATE": "13. 7. 2026",
+  "DUE_DATE": "27. 7. 2026"
+ }
+}

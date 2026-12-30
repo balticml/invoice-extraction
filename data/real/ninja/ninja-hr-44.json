@@ -1,0 +1,18 @@
+{
+ "id": "ninja-hr-44",
+ "lang": "hr",
+ "tool": "InvoiceNinja",
+ "layout": "Playful",
+ "values": {
+  "SELLER": "Legović d.o.o.",
+  "SELLER_VAT": "HR49288125088",
+  "BUYER": "Koški Karlović j.d.o.o.",
+  "NUMBER": "0297",
+  "ISSUE_DATE": "2026-03-24",
+  "DUE_DATE": "2026-04-07",
+  "NET": "478.99",
+  "VAT": "119.75",
+  "TOTAL": "598.74",
+  "IBAN": "HR9400660504023528655"
+ }
+}

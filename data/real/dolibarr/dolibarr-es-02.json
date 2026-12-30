@@ -1,0 +1,19 @@
+{
+ "id": "dolibarr-es-02",
+ "lang": "es",
+ "tool": "Dolibarr 20",
+ "layout": "sponge",
+ "values": {
+  "SELLER": "Banca Privada Inteligentes S.L.N.E",
+  "SELLER_VAT": "ESA79096690",
+  "BUYER": "Osuna & Asociados S.L.L.",
+  "BUYER_VAT": "ESC17743668",
+  "NUMBER": "IN2609-0003",
+  "ISSUE_DATE": "2026-09-14",
+  "DUE_DATE": "2026-10-14",
+  "NET": "5850.48000000",
+  "VAT": "1228.59000000",
+  "TOTAL": "7079.07000000",
+  "IBAN": "ES5491111465697778188049"
+ }
+}

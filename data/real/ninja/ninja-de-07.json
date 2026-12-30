@@ -1,0 +1,19 @@
+{
+ "id": "ninja-de-07",
+ "lang": "de",
+ "tool": "InvoiceNinja",
+ "layout": "Bold",
+ "values": {
+  "SELLER": "Bolzmann GmbH & Co. OHG",
+  "SELLER_VAT": "DE521144764",
+  "BUYER": "Wagenknecht GmbH",
+  "NUMBER": "0194",
+  "ISSUE_DATE": "2026-10-27",
+  "DUE_DATE": "2026-11-26",
+  "NET": "999.06",
+  "VAT": "189.82",
+  "TOTAL": "1188.88",
+  "IBAN": "DE11526720495548051938",
+  "BUYER_VAT": "DE418158773"
+ }
+}

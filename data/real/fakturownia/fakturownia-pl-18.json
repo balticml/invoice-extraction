@@ -1,0 +1,19 @@
+{
+ "id": "fakturownia-pl-18",
+ "lang": "pl",
+ "tool": "Fakturownia",
+ "layout": "default",
+ "values": {
+  "SELLER": "Woronko Sp.j.",
+  "SELLER_VAT": "PL6647378280",
+  "BUYER": "Parzyszek-Snoch Sp.j.",
+  "BUYER_VAT": "PL4490939837",
+  "NUMBER": "3/07/2026",
+  "ISSUE_DATE": "2026-07-05",
+  "DUE_DATE": "2026-07-19",
+  "NET": "3874.71",
+  "VAT": "891.19",
+  "TOTAL": "4765.9",
+  "IBAN": "PL45871502110728567220731339"
+ }
+}

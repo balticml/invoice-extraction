@@ -1,0 +1,19 @@
+{
+ "id": "invoiceshelf-hr-60",
+ "lang": "hr",
+ "tool": "InvoiceShelf",
+ "layout": "invoice3",
+ "values": {
+  "SELLER": "Sokić",
+  "SELLER_VAT": "HR63786760339",
+  "BUYER": "Šalić",
+  "NUMBER": "INV-5052-061",
+  "ISSUE_DATE": "2026-03-14",
+  "DUE_DATE": "2026-03-28",
+  "NET": "44.75",
+  "VAT": "11.19",
+  "TOTAL": "55.94",
+  "IBAN": "HR1246539698224672244",
+  "BUYER_VAT": "HR54543404614"
+ }
+}

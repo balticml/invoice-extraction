@@ -1,0 +1,19 @@
+{
+ "id": "ninja-el-50",
+ "lang": "el",
+ "tool": "InvoiceNinja",
+ "layout": "Bold",
+ "values": {
+  "SELLER": "Πουλημένος-Σακελλαρίου",
+  "SELLER_VAT": "EL029878545",
+  "BUYER": "Λαουρδέκης Α.Β.Ε.Ε.",
+  "NUMBER": "0303",
+  "ISSUE_DATE": "2026-10-15",
+  "DUE_DATE": "2026-10-29",
+  "NET": "4311.36",
+  "VAT": "1034.73",
+  "TOTAL": "5346.09",
+  "IBAN": "GR8698184347531572716180967",
+  "BUYER_VAT": "EL073180945"
+ }
+}

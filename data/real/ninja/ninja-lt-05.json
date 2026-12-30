@@ -1,0 +1,19 @@
+{
+ "id": "ninja-lt-05",
+ "lang": "lt",
+ "tool": "InvoiceNinja",
+ "layout": "Creative",
+ "values": {
+  "SELLER": "Ginzburgas and Sons",
+  "SELLER_VAT": "LT638360933017",
+  "BUYER": "Kalvaitis, Pocius and Kazlauskas",
+  "NUMBER": "0192",
+  "ISSUE_DATE": "2026-09-02",
+  "DUE_DATE": "2026-10-02",
+  "NET": "8209.79",
+  "VAT": "1724.06",
+  "TOTAL": "9933.85",
+  "IBAN": "LT132045063878210777",
+  "BUYER_VAT": "LT654180537614"
+ }
+}

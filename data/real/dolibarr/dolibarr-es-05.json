@@ -1,0 +1,19 @@
+{
+ "id": "dolibarr-es-05",
+ "lang": "es",
+ "tool": "Dolibarr 20",
+ "layout": "crabe",
+ "values": {
+  "SELLER": "Inmobiliaria Corbacho y asociados S.A.",
+  "SELLER_VAT": "ESF49026730",
+  "BUYER": "Despacho Delgado S.Com.",
+  "BUYER_VAT": "ESF86470316",
+  "NUMBER": "IN2601-0006",
+  "ISSUE_DATE": "2026-01-22",
+  "DUE_DATE": "2026-03-23",
+  "NET": "3322.27000000",
+  "VAT": "697.68000000",
+  "TOTAL": "4019.95000000",
+  "IBAN": "ES5543201718513374207802"
+ }
+}

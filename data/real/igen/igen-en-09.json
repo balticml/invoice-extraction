@@ -1,0 +1,22 @@
+{
+ "id": "igen-en-09",
+ "lang": "en",
+ "tool": "InvoiceGenerator",
+ "layout": "simple",
+ "values": {
+  "SELLER": "Lloyd-Barton",
+  "SELLER_VAT": "GB988902652",
+  "BUYER": "Berry and Sons",
+  "NUMBER": "INV-33307",
+  "ISSUE_DATE": "2026-05-17",
+  "DUE_DATE": "2026-06-16",
+  "NET": "4803.67",
+  "VAT": "960.73",
+  "TOTAL": "5764.40",
+  "IBAN": "GB86WWYQ75167814996988"
+ },
+ "printed": {
+  "ISSUE_DATE": "May 17, 2026",
+  "DUE_DATE": "Jun 16, 2026"
+ }
+}

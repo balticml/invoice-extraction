@@ -1,0 +1,19 @@
+{
+ "id": "ninja-nl-35",
+ "lang": "nl",
+ "tool": "InvoiceNinja",
+ "layout": "Elegant",
+ "values": {
+  "SELLER": "van den Nyeuwenhuysen & Bos",
+  "SELLER_VAT": "NL559209216B01",
+  "BUYER": "Honing NV",
+  "NUMBER": "0288",
+  "ISSUE_DATE": "2026-06-05",
+  "DUE_DATE": "2026-06-19",
+  "NET": "716.40",
+  "VAT": "150.44",
+  "TOTAL": "866.84",
+  "IBAN": "NL71KEQL1492241643",
+  "BUYER_VAT": "NL795021884B01"
+ }
+}

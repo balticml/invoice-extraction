@@ -1,0 +1,19 @@
+{
+ "id": "ninja-ro-26",
+ "lang": "ro",
+ "tool": "InvoiceNinja",
+ "layout": "Creative",
+ "values": {
+  "SELLER": "Nistor",
+  "SELLER_VAT": "RO1648862392",
+  "BUYER": "Barbu SA",
+  "NUMBER": "0279",
+  "ISSUE_DATE": "2026-03-19",
+  "DUE_DATE": "2026-04-02",
+  "NET": "8867.05",
+  "VAT": "1862.08",
+  "TOTAL": "10729.13",
+  "IBAN": "RO86RRAY6670343118955971",
+  "BUYER_VAT": "RO1470353"
+ }
+}

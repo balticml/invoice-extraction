@@ -1,0 +1,19 @@
+{
+ "id": "invoiceshelf-es-04",
+ "lang": "es",
+ "tool": "InvoiceShelf",
+ "layout": "invoice2",
+ "values": {
+  "SELLER": "Serafina Benito Roman S.Com.",
+  "SELLER_VAT": "ESA98603490",
+  "BUYER": "Samper y asociados S.L.",
+  "NUMBER": "INV-4878-005",
+  "ISSUE_DATE": "2026-02-06",
+  "DUE_DATE": "2026-03-08",
+  "NET": "10606.00",
+  "VAT": "2227.26",
+  "TOTAL": "12833.26",
+  "IBAN": "ES2682719803524717041461",
+  "BUYER_VAT": "ESJ83620859"
+ }
+}

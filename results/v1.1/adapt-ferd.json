@@ -1,0 +1,19 @@
+{
+ "layout": "ferd",
+ "test": "data/real/ferd-held.jsonl",
+ "test_invoices": 18,
+ "runs": [
+  "runs/20261107-235220-mmbert-small",
+  "runs/20261107-235902-mmbert-small-ferd5"
+ ],
+ "without": {
+  "right": 56,
+  "wrong": 47,
+  "unsure": 53
+ },
+ "with5": {
+  "right": 132,
+  "wrong": 8,
+  "unsure": 16
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "id": "ninja-hu-25",
+ "lang": "hu",
+ "tool": "InvoiceNinja",
+ "layout": "Elegant",
+ "values": {
+  "SELLER": "Szalai Orsós Kkt.",
+  "SELLER_VAT": "HU19056834",
+  "BUYER": "Szabó Máté Bt.",
+  "NUMBER": "0278",
+  "ISSUE_DATE": "2026-09-07",
+  "DUE_DATE": "2026-09-21",
+  "NET": "6363.00",
+  "VAT": "1718.00",
+  "TOTAL": "8081.00",
+  "IBAN": "HU70665333692968852327549822",
+  "BUYER_VAT": "HU13718147"
+ }
+}

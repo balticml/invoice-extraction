@@ -1,0 +1,19 @@
+{
+ "id": "fakturownia-pl-15",
+ "lang": "pl",
+ "tool": "Fakturownia",
+ "layout": "default",
+ "values": {
+  "SELLER": "Woronko Sp.j.",
+  "SELLER_VAT": "PL6647378280",
+  "BUYER": "Szymocha Sp. z o.o. Sp.k.",
+  "BUYER_VAT": "PL8831234822",
+  "NUMBER": "3/08/2026",
+  "ISSUE_DATE": "2026-08-20",
+  "DUE_DATE": "2026-08-27",
+  "NET": "3281.68",
+  "VAT": "754.79",
+  "TOTAL": "4036.47",
+  "IBAN": "PL45871502110728567220731339"
+ }
+}

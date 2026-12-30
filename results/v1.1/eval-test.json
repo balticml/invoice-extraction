@@ -1,0 +1,84 @@
+{
+  "rules": {
+    "invoices": 600,
+    "invoices_right": 0.0,
+    "fields_right": 0.6310606060606061,
+    "fields_wrong": 0.016363636363636365,
+    "invoices_clean": 0.8233333333333334,
+    "by_field": {
+      "SELLER": 0.0,
+      "SELLER_VAT": 1.0,
+      "BUYER": 0.0,
+      "BUYER_VAT": 1.0,
+      "NUMBER": 0.0,
+      "ISSUE_DATE": 0.7366666666666667,
+      "DUE_DATE": 0.7383333333333333,
+      "NET": 0.825,
+      "VAT": 0.825,
+      "TOTAL": 0.83,
+      "IBAN": 0.9866666666666667
+    }
+  },
+  "model": {
+    "invoices": 600,
+    "invoices_right": 0.9866666666666667,
+    "fields_right": 0.9978787878787879,
+    "fields_wrong": 0.0021212121212121214,
+    "invoices_clean": 0.9866666666666667,
+    "by_field": {
+      "SELLER": 0.9916666666666667,
+      "SELLER_VAT": 1.0,
+      "BUYER": 0.995,
+      "BUYER_VAT": 1.0,
+      "NUMBER": 1.0,
+      "ISSUE_DATE": 0.9966666666666667,
+      "DUE_DATE": 1.0,
+      "NET": 1.0,
+      "VAT": 1.0,
+      "TOTAL": 1.0,
+      "IBAN": 0.9933333333333333
+    }
+  },
+  "model+rules": {
+    "invoices": 600,
+    "invoices_right": 0.9866666666666667,
+    "fields_right": 0.9978787878787879,
+    "fields_wrong": 0.0021212121212121214,
+    "invoices_clean": 0.9866666666666667,
+    "by_field": {
+      "SELLER": 0.9916666666666667,
+      "SELLER_VAT": 1.0,
+      "BUYER": 0.995,
+      "BUYER_VAT": 1.0,
+      "NUMBER": 1.0,
+      "ISSUE_DATE": 0.9966666666666667,
+      "DUE_DATE": 1.0,
+      "NET": 1.0,
+      "VAT": 1.0,
+      "TOTAL": 1.0,
+      "IBAN": 0.9933333333333333
+    }
+  },
+  "shown": {
+    "invoices": 600,
+    "invoices_right": 0.985,
+    "fields_right": 0.9977272727272727,
+    "fields_wrong": 0.0015151515151515152,
+    "invoices_clean": 0.985,
+    "by_field": {
+      "SELLER": 0.9916666666666667,
+      "SELLER_VAT": 1.0,
+      "BUYER": 0.995,
+      "BUYER_VAT": 1.0,
+      "NUMBER": 1.0,
+      "ISSUE_DATE": 0.9966666666666667,
+      "DUE_DATE": 1.0,
+      "NET": 1.0,
+      "VAT": 1.0,
+      "TOTAL": 1.0,
+      "IBAN": 0.9916666666666667
+    }
+  },
+  "taken_for_invoices": 1.0,
+  "threshold": 0.65
+}

@@ -1,0 +1,19 @@
+{
+ "id": "invoiceshelf-lv-15",
+ "lang": "lv",
+ "tool": "InvoiceShelf",
+ "layout": "invoice1",
+ "values": {
+  "SELLER": "Celmiņš, Zirnis and Priedīte",
+  "SELLER_VAT": "LV41477840605",
+  "BUYER": "Kalēja and Sons",
+  "NUMBER": "INV-4933-016",
+  "ISSUE_DATE": "2026-08-03",
+  "DUE_DATE": "2026-09-02",
+  "NET": "660.99",
+  "VAT": "138.81",
+  "TOTAL": "799.80",
+  "IBAN": "LV50RBDU4121433367714",
+  "BUYER_VAT": "LV41768098186"
+ }
+}

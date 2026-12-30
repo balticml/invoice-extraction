@@ -1,0 +1,22 @@
+{
+ "id": "igen-en-30",
+ "lang": "en",
+ "tool": "InvoiceGenerator",
+ "layout": "simple",
+ "values": {
+  "SELLER": "Booth Group",
+  "SELLER_VAT": "GB654691508",
+  "BUYER": "Stewart, Hyde and Smith",
+  "NUMBER": "INV-46601",
+  "ISSUE_DATE": "2026-08-27",
+  "DUE_DATE": "2026-09-26",
+  "NET": "6239.86",
+  "VAT": "1247.97",
+  "TOTAL": "7487.83",
+  "IBAN": "GB88WHPV97667100737276"
+ },
+ "printed": {
+  "ISSUE_DATE": "Aug 27, 2026",
+  "DUE_DATE": "Sep 26, 2026"
+ }
+}

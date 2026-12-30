@@ -1,0 +1,19 @@
+{
+ "id": "invoiceshelf-no-65",
+ "lang": "no",
+ "tool": "InvoiceShelf",
+ "layout": "invoice2",
+ "values": {
+  "SELLER": "Martinsen AS",
+  "SELLER_VAT": "NO938741972",
+  "BUYER": "Kristiansen BA",
+  "NUMBER": "INV-5052-066",
+  "ISSUE_DATE": "2026-10-08",
+  "DUE_DATE": "2026-10-22",
+  "NET": "7042.45",
+  "VAT": "1760.61",
+  "TOTAL": "8803.06",
+  "IBAN": "NO5875091256859",
+  "BUYER_VAT": "NO980430081"
+ }
+}

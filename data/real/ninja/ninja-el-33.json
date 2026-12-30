@@ -1,0 +1,19 @@
+{
+ "id": "ninja-el-33",
+ "lang": "el",
+ "tool": "InvoiceNinja",
+ "layout": "Tech",
+ "values": {
+  "SELLER": "Μητρίδης Α.Β.Ε.Ε.",
+  "SELLER_VAT": "EL055936980",
+  "BUYER": "Καλιάμπος Ο.Ε.",
+  "NUMBER": "0286",
+  "ISSUE_DATE": "2026-08-10",
+  "DUE_DATE": "2026-08-24",
+  "NET": "2339.30",
+  "VAT": "561.43",
+  "TOTAL": "2900.73",
+  "IBAN": "GR3349368414388053664115084",
+  "BUYER_VAT": "EL045609855"
+ }
+}

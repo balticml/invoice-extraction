@@ -1,0 +1,19 @@
+{
+ "id": "fakturownia-pl-00",
+ "lang": "pl",
+ "tool": "Fakturownia",
+ "layout": "default",
+ "values": {
+  "SELLER": "Woronko Sp.j.",
+  "SELLER_VAT": "PL6647378280",
+  "BUYER": "Wojtanowicz Sp.k.",
+  "BUYER_VAT": "PL0972151347",
+  "NUMBER": "1/01/2026",
+  "ISSUE_DATE": "2026-01-30",
+  "DUE_DATE": "2026-02-13",
+  "NET": "5185.73",
+  "VAT": "1192.72",
+  "TOTAL": "6378.45",
+  "IBAN": "PL45871502110728567220731339"
+ }
+}

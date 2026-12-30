@@ -1,0 +1,23 @@
+{
+ "id": "igen-en-12",
+ "lang": "en",
+ "tool": "InvoiceGenerator",
+ "layout": "simple",
+ "values": {
+  "SELLER": "Shaw-Ali",
+  "SELLER_VAT": "GB161983444",
+  "BUYER": "Ball-Johnson",
+  "NUMBER": "FV-64128",
+  "ISSUE_DATE": "2026-05-04",
+  "DUE_DATE": "2026-05-18",
+  "NET": "5914.10",
+  "VAT": "1182.82",
+  "TOTAL": "7096.92",
+  "IBAN": "GB64HLUB35419092653848",
+  "BUYER_VAT": "GB294984981"
+ },
+ "printed": {
+  "ISSUE_DATE": "May 4, 2026",
+  "DUE_DATE": "May 18, 2026"
+ }
+}

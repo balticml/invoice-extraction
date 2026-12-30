@@ -1,0 +1,19 @@
+{
+ "id": "fakturownia-pl-06",
+ "lang": "pl",
+ "tool": "Fakturownia",
+ "layout": "default",
+ "values": {
+  "SELLER": "Woronko Sp.j.",
+  "SELLER_VAT": "PL6647378280",
+  "BUYER": "Zacharczuk-Wydmuch S.A.",
+  "BUYER_VAT": "PL5194102854",
+  "NUMBER": "2/02/2026",
+  "ISSUE_DATE": "2026-02-06",
+  "DUE_DATE": "2026-02-20",
+  "NET": "1435.67",
+  "VAT": "330.21",
+  "TOTAL": "1765.88",
+  "IBAN": "PL45871502110728567220731339"
+ }
+}

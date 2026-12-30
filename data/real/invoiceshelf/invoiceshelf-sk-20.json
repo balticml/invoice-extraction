@@ -1,0 +1,18 @@
+{
+ "id": "invoiceshelf-sk-20",
+ "lang": "sk",
+ "tool": "InvoiceShelf",
+ "layout": "invoice3",
+ "values": {
+  "SELLER": "Krajčo v.o.s.",
+  "SELLER_VAT": "SK2066665843",
+  "BUYER": "Konrádová",
+  "NUMBER": "INV-4933-021",
+  "ISSUE_DATE": "2026-10-22",
+  "DUE_DATE": "2026-11-05",
+  "NET": "2218.67",
+  "VAT": "510.29",
+  "TOTAL": "2728.96",
+  "IBAN": "SK1039808022740405812021"
+ }
+}

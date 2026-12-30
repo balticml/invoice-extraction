@@ -1,0 +1,19 @@
+{
+ "id": "invoiceshelf-cs-07",
+ "lang": "cs",
+ "tool": "InvoiceShelf",
+ "layout": "invoice2",
+ "values": {
+  "SELLER": "Hrušková v.o.s.",
+  "SELLER_VAT": "CZ20059809",
+  "BUYER": "Novotná k.s.",
+  "NUMBER": "INV-4878-008",
+  "ISSUE_DATE": "2026-05-16",
+  "DUE_DATE": "2026-06-15",
+  "NET": "1564.00",
+  "VAT": "328.44",
+  "TOTAL": "1892.44",
+  "IBAN": "CZ7476081127393216220120",
+  "BUYER_VAT": "CZ27208982"
+ }
+}

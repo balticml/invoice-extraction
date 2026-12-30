@@ -1,0 +1,19 @@
+{
+ "id": "odoo-de-00",
+ "lang": "de",
+ "tool": "Odoo 17",
+ "layout": "standard",
+ "values": {
+  "SELLER": "Mangold",
+  "SELLER_VAT": "DE375168696",
+  "BUYER": "Kreusel Conradi GmbH & Co. KG",
+  "BUYER_VAT": "DE497375681",
+  "NUMBER": "INV/2026/00001",
+  "ISSUE_DATE": "2026-05-08",
+  "DUE_DATE": "2026-05-23",
+  "NET": "29635.9",
+  "VAT": "5630.83",
+  "TOTAL": "35266.73",
+  "IBAN": "DE72512503161003019909"
+ }
+}

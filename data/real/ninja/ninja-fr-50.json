@@ -1,0 +1,18 @@
+{
+ "id": "ninja-fr-50",
+ "lang": "fr",
+ "tool": "InvoiceNinja",
+ "layout": "Hipster",
+ "values": {
+  "SELLER": "Royer",
+  "SELLER_VAT": "FR80258408831",
+  "BUYER": "Blot",
+  "NUMBER": "0237",
+  "ISSUE_DATE": "2026-07-06",
+  "DUE_DATE": "2026-07-20",
+  "NET": "2956.56",
+  "VAT": "591.31",
+  "TOTAL": "3547.87",
+  "IBAN": "FR1194771242428985504694015"
+ }
+}

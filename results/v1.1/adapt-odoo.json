@@ -1,0 +1,19 @@
+{
+ "layout": "odoo",
+ "test": "data/real/odoo-test.jsonl",
+ "test_invoices": 18,
+ "runs": [
+  "runs/20261108-002808-loto-no-odoo",
+  "runs/20261108-004012-loto-odoo5"
+ ],
+ "without": {
+  "right": 146,
+  "wrong": 13,
+  "unsure": 21
+ },
+ "with5": {
+  "right": 160,
+  "wrong": 0,
+  "unsure": 20
+ }
+}

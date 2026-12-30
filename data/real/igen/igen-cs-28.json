@@ -1,0 +1,23 @@
+{
+ "id": "igen-cs-28",
+ "lang": "cs",
+ "tool": "InvoiceGenerator",
+ "layout": "simple",
+ "values": {
+  "SELLER": "Kadlecová Fialová k.s.",
+  "SELLER_VAT": "CZ28387171",
+  "BUYER": "Králová k.s.",
+  "NUMBER": "INV-27970",
+  "ISSUE_DATE": "2026-06-14",
+  "DUE_DATE": "2026-07-14",
+  "NET": "8414.63",
+  "VAT": "1767.07",
+  "TOTAL": "10181.70",
+  "IBAN": "CZ6385406106846001319244",
+  "BUYER_VAT": "CZ21339465"
+ },
+ "printed": {
+  "ISSUE_DATE": "14. 6. 2026",
+  "DUE_DATE": "14. 7. 2026"
+ }
+}

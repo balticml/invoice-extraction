@@ -1,0 +1,22 @@
+{
+ "id": "igen-en-15",
+ "lang": "en",
+ "tool": "InvoiceGenerator",
+ "layout": "simple",
+ "values": {
+  "SELLER": "Payne Inc",
+  "SELLER_VAT": "GB310483984",
+  "BUYER": "Wood-Bennett",
+  "NUMBER": "2026-69820",
+  "ISSUE_DATE": "2026-02-27",
+  "DUE_DATE": "2026-03-29",
+  "NET": "3480.00",
+  "VAT": "696.00",
+  "TOTAL": "4176.00",
+  "IBAN": "GB61WMLR79456964227047"
+ },
+ "printed": {
+  "ISSUE_DATE": "Feb 27, 2026",
+  "DUE_DATE": "Mar 29, 2026"
+ }
+}

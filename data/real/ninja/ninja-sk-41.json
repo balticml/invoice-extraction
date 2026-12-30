@@ -1,0 +1,19 @@
+{
+ "id": "ninja-sk-41",
+ "lang": "sk",
+ "tool": "InvoiceNinja",
+ "layout": "Plain",
+ "values": {
+  "SELLER": "Štrbová",
+  "SELLER_VAT": "SK2013871882",
+  "BUYER": "Hušo k.s.",
+  "NUMBER": "0294",
+  "ISSUE_DATE": "2026-07-04",
+  "DUE_DATE": "2026-07-18",
+  "NET": "1545.12",
+  "VAT": "355.38",
+  "TOTAL": "1900.50",
+  "IBAN": "SK3651185810146134612942",
+  "BUYER_VAT": "SK2029844575"
+ }
+}

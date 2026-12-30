@@ -1,0 +1,19 @@
+{
+ "id": "ninja-fi-29",
+ "lang": "fi",
+ "tool": "InvoiceNinja",
+ "layout": "Bold",
+ "values": {
+  "SELLER": "Lehtinen",
+  "SELLER_VAT": "FI29109210",
+  "BUYER": "Oksanen Lindström ry",
+  "NUMBER": "0282",
+  "ISSUE_DATE": "2026-07-24",
+  "DUE_DATE": "2026-08-07",
+  "NET": "4197.76",
+  "VAT": "1070.43",
+  "TOTAL": "5268.19",
+  "IBAN": "FI3834418726131041",
+  "BUYER_VAT": "FI27510203"
+ }
+}

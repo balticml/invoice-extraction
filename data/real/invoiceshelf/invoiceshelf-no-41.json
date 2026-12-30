@@ -1,0 +1,18 @@
+{
+ "id": "invoiceshelf-no-41",
+ "lang": "no",
+ "tool": "InvoiceShelf",
+ "layout": "invoice1",
+ "values": {
+  "SELLER": "Aune-Larsen",
+  "SELLER_VAT": "NO917254133",
+  "BUYER": "Eide og Sønner",
+  "NUMBER": "INV-4933-042",
+  "ISSUE_DATE": "2026-02-11",
+  "DUE_DATE": "2026-02-25",
+  "NET": "781.57",
+  "VAT": "195.39",
+  "TOTAL": "976.96",
+  "IBAN": "NO5996382987216"
+ }
+}

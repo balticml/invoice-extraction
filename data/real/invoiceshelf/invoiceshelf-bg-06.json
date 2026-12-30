@@ -1,0 +1,19 @@
+{
+ "id": "invoiceshelf-bg-06",
+ "lang": "bg",
+ "tool": "InvoiceShelf",
+ "layout": "invoice1",
+ "values": {
+  "SELLER": "Сапунджиева Вражалски КДА",
+  "SELLER_VAT": "BG156976303",
+  "BUYER": "Кьоров Мангъров ЕАД",
+  "NUMBER": "INV-4878-007",
+  "ISSUE_DATE": "2026-01-18",
+  "DUE_DATE": "2026-02-17",
+  "NET": "2513.05",
+  "VAT": "502.61",
+  "TOTAL": "3015.66",
+  "IBAN": "BG07TWQO31962628107933",
+  "BUYER_VAT": "BG108987961"
+ }
+}

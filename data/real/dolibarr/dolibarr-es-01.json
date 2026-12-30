@@ -1,0 +1,19 @@
+{
+ "id": "dolibarr-es-01",
+ "lang": "es",
+ "tool": "Dolibarr 20",
+ "layout": "crabe",
+ "values": {
+  "SELLER": "Banca Privada Inteligentes S.L.N.E",
+  "SELLER_VAT": "ESA79096690",
+  "BUYER": "Inocencio Escobar Palomar S.Com.",
+  "BUYER_VAT": "ESD63953227",
+  "NUMBER": "IN2607-0002",
+  "ISSUE_DATE": "2026-07-03",
+  "DUE_DATE": "2026-08-02",
+  "NET": "1710.75000000",
+  "VAT": "359.26000000",
+  "TOTAL": "2070.01000000",
+  "IBAN": "ES5491111465697778188049"
+ }
+}

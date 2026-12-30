@@ -1,0 +1,19 @@
+{
+ "id": "invoiceshelf-uk-71",
+ "lang": "uk",
+ "tool": "InvoiceShelf",
+ "layout": "invoice2",
+ "values": {
+  "SELLER": "Луценко PLC",
+  "SELLER_VAT": "875356582784",
+  "BUYER": "Шевченко, Вовк and Захарченко",
+  "NUMBER": "INV-5052-072",
+  "ISSUE_DATE": "2026-07-25",
+  "DUE_DATE": "2026-08-08",
+  "NET": "3157.82",
+  "VAT": "631.56",
+  "TOTAL": "3789.38",
+  "IBAN": "UA023392086412789793184925458",
+  "BUYER_VAT": "752310910356"
+ }
+}

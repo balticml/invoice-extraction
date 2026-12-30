@@ -1,0 +1,22 @@
+{
+ "id": "igen-en-03",
+ "lang": "en",
+ "tool": "InvoiceGenerator",
+ "layout": "simple",
+ "values": {
+  "SELLER": "Bates-Watson",
+  "SELLER_VAT": "GB120891191",
+  "BUYER": "Yates, Edwards and Newton",
+  "NUMBER": "INV-35608",
+  "ISSUE_DATE": "2026-05-10",
+  "DUE_DATE": "2026-06-09",
+  "NET": "1001.01",
+  "VAT": "200.20",
+  "TOTAL": "1201.21",
+  "IBAN": "GB84ZQAL95546807109000"
+ },
+ "printed": {
+  "ISSUE_DATE": "May 10, 2026",
+  "DUE_DATE": "Jun 9, 2026"
+ }
+}

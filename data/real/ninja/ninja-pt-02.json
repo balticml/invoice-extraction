@@ -1,0 +1,19 @@
+{
+ "id": "ninja-pt-02",
+ "lang": "pt",
+ "tool": "InvoiceNinja",
+ "layout": "Playful",
+ "values": {
+  "SELLER": "Lima Magalhães S.A.",
+  "SELLER_VAT": "PT500932417",
+  "BUYER": "Araújo S/A",
+  "NUMBER": "0255",
+  "ISSUE_DATE": "2026-03-17",
+  "DUE_DATE": "2026-03-31",
+  "NET": "1045.62",
+  "VAT": "240.49",
+  "TOTAL": "1286.11",
+  "IBAN": "PT87515902687373980095983",
+  "BUYER_VAT": "PT511112564"
+ }
+}

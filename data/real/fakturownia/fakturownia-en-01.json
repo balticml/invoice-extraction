@@ -1,0 +1,19 @@
+{
+ "id": "fakturownia-en-01",
+ "lang": "en",
+ "tool": "Fakturownia",
+ "layout": "default",
+ "values": {
+  "SELLER": "Fundacja Orszulik",
+  "SELLER_VAT": "PL0404406323",
+  "BUYER": "Walker-Lawrence",
+  "BUYER_VAT": "GB446321954",
+  "NUMBER": "1/10/2026",
+  "ISSUE_DATE": "2026-10-03",
+  "DUE_DATE": "2026-11-02",
+  "NET": "2007.06",
+  "VAT": "461.62",
+  "TOTAL": "2468.68",
+  "IBAN": "PL53287035259679742894206204"
+ }
+}

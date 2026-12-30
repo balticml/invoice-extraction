@@ -1,0 +1,19 @@
+{
+ "id": "fakturownia-en-13",
+ "lang": "en",
+ "tool": "Fakturownia",
+ "layout": "default",
+ "values": {
+  "SELLER": "Fundacja Orszulik",
+  "SELLER_VAT": "PL0404406323",
+  "BUYER": "Ball PLC",
+  "BUYER_VAT": "GB248456926",
+  "NUMBER": "5/10/2026",
+  "ISSUE_DATE": "2026-10-01",
+  "DUE_DATE": "2026-10-31",
+  "NET": "5976.33",
+  "VAT": "1374.56",
+  "TOTAL": "7350.89",
+  "IBAN": "PL53287035259679742894206204"
+ }
+}
